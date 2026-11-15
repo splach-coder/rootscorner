@@ -1,6 +1,6 @@
 {
- "pulledAt": "2026-10-31T15:53:16.889Z",
- "hash": "a000135f42fc6a08",
+ "pulledAt": "2026-11-15T23:32:46.794Z",
+ "hash": "8844d9a1a8c21d57",
  "pieces": {
   "handcrafted-wood-stool---cote-d-ivoire": {
    "price": 480,
@@ -868,7 +868,7 @@
   },
   "handmade-blackened-clay-pot---morocco": {
    "price": 135,
-   "available": false,
+   "available": true,
    "title": "Pot ancien en terre cuite, Maroc",
    "text": [
     "Façonné dans la terre cuite, ce pot se distingue par sa forme arrondie, ses poignées latérales sculpturales et sa patine sombre aux nuances brunes et cuivrées.",
@@ -928,7 +928,7 @@
   },
   "decorative-ceramic-pot": {
    "price": 135,
-   "available": false,
+   "available": true,
    "title": "Pot ancien en terre cuite à patine noire, Maroc",
    "text": [
     "Avec sa silhouette généreuse, sa panse arrondie et son ouverture soulignée d’un rebord épais, ce pot ancien séduit par la sobriété de ses lignes et la profondeur de sa patine sombre.",
@@ -2354,14 +2354,7 @@
     "Tapis Mrirt en laine, dans des tons sable, avec un motif géométrique ocre.",
     "Ce tapis présente un fond de couleur sable, traversé par un motif à carreaux dans des nuances ocre. Le contraste entre les deux couleurs définit sa composition. Les dimensions, la hauteur du velours et les conditions de fabrication doivent être précisées dans la fiche technique."
    ],
-   "images": [
-    {
-     "src": "https://cdn.shopify.com/s/files/1/1054/3795/4396/files/parterre.webp?v=1791283942",
-     "w": 1600,
-     "h": 2194,
-     "alt": "Photo d'illustration"
-    }
-   ],
+   "images": [],
    "enTitle": "Mrirt rug, sand wool, ochre squares",
    "enText": [
     "Mrirt wool rug in sand tones, with an ochre geometric pattern.",
@@ -2389,14 +2382,7 @@
     "Tapis Mrirt en laine, de couleur prune, orné d’un motif en frise.",
     "Ce tapis présente une couleur prune dominante, accompagnée d’un motif décoratif en frise. Le dessin est intégré à la composition du tapis. Les dimensions, la hauteur du velours et les éventuelles options de personnalisation doivent être indiquées séparément."
    ],
-   "images": [
-    {
-     "src": "https://cdn.shopify.com/s/files/1/1054/3795/4396/files/niko-pinecone-taupe.webp?v=1791283943",
-     "w": 1600,
-     "h": 2194,
-     "alt": "Photo d'illustration"
-    }
-   ],
+   "images": [],
    "enTitle": "Mrirt rug, plum wool, border",
    "enText": [
     "Mrirt wool rug in plum, with a frieze pattern.",
@@ -2420,11 +2406,7 @@
    "titleEn": "Plain",
    "description": "",
    "rugType": "Mrirt",
-   "image": {
-    "src": "https://cdn.shopify.com/s/files/1/1054/3795/4396/files/jameson-natural-wool-amber.webp?v=1791283931",
-    "w": 1600,
-    "h": 2194
-   },
+   "image": null,
    "colours": [
     {
      "name": "Laine naturelle",
@@ -2447,20 +2429,7 @@
     "200 × 300 cm",
     "250 × 350 cm"
    ],
-   "images": [
-    {
-     "src": "https://cdn.shopify.com/s/files/1/1054/3795/4396/files/jameson-natural-wool-amber.webp?v=1791283931",
-     "w": 1600,
-     "h": 2194,
-     "alt": "Photo d'illustration"
-    },
-    {
-     "src": "https://cdn.shopify.com/s/files/1/1054/3795/4396/files/jameson-taupe-pinecone.webp?v=1791283931",
-     "w": 1600,
-     "h": 2194,
-     "alt": "Photo d'illustration"
-    }
-   ],
+   "images": [],
    "variants": [
     {
      "id": "gid://shopify/ProductVariant/59278005698908",
@@ -2614,11 +2583,7 @@
    "titleEn": "Lines",
    "description": "",
    "rugType": "Mrirt",
-   "image": {
-    "src": "https://cdn.shopify.com/s/files/1/1054/3795/4396/files/austin-oat-pinecone.webp?v=1791283934",
-    "w": 1600,
-    "h": 2195
-   },
+   "image": null,
    "colours": [
     {
      "name": "Laine naturelle + Taupe",
@@ -2637,20 +2602,7 @@
     "200 × 300 cm",
     "250 × 350 cm"
    ],
-   "images": [
-    {
-     "src": "https://cdn.shopify.com/s/files/1/1054/3795/4396/files/austin-oat-pinecone.webp?v=1791283934",
-     "w": 1600,
-     "h": 2195,
-     "alt": "Photo d'illustration"
-    },
-    {
-     "src": "https://cdn.shopify.com/s/files/1/1054/3795/4396/files/mikey-medium-brown-chocolate-brown.webp?v=1791283934",
-     "w": 1600,
-     "h": 2195,
-     "alt": "Photo d'illustration"
-    }
-   ],
+   "images": [],
    "variants": [
     {
      "id": "gid://shopify/ProductVariant/59278006387036",
@@ -2756,11 +2708,7 @@
    "titleEn": "Diamonds",
    "description": "",
    "rugType": "Mrirt",
-   "image": {
-    "src": "https://cdn.shopify.com/s/files/1/1054/3795/4396/files/lattice.webp?v=1791733288",
-    "w": 1600,
-    "h": 2194
-   },
+   "image": null,
    "colours": [
     {
      "name": "Laine naturelle + Brun chocolat",
@@ -2779,20 +2727,7 @@
     "200 × 300 cm",
     "250 × 350 cm"
    ],
-   "images": [
-    {
-     "src": "https://cdn.shopify.com/s/files/1/1054/3795/4396/files/lattice.webp?v=1791733288",
-     "w": 1600,
-     "h": 2194,
-     "alt": "Photo d'illustration"
-    },
-    {
-     "src": "https://cdn.shopify.com/s/files/1/1054/3795/4396/files/ridgeline-chocolate-brown-amber.webp?v=1791283937",
-     "w": 1600,
-     "h": 2194,
-     "alt": "Photo d'illustration"
-    }
-   ],
+   "images": [],
    "variants": [
     {
      "id": "gid://shopify/ProductVariant/59278006845788",
@@ -2898,11 +2833,7 @@
    "titleEn": "Graphic",
    "description": "",
    "rugType": "Mrirt",
-   "image": {
-    "src": "https://cdn.shopify.com/s/files/1/1054/3795/4396/files/weft-chocolate-brown-sienna.webp?v=1791283940",
-    "w": 1600,
-    "h": 2194
-   },
+   "image": null,
    "colours": [
     {
      "name": "Sable + Taupe",
@@ -2921,20 +2852,7 @@
     "200 × 300 cm",
     "250 × 350 cm"
    ],
-   "images": [
-    {
-     "src": "https://cdn.shopify.com/s/files/1/1054/3795/4396/files/weft-chocolate-brown-sienna.webp?v=1791283940",
-     "w": 1600,
-     "h": 2194,
-     "alt": "Photo d'illustration"
-    },
-    {
-     "src": "https://cdn.shopify.com/s/files/1/1054/3795/4396/files/sundial-oxblood-taupe.webp?v=1791283940",
-     "w": 1600,
-     "h": 2194,
-     "alt": "Photo d'illustration"
-    }
-   ],
+   "images": [],
    "variants": [
     {
      "id": "gid://shopify/ProductVariant/59278007239004",
