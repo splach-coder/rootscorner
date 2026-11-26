@@ -1,6 +1,6 @@
 {
- "pulledAt": "2026-11-15T23:32:46.794Z",
- "hash": "8844d9a1a8c21d57",
+ "pulledAt": "2026-11-26T18:37:25.062Z",
+ "hash": "ff6691918742cf2e",
  "pieces": {
   "handcrafted-wood-stool---cote-d-ivoire": {
    "price": 480,
@@ -1171,7 +1171,7 @@
   },
   "handmade-pottery-vase-made-in-morocco": {
    "price": 165,
-   "available": true,
+   "available": false,
    "title": "Vase sculptural en céramique, Maroc",
    "text": [
     "Vase marocain en céramique composé de plusieurs formes tubulaires.",
