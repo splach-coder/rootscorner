@@ -8,6 +8,8 @@ import { cartLines, cartTotal } from "@/lib/cart";
 import { formatPrice, imagePath } from "@/lib/catalog";
 import { displayName } from "@/lib/specs";
 import EmailText from "./EmailText";
+import { MADE_TO_ORDER } from "@/lib/copy-v2";
+import { RUG_PREFIX } from "@/lib/rugs";
 import { paymentReady, startCheckout } from "@/lib/checkout";
 import { rememberCheckout } from "@/lib/cart-sync";
 import type { Locale } from "@/lib/dictionaries";
@@ -48,6 +50,9 @@ export default function CheckoutOrder({
 }) {
   const { slugs, ready, remove } = useCart();
   const [state, setState] = useState<"idle" | "sending" | "not-connected" | "failed">("idle");
+  /** V9: a made-to-order rug must be acknowledged before payment. */
+  const [madeOk, setMadeOk] = useState(false);
+  const hasRug = slugs.some((s) => s.startsWith(RUG_PREFIX));
 
   const lines = cartLines(slugs, locale);
   const { total } = cartTotal(lines, locale);
@@ -149,11 +154,21 @@ export default function CheckoutOrder({
           <EmailText text={t.shippingNote} />
         </p>
 
+        {hasRug && (
+          <>
+            <p className="checkout-made">{MADE_TO_ORDER.cart[locale]}</p>
+            <label className="checkout-confirm">
+              <input type="checkbox" checked={madeOk} onChange={(e) => setMadeOk(e.target.checked)} />
+              <span>{MADE_TO_ORDER.confirm[locale]}</span>
+            </label>
+          </>
+        )}
+
         <button
           type="button"
           className="checkout-pay label"
           onClick={onPay}
-          disabled={state === "sending"}
+          disabled={state === "sending" || (hasRug && !madeOk)}
         >
           {t.pay}
         </button>

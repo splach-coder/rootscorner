@@ -2,6 +2,7 @@ import Image from "@/components/Img";
 import HeroMedia from "@/components/HeroMedia";
 import RugBrowser from "@/components/RugBrowser";
 import RugCard from "@/components/RugCard";
+import RugDetails from "@/components/RugDetails";
 import { allRugSeries } from "@/lib/rugs";
 import { rugWall } from "@/lib/rug-wall";
 import { rugLabels } from "@/lib/rug-labels";
@@ -123,17 +124,7 @@ export default async function MrirtPage({
       layout: "list",
       ...choices.series,
     },
-    {
-      name: "texture",
-      label: t.rugs.axes.texture,
-      hint: t.rugs.axisNotes.texture,
-      no: "03",
-      kind: "choice",
-      layout: "list",
-      options: m.textureOptions.map((value) => ({ value })),
-      placeholder: fr ? "Choisir une texture" : "Choose a texture",
-    },
-    { name: "guidance", label: m.guidance, no: "04", kind: "check", defaultValue: m.guidanceYes },
+    { name: "guidance", label: m.guidance, no: "03", kind: "check", defaultValue: m.guidanceYes },
     { name: "name", label: t.form.name, required: true },
     { name: "email", label: t.form.email, kind: "email" as const, required: true },
     { name: "message", label: t.form.message, kind: "textarea" as const },
@@ -212,6 +203,13 @@ export default async function MrirtPage({
         </section>
       )}
 
+      {/* --- V9 (26 Nov): "Les détails" right under the collections, where the
+           client drew her green cross — the four things a visitor must read
+           before choosing, which sat at the foot of each rug page. --- */}
+      <div className="rugp rugs-details-on-landing">
+        <RugDetails locale={lang} heading={rl.detailsHeading} id="details" />
+      </div>
+
       {/* --- The rug itself — what a Mrirt rug is, before any choice.
 
            The label, the wool, the women who weave it, and the way through to
@@ -228,7 +226,7 @@ export default async function MrirtPage({
           {/* The client will send a photograph of the women weaving; until
               then the house's own dyed yarn, with no caption tying it to a
               claim. */}
-          <figure className="mrirt-yarn">
+          <figure className="mrirt-yarn mrirt-yarn-bw">
             <Reveal variant="frame" delay={140} className="frame mrirt-yarn-frame">
               <Image
                 src="/place/rugs-rail.jpg"
@@ -308,8 +306,8 @@ export default async function MrirtPage({
               <Image
                 src={RUG_SHOTS.room}
                 alt={t.mrirtPage.roomAlt}
-                width={1206}
-                height={1889}
+                width={1800}
+                height={2700}
                 sizes="(max-width: 900px) 100vw, 44vw"
               />
             </Reveal>

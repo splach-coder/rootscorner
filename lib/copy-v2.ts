@@ -246,9 +246,9 @@ export const MRIRT = {
   hands: {
     eyebrow: t("Les mains derrière nos tapis", "The hands behind our rugs"),
     // V6 (17 Oct): the client's new text, verbatim.
-    // V8 (13 Nov): the client's shorter text, verbatim, and a heading that
-    // names what the section is about.
-    heading: t("Le savoir-faire de Mrirt", "The craft of Mrirt"),
+    // V8 (13 Nov): the client's shorter text, verbatim. V9 (26 Nov): she
+    // asked to keep her heading "Là où le geste devient matière".
+    heading: t("Là où le geste devient matière", "Where the gesture becomes material"),
     body: [
       t(
         "À Mrirt, au cœur du Moyen Atlas, le tissage fait partie d’un savoir-faire ancestral, transmis de génération en génération.",
@@ -292,8 +292,8 @@ export const MRIRT = {
     {
       q: t("Quels sont les délais de confection ?", "How long does a rug take to make?"),
       a: t(
-        "Les délais varient selon les dimensions et le modèle choisi. Une estimation vous sera communiquée avant toute confirmation de commande.",
-        "It depends on the dimensions and the model chosen. You will receive an estimate before any order is confirmed.",
+        "Chaque tapis est fabriqué sur mesure : comptez 2 à 3 mois de fabrication avant l’expédition. Le délai de transport s’y ajoute.",
+        "Each rug is made to order: allow 2 to 3 months of making before shipping. The transport time comes on top.",
       ),
     },
     {
@@ -332,9 +332,14 @@ export const FAQ: { id: string; title: Both; items: { q: Both; a: Both[] }[] }[]
             "Pour les pièces disponibles, les délais estimés sont de 1 à 2 semaines au Maroc et de 2 à 8 semaines à l’international, selon la destination et les caractéristiques de l’objet.",
             "For available pieces, estimated delivery is 1 to 2 weeks in Morocco and 2 to 8 weeks internationally, depending on the destination and the object.",
           ),
+          // V9 (26 Nov): making time apart from transport; FedEx on request.
           t(
-            "Pour les tapis réalisés sur mesure, les délais de fabrication et de livraison dépendent des dimensions, du modèle et du travail de tissage. Une estimation vous sera communiquée avant la confirmation de votre commande.",
-            "For made-to-measure rugs, making and delivery times depend on the dimensions, the model and the weaving. You will receive an estimate before your order is confirmed.",
+            "Les tapis Mrirt sont fabriqués sur mesure : comptez 2 à 3 mois de fabrication avant l’expédition, auxquels s’ajoute le délai de transport.",
+            "Mrirt rugs are made to order: allow 2 to 3 months of making before shipping, plus the transport time.",
+          ),
+          t(
+            "Sur demande, un envoi express FedEx est possible : environ 2 à 3 jours de transport, tarif communiqué sur demande.",
+            "On request, FedEx express shipping is possible: about 2 to 3 days of transport, rate given on request.",
           ),
         ],
       },
@@ -559,4 +564,129 @@ export const CARE_GUIDE = {
     },
   ],
   link: t("Voir le guide d’entretien", "See the care guide"),
+};
+
+/**
+ * V9 (26 Nov) — "Les détails" of a Mrirt rug, the client's own four texts,
+ * verbatim in French. Shown on /mrirt right under the collections (her green
+ * cross) and on every rug page. `link` closes the fourth with the way to the
+ * made-to-measure form.
+ */
+export const RUG_DETAILS: {
+  key: string;
+  title: Both;
+  body: Both[];
+  link?: Both;
+  src: string;
+  w: number;
+  h: number;
+}[] = [
+  {
+    key: "unique",
+    title: t("Chaque pièce est unique", "Each piece is unique"),
+    body: [
+      t(
+        "Chaque tapis est tissé à la main et possède ses propres nuances. De légères variations de dimensions, de couleurs et de texture peuvent apparaître d’une pièce à l’autre. Ces particularités font partie de son caractère et témoignent de son authenticité.",
+        "Each rug is woven by hand and has its own nuances. Slight variations in size, colour and texture can appear from one piece to the next. These particularities are part of its character and bear witness to its authenticity.",
+      ),
+      t(
+        "Les couleurs peuvent également légèrement varier selon les écrans.",
+        "Colours may also vary slightly from one screen to another.",
+      ),
+    ],
+    src: "/rugs/rug-fire-card.jpg",
+    w: 1800,
+    h: 2250,
+  },
+  {
+    key: "wool",
+    title: t("La laine", "The wool"),
+    body: [
+      t(
+        "Une laine naturelle, sélectionnée pour sa douceur et sa texture généreuse. Son toucher moelleux, son relief et sa densité confèrent à chaque tapis une présence particulière. Une matière vivante, pensée pour traverser le temps.",
+        "A natural wool, chosen for its softness and its generous texture. Its plush feel, its relief and its density give every rug a presence of its own. A living material, made to last through time.",
+      ),
+    ],
+    src: "/rugs/mrirt-pile-trim.jpg",
+    w: 784,
+    h: 784,
+  },
+  {
+    key: "weaving",
+    title: t("Le tissage", "The weaving"),
+    body: [
+      t(
+        "Chaque tapis prend forme au fil d’un travail minutieux réalisé à la main. Le geste, le temps et le savoir-faire des artisanes donnent naissance à une pièce singulière, où chaque détail compte.",
+        "Each rug takes shape through meticulous work done by hand. The gesture, the time and the skill of the women weavers give birth to a singular piece, where every detail counts.",
+      ),
+    ],
+    src: "/rugs/mrirt-rug.jpg",
+    w: 1800,
+    h: 3200,
+  },
+  {
+    key: "custom",
+    title: t("À votre mesure", "Made to your measure"),
+    body: [
+      t(
+        "Choisissez parmi nos collections les dimensions, les couleurs et les modèles proposés. Pour un projet particulier, une autre dimension, un motif ou une texture spécifique, nous réalisons également des tapis sur mesure.",
+        "Choose from the sizes, colours and designs offered in our collections. For a particular project, another size, a specific pattern or texture, we also make rugs to measure.",
+      ),
+    ],
+    link: t("Décrivez-nous votre projet dans la rubrique « Tapis sur mesure ».", "Describe your project in the “Made-to-measure rugs” section."),
+    src: "/rugs/series/floor-shelves.jpg",
+    w: 1600,
+    h: 2400,
+  },
+];
+
+/**
+ * V9 (26 Nov), "très important": a Mrirt rug is made to order. Said on every
+ * rug page, in the cart and on the checkout page, before payment.
+ */
+export const MADE_TO_ORDER = {
+  title: t("Tapis fabriqué sur mesure", "Made-to-order rug"),
+  lines: [
+    t("Délai de fabrication : 2 à 3 mois.", "Making time: 2 to 3 months."),
+    t(
+      "Ce tapis n’est pas disponible immédiatement en stock.",
+      "This rug is not available immediately from stock.",
+    ),
+  ],
+  cart: t(
+    "Les tapis Mrirt sont fabriqués sur mesure : comptez 2 à 3 mois de fabrication avant l’expédition. Ils ne sont pas disponibles immédiatement en stock.",
+    "Mrirt rugs are made to order: allow 2 to 3 months of making before shipping. They are not available immediately from stock.",
+  ),
+  confirm: t(
+    "J’ai bien compris que mon tapis est fabriqué sur mesure, avec un délai de fabrication de 2 à 3 mois avant son expédition.",
+    "I understand that my rug is made to order, with a making time of 2 to 3 months before it ships.",
+  ),
+};
+
+/**
+ * V9 (26 Nov): the client's Tamegroute text, verbatim, on the Pottery and
+ * Ceramics page.
+ */
+export const TAMEGROUTE = {
+  eyebrow: t("Tamegroute", "Tamegroute"),
+  heading: t("L’art de la terre", "The art of clay"),
+  body: [
+    t(
+      "Façonnées à la main dans le village de Tamegroute, au sud du Maroc, ces pièces en céramique sont le fruit d’un savoir-faire ancestral transmis de génération en génération.",
+      "Shaped by hand in the village of Tamegroute, in southern Morocco, these ceramic pieces are the fruit of an ancestral craft passed down from generation to generation.",
+    ),
+    t(
+      "Reconnaissables à leurs nuances naturelles et leurs irrégularités singulières, elles racontent l’histoire d’un artisanat marocain authentique.",
+      "Recognisable by their natural shades and their singular irregularities, they tell the story of an authentic Moroccan craft.",
+    ),
+    t(
+      "Chaque pièce possède son propre caractère. Les variations de teintes, les aspérités et les petites imperfections témoignent de leur fabrication artisanale et font toute leur beauté.",
+      "Each piece has its own character. The variations in shade, the rough patches and the small imperfections bear witness to their handmade origin, and are what make them beautiful.",
+    ),
+    t(
+      "Bien plus que de simples objets décoratifs, les céramiques de Tamegroute sont des pièces de caractère, chargées d’histoire, qui traversent le temps.",
+      "Far more than simple decorative objects, Tamegroute ceramics are pieces of character, steeped in history, that stand the test of time.",
+    ),
+    t("Chaque pièce est unique.", "Each piece is unique."),
+  ],
 };

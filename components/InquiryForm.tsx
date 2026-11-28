@@ -32,7 +32,8 @@ export type InquiryField = {
    * text box, because a made-to-measure rug can always be something the list
    * does not name.
    */
-  options?: { value: string; swatch?: string[] }[];
+  /** `label` is what is shown when it differs from the value sent (V9: a size with its inches and feet). */
+  options?: { value: string; label?: string; swatch?: string[] }[];
   layout?: "list" | "grid";
   other?: { label: string; hint: string };
   /** Shown in the closed row before anything is chosen. For `file`, the
@@ -513,7 +514,7 @@ function ChoiceField({ field }: { field: InquiryField }) {
       >
         {chosen?.swatch && <Swatch colours={chosen.swatch} />}
         <span className="label choice-current-text">
-          {chosen ? chosen.value : isOther ? field.other?.label : field.placeholder}
+          {chosen ? (chosen.label ?? chosen.value) : isOther ? field.other?.label : field.placeholder}
         </span>
         <span className="choice-caret" aria-hidden="true" />
       </button>
@@ -536,7 +537,7 @@ function ChoiceField({ field }: { field: InquiryField }) {
               }}
             />
             {option.swatch && <Swatch colours={option.swatch} />}
-            <span className="label">{option.value}</span>
+            <span className="label">{option.label ?? option.value}</span>
           </label>
         ))}
         {field.other && (

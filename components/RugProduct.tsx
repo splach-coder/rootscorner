@@ -4,6 +4,8 @@ import type { ReactNode } from "react";
 import Reveal from "./Reveal";
 import MoreRugs from "./MoreRugs";
 import EmailText from "./EmailText";
+import RugDetails from "./RugDetails";
+import { MADE_TO_ORDER } from "@/lib/copy-v2";
 import RugGallery from "./RugGallery";
 import { RUG_SHOTS } from "@/lib/catalog";
 import { getDictionary, type Locale } from "@/lib/dictionaries";
@@ -16,7 +18,6 @@ const REEL = [
   { src: "/rugs/series/floor-fire.jpg", w: 1600, h: 2400 },
   { src: "/rugs/interior-fire.jpg", w: 1800, h: 2700 },
   { src: "/rugs/series/floor-shelves.jpg", w: 1600, h: 2400 },
-  { src: "/rugs/mrirt-room.jpg", w: 1206, h: 1889 },
 ];
 
 export type RugImage = { src: string; w: number; h: number; alt: string };
@@ -53,6 +54,7 @@ export default function RugProduct({
   specs,
   order,
   exclude,
+  madeToOrder = false,
 }: {
   locale: Locale;
   crumbs: { label: string; href: string }[];
@@ -64,6 +66,8 @@ export default function RugProduct({
   specs?: ReactNode;
   order: ReactNode;
   exclude: { piece?: string; series?: string };
+  /** V9: a rug woven to order (a collection), not one already woven. */
+  madeToOrder?: boolean;
 }) {
   const t = getDictionary(locale);
   const l = rugLabels(locale);
@@ -71,19 +75,6 @@ export default function RugProduct({
   const wa = whatsappHref(title);
   const help = wa ?? `/${locale}/mrirt#sur-mesure`;
 
-  const details: { key: string; title: string; body: string; src: string; w: number; h: number }[] = [
-    {
-      key: "unique",
-      title: l.details.unique,
-      body: faq.variations,
-      src: (images[1] ?? images[0])?.src ?? RUG_SHOTS.pile,
-      w: (images[1] ?? images[0])?.w ?? 784,
-      h: (images[1] ?? images[0])?.h ?? 784,
-    },
-    { key: "wool", title: l.details.wool, body: t.rugs.wool, src: RUG_SHOTS.pile, w: 784, h: 784 },
-    { key: "weaving", title: l.details.weaving, body: t.rugs.body[0], src: RUG_SHOTS.rug, w: 1800, h: 3200 },
-    { key: "custom", title: l.details.custom, body: faq.choose, src: RUG_SHOTS.room, w: 1206, h: 1889 },
-  ];
 
   return (
     <>
@@ -109,6 +100,14 @@ export default function RugProduct({
               </div>
               {line && <p className="rugp-line">{line}</p>}
               {note && <p className="rug-note">{note}</p>}
+              {madeToOrder && (
+                <div className="rug-made" role="note">
+                  <p className="label rug-made-title">{MADE_TO_ORDER.title[locale]}</p>
+                  {MADE_TO_ORDER.lines.map((line, i) => (
+                    <p key={i}>{line[locale]}</p>
+                  ))}
+                </div>
+              )}
 
               {specs}
 
@@ -158,23 +157,8 @@ export default function RugProduct({
           </div>
         </div>
 
-        {/* --- 2. Les détails. --- */}
-        <section className="rugp-details" id="tissage">
-          <h2 className="display d-1 rugp-h">{l.detailsHeading}</h2>
-          <div className="rugp-details-grid">
-            {details.map((d) => (
-              <Reveal key={d.key} className="rugp-detail">
-                <div className="rugp-detail-said">
-                  <h3 className="display d-3">{d.title}</h3>
-                  <p>{d.body}</p>
-                </div>
-                <div className="rugp-detail-plate">
-                  <Image src={d.src} alt="" width={d.w} height={d.h} sizes="(max-width: 700px) 50vw, 16vw" />
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </section>
+        {/* --- 2. Les détails: the client's four texts (V9), shared with /mrirt. --- */}
+        <RugDetails locale={locale} heading={l.detailsHeading} id="tissage" />
 
         {/* --- 3. Help, in a ruled box. --- */}
         <section className="rugp-help">

@@ -76,7 +76,8 @@ export const PIECE_TEXT: Record<string, PieceText> = {
   "handmade-wooden-stool": {
     // The record: "Antique Bamileke royal wooden stool from Cameroon, dating
     // back to the first half of the 20th century."
-    name: { fr: "Tabouret royal Bamileke, Cameroun", en: "Bamileke royal stool, Cameroon" },
+    // V9 (26 Nov): her naming; origin and carving go in the text, not the title.
+    name: { fr: "Cameroon Stool N° 01", en: "Cameroon Stool N° 01" },
     origin: { fr: "Cameroun, tradition Bamileke", en: "Cameroon, Bamileke tradition" },
     nature: "antique",
     period: { fr: "Première moitié du XXᵉ siècle", en: "First half of the 20th century" },
@@ -87,18 +88,19 @@ export const PIECE_TEXT: Record<string, PieceText> = {
   "wooden-carved-stool": {
     // The record: "Origin: Bandama Valley (Ivory Coast), 20th century" and
     // "This vintage piece…".
-    name: { fr: "Tabouret en bois noir verni, Côte d’Ivoire", en: "Black varnished wooden stool, Côte d’Ivoire" },
+    // V9: none of the stools is varnished or gilded.
+    name: { fr: "Tabouret en bois noir, Côte d’Ivoire", en: "Black wooden stool, Côte d’Ivoire" },
     origin: { fr: "Côte d’Ivoire", en: "Côte d’Ivoire" },
     region: { fr: "Vallée du Bandama", en: "Bandama Valley" },
     nature: "vintage",
     period: { fr: "XXᵉ siècle", en: "20th century" },
   },
   "handcrafted-stool": {
-    name: { fr: "Tabouret en bois brun au liseré doré", en: "Brown wooden stool with a gilded rim" },
+    name: { fr: "Tabouret en bois brun", en: "Brown wooden stool" },
     nature: "artisanal",
   },
   "handcrafted-varnished-wooden-stool": {
-    name: { fr: "Tabouret ajouré en bois verni", en: "Openwork varnished wooden stool" },
+    name: { fr: "Tabouret ajouré en bois", en: "Openwork wooden stool" },
     nature: "artisanal",
   },
   "handcrafted-wooden-stool": {
@@ -106,7 +108,7 @@ export const PIECE_TEXT: Record<string, PieceText> = {
     nature: "artisanal",
   },
   "handcrafted-stool-from-cameroon": {
-    name: { fr: "Tabouret traditionnel, Cameroun", en: "Traditional stool, Cameroon" },
+    name: { fr: "Cameroon Stool N° 02", en: "Cameroon Stool N° 02" },
     origin: { fr: "Cameroun", en: "Cameroon" },
     nature: "artisanal",
   },

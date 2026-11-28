@@ -10,6 +10,8 @@ import { displayName, factOf, originOf } from "@/lib/specs";
 import { whatsappHref } from "@/lib/site";
 import { Picto } from "./BrandMarks";
 import EmailText from "./EmailText";
+import { MADE_TO_ORDER } from "@/lib/copy-v2";
+import { RUG_PREFIX } from "@/lib/rugs";
 import type { Locale } from "@/lib/dictionaries";
 
 export type CartLabels = {
@@ -59,6 +61,8 @@ export default function CartPanel({
   const returnTo = useRef<HTMLElement | null>(null);
 
   const lines = cartLines(slugs, locale);
+  /** V9: a Mrirt rug in the cart is made to order; say so before payment. */
+  const hasRug = slugs.some((s) => s.startsWith(RUG_PREFIX));
   const { total } = cartTotal(lines, locale);
   const wa = whatsappHref();
 
@@ -223,6 +227,7 @@ export default function CartPanel({
               <p className="cart-note">
                 <EmailText text={t.shippingNote} />
               </p>
+              {hasRug && <p className="cart-made">{MADE_TO_ORDER.cart[locale]}</p>}
               <Link href={`/${locale}/checkout`} className="cart-checkout label" onClick={() => setOpen(false)}>
                 <span>{t.checkout}</span>
                 <span className="cart-checkout-sum">{total}</span>

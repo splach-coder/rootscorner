@@ -1,6 +1,7 @@
 import type { Locale } from "@/lib/dictionaries";
 import live from "@/docs/shopify-live.json";
 import { allRugSeries, colourName, seriesTitle } from "@/lib/rugs";
+import { rugSizeLabel } from "@/lib/units";
 
 /**
  * The Mrirt series on the made-to-order form — FROM SHOPIFY.
@@ -53,7 +54,7 @@ export function rugChoices(locale: Locale) {
     })),
   );
   // Every size any series offers, in the order she lists them.
-  const sizes = [...new Set(SERIES.flatMap((s) => s.sizes))].map((value) => ({ value }));
+  const sizes = [...new Set(SERIES.flatMap((s) => s.sizes))].map((value) => ({ value, label: rugSizeLabel(value, locale) }));
 
   return {
     series: {

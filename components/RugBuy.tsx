@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import AddToCart from "./AddToCart";
 import type { RugSeries } from "@/lib/rugs";
+import { rugSizeLabel } from "@/lib/units";
 
 type Labels = {
   colour: string;
@@ -127,9 +128,9 @@ export default function RugBuy({
           id="rug-size"
           label={labels.size}
           value={size}
-          display={size}
+          display={rugSizeLabel(size, locale === "fr" ? "fr" : "en")}
           layout="grid"
-          options={series.sizes.map((z) => ({ value: z, label: z }))}
+          options={series.sizes.map((z) => ({ value: z, label: rugSizeLabel(z, locale === "fr" ? "fr" : "en") }))}
           onChange={setSize}
           note={labels.leadNote}
         />

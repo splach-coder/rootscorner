@@ -71,9 +71,9 @@ export function rugLabels(locale: Locale) {
     craftLink: fr ? "Le tissage" : "The weaving",
     leadKey: fr ? "Délai" : "Lead time",
     leadBody: fr
-      ? "Chaque tapis Mrirt est tissé entièrement à la main, sur commande, par une coopérative de femmes du Moyen Atlas. Le délai dépend de la taille et du tissage : il vous est confirmé avec le devis, avant tout engagement."
-      : "Every Mrirt rug is woven entirely by hand, to order, by a women’s cooperative in the Middle Atlas. The time depends on the size and the weaving: it is confirmed with your quote, before you commit to anything.",
-    leadNote: fr ? "Délai confirmé avec le devis, selon la taille." : "Lead time confirmed with the quote, by size.",
+      ? "Chaque tapis Mrirt est tissé entièrement à la main, sur commande, par une coopérative de femmes du Moyen Atlas. Délai de fabrication : 2 à 3 mois, avant l’expédition."
+      : "Every Mrirt rug is woven entirely by hand, to order, by a women’s cooperative in the Middle Atlas. Making time: 2 to 3 months, before shipping.",
+    leadNote: fr ? "Fabrication sur mesure : 2 à 3 mois." : "Made to order: 2 to 3 months.",
     variationsKey: fr ? "Variations naturelles" : "Natural variations",
     helpKey: fr ? "Besoin d’aide ? Parlez-nous de votre tapis" : "Need help? Talk to us about your rug",
     helpBody: fr

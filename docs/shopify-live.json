@@ -1,6 +1,6 @@
 {
- "pulledAt": "2026-11-26T18:37:25.062Z",
- "hash": "ff6691918742cf2e",
+ "pulledAt": "2026-11-28T22:40:00.036Z",
+ "hash": "e334607320adfcc4",
  "pieces": {
   "handcrafted-wood-stool---cote-d-ivoire": {
    "price": 480,
@@ -160,8 +160,9 @@
   "handmade-wooden-stool": {
    "price": 480,
    "available": true,
-   "title": "Tabouret sculpté bamiléké, Cameroun",
+   "title": "Cameroon Stool N° 01",
    "text": [
+    "Sculpté dans le bois et fabriqué au Cameroun.",
     "Inspiré de la tradition sculpturale bamiléké de l’ouest du Cameroun, ce tabouret se distingue par sa structure ajourée, ses motifs géométriques et son travail du bois en relief. Sa silhouette sculpturale et sa patine profonde en font une pièce de caractère, entre artisanat traditionnel et art décoratif.",
     "Les traces d’usure, les irrégularités du bois et les variations de teinte font partie de son charme et soulignent son caractère unique. Chaque marque raconte la vie de la matière et participe à l’authenticité de cette pièce singulière.",
     "Entretien : nettoyer délicatement avec un chiffon doux et sec. Éviter les produits abrasifs et l’exposition prolongée à l’humidité."
@@ -192,8 +193,8 @@
      "alt": null
     }
    ],
-   "enTitle": "Carved Bamileke stool, Cameroon",
    "enText": [
+    "Carved from wood and made in Cameroon.",
     "Inspired by the Bamileke sculptural tradition of western Cameroon, this stool stands out for its openwork structure, its geometric motifs and its wood carved in relief. Its sculptural silhouette and deep patina make it a piece of character, between traditional craft and decorative art.",
     "The signs of wear, the irregularities of the wood and the variations in tone are part of its charm and underline its unique character. Every mark tells the life of the material and adds to the authenticity of this singular piece.",
     "Care: clean gently with a soft, dry cloth. Avoid abrasive products and prolonged exposure to damp."
@@ -275,7 +276,7 @@
   "wooden-carved-stool": {
    "price": 480,
    "available": true,
-   "title": "Tabouret en bois noir verni, Côte d’Ivoire",
+   "title": "Tabouret en bois noir, Côte d’Ivoire",
    "text": [
     "Sculpté dans le bois, ce tabouret séduit par ses lignes singulières, sa patine naturelle et son caractère brut.",
     "Ses irrégularités, ses marques du temps et ses petites imperfections font toute son authenticité. Chaque pièce est unique, façonnée par la main de l’artisan et le temps qui passe.",
@@ -307,7 +308,7 @@
      "alt": null
     }
    ],
-   "enTitle": "Black varnished wooden stool, Côte d’Ivoire",
+   "enTitle": "Black wooden stool, Côte d’Ivoire",
    "enText": [
     "Carved from wood, this stool draws you in with its singular lines, its natural patina and its raw character.",
     "Its irregularities, the marks of time and its small imperfections are what make it authentic. Each piece is unique, shaped by the artisan’s hand and by the passing of time.",
@@ -333,7 +334,7 @@
   "handcrafted-stool": {
    "price": 480,
    "available": true,
-   "title": "Tabouret en bois brun au liseré doré",
+   "title": "Tabouret en bois brun",
    "text": [
     "Sculpté dans le bois, ce tabouret séduit par ses lignes singulières, sa patine naturelle et son caractère brut.",
     "Ses irrégularités, ses marques du temps et ses petites imperfections font toute son authenticité. Chaque pièce est unique, façonnée par la main de l’artisan et le temps qui passe.",
@@ -377,7 +378,7 @@
      "alt": null
     }
    ],
-   "enTitle": "Brown wooden stool with a gilded rim",
+   "enTitle": "Brown wooden stool",
    "enText": [
     "Carved from wood, this stool draws you in with its singular lines, its natural patina and its raw character.",
     "Its irregularities, the marks of time and its small imperfections are what make it authentic. Each piece is unique, shaped by the artisan’s hand and by the passing of time.",
@@ -398,7 +399,7 @@
   "handcrafted-varnished-wooden-stool": {
    "price": 300,
    "available": false,
-   "title": "Tabouret ajouré en bois verni",
+   "title": "Tabouret ajouré en bois",
    "text": [
     "Sculpté dans le bois, ce tabouret séduit par ses lignes singulières, sa patine naturelle et son caractère brut.",
     "Ses irrégularités, ses marques du temps et ses petites imperfections font toute son authenticité. Chaque pièce est unique, façonnée par la main de l’artisan et le temps qui passe.",
@@ -436,7 +437,7 @@
      "alt": null
     }
    ],
-   "enTitle": "Openwork varnished wooden stool",
+   "enTitle": "Openwork wooden stool",
    "enText": [
     "Carved from wood, this stool draws you in with its singular lines, its natural patina and its raw character.",
     "Its irregularities, the marks of time and its small imperfections are what make it authentic. Each piece is unique, shaped by the artisan’s hand and by the passing of time.",
@@ -515,8 +516,9 @@
   "handcrafted-stool-from-cameroon": {
    "price": 480,
    "available": true,
-   "title": "Tabouret sculpté du Cameroun",
+   "title": "Cameroon Stool N° 02",
    "text": [
+    "Fabriqué au Cameroun.",
     "Sculpté dans le bois, ce tabouret séduit par ses lignes singulières, sa patine naturelle et son caractère brut.",
     "Ses irrégularités, ses marques du temps et ses petites imperfections font toute son authenticité. Chaque pièce est unique, façonnée par la main de l’artisan et le temps qui passe.",
     "Une pièce sculpturale où la beauté réside aussi dans l’imperfection."
@@ -553,8 +555,8 @@
      "alt": null
     }
    ],
-   "enTitle": "Carved stool from Cameroon",
    "enText": [
+    "Made in Cameroon.",
     "Carved from wood, this stool draws you in with its singular lines, its natural patina and its raw character.",
     "Its irregularities, the marks of time and its small imperfections are what make it authentic. Each piece is unique, shaped by the artisan’s hand and by the passing of time.",
     "A sculptural piece where beauty also lies in imperfection."
@@ -578,9 +580,7 @@
    "available": true,
    "title": "Tabouret Dogon",
    "text": [
-    "Sculpté dans le bois, ce tabouret séduit par ses lignes singulières, sa patine naturelle et son caractère brut.",
-    "Ses irrégularités, ses marques du temps et ses petites imperfections font toute son authenticité. Chaque pièce est unique, façonnée par la main de l’artisan et le temps qui passe.",
-    "Une pièce sculpturale où la beauté réside aussi dans l’imperfection."
+    "Un beau tabouret en bois fabriqué dans un seul bloc par l’ethnie Dogon du Mali. Ancien symbole d’autorité, il est réalisé dans un bois de qualité et finement sculpté, représentant la riche cosmogonie Dogon. Sa belle patine et son design original ajoutent une touche de caractère et de créativité à votre intérieur."
    ],
    "images": [
     {
@@ -610,9 +610,7 @@
    ],
    "enTitle": "Dogon stool",
    "enText": [
-    "Carved from wood, this stool draws you in with its singular lines, its natural patina and its raw character.",
-    "Its irregularities, the marks of time and its small imperfections are what make it authentic. Each piece is unique, shaped by the artisan’s hand and by the passing of time.",
-    "A sculptural piece where beauty also lies in imperfection."
+    "A beautiful wooden stool made from a single block by the Dogon people of Mali. Once a symbol of authority, it is made from quality wood and finely carved, depicting the rich Dogon cosmogony. Its beautiful patina and original design add a touch of character and creativity to your interior."
    ],
    "facts": {
     "fr": {
@@ -631,9 +629,7 @@
    "available": true,
    "title": "Tabouret Sénoufo",
    "text": [
-    "Sculpté dans le bois, ce tabouret séduit par ses lignes singulières, sa patine naturelle et son caractère brut.",
-    "Ses irrégularités, ses marques du temps et ses petites imperfections font toute son authenticité. Chaque pièce est unique, façonnée par la main de l’artisan et le temps qui passe.",
-    "Une pièce sculpturale où la beauté réside aussi dans l’imperfection."
+    "Le tabouret Sénoufo est un meuble traditionnel originaire de la culture Sénoufo, principalement présente en Côte d’Ivoire et au Mali. Entièrement sculpté dans une seule et unique pièce de bois, il est utilisé comme pièce polyvalente dans la maison, servant aussi bien de tabouret que de bout de canapé."
    ],
    "images": [
     {
@@ -657,9 +653,7 @@
    ],
    "enTitle": "Senufo stool",
    "enText": [
-    "Carved from wood, this stool draws you in with its singular lines, its natural patina and its raw character.",
-    "Its irregularities, the marks of time and its small imperfections are what make it authentic. Each piece is unique, shaped by the artisan’s hand and by the passing of time.",
-    "A sculptural piece where beauty also lies in imperfection."
+    "The Senufo stool is a traditional piece of furniture from the Senufo culture, found mainly in Côte d’Ivoire and Mali. Carved entirely from one single piece of wood, it is a versatile piece in the home, used as a stool as well as a side table."
    ],
    "facts": {
     "fr": {
@@ -2341,69 +2335,11 @@
    }
   }
  },
- "extra": [
-  {
-   "slug": "tapis-laine-sable-carreaux-ocre",
-   "variantId": "gid://shopify/ProductVariant/59384515035484",
-   "name": "Tapis Mrirt, laine sable, carreaux ocre",
-   "price": 1290,
-   "currency": "EUR",
-   "available": true,
-   "category": "rugs",
-   "description": [
-    "Tapis Mrirt en laine, dans des tons sable, avec un motif géométrique ocre.",
-    "Ce tapis présente un fond de couleur sable, traversé par un motif à carreaux dans des nuances ocre. Le contraste entre les deux couleurs définit sa composition. Les dimensions, la hauteur du velours et les conditions de fabrication doivent être précisées dans la fiche technique."
-   ],
-   "images": [],
-   "enTitle": "Mrirt rug, sand wool, ochre squares",
-   "enText": [
-    "Mrirt wool rug in sand tones, with an ochre geometric pattern.",
-    "This rug has a sand-coloured ground crossed by a check pattern in ochre shades. The contrast between the two colours defines its composition. The dimensions, pile height and making conditions must be given in the technical sheet."
-   ],
-   "facts": {
-    "fr": {
-     "material": "Laine"
-    },
-    "en": {
-     "material": "Wool"
-    }
-   },
-   "rugType": "Mrirt"
-  },
-  {
-   "slug": "tapis-laine-prune-frise",
-   "variantId": "gid://shopify/ProductVariant/59384515101020",
-   "name": "Tapis Mrirt, laine prune, frise",
-   "price": 980,
-   "currency": "EUR",
-   "available": true,
-   "category": "rugs",
-   "description": [
-    "Tapis Mrirt en laine, de couleur prune, orné d’un motif en frise.",
-    "Ce tapis présente une couleur prune dominante, accompagnée d’un motif décoratif en frise. Le dessin est intégré à la composition du tapis. Les dimensions, la hauteur du velours et les éventuelles options de personnalisation doivent être indiquées séparément."
-   ],
-   "images": [],
-   "enTitle": "Mrirt rug, plum wool, border",
-   "enText": [
-    "Mrirt wool rug in plum, with a frieze pattern.",
-    "This rug is mainly plum, with a decorative frieze pattern. The design is part of the rug’s composition. The dimensions, pile height and any customisation options must be stated separately."
-   ],
-   "facts": {
-    "fr": {
-     "material": "Laine"
-    },
-    "en": {
-     "material": "Wool"
-    }
-   },
-   "rugType": "Mrirt"
-  }
- ],
+ "extra": [],
  "rugSeries": [
   {
    "handle": "mrirt-uni",
-   "title": "Uni",
-   "titleEn": "Plain",
+   "title": "Solids",
    "description": "",
    "rugType": "Mrirt",
    "image": null,
@@ -2418,6 +2354,22 @@
     },
     {
      "name": "Taupe",
+     "image": null
+    },
+    {
+     "name": "Noir",
+     "image": null
+    },
+    {
+     "name": "Brun chocolat",
+     "image": null
+    },
+    {
+     "name": "Terracotta",
+     "image": null
+    },
+    {
+     "name": "Sable",
      "image": null
     }
    ],
@@ -2574,13 +2526,204 @@
      "price": 2390,
      "currency": "EUR",
      "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916222812",
+     "colour": "Noir",
+     "size": "60 × 90 cm",
+     "price": 290,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916255580",
+     "colour": "Noir",
+     "size": "80 × 150 cm",
+     "price": 490,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916288348",
+     "colour": "Noir",
+     "size": "120 × 180 cm",
+     "price": 790,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916321116",
+     "colour": "Noir",
+     "size": "160 × 230 cm",
+     "price": 1190,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916353884",
+     "colour": "Noir",
+     "size": "200 × 300 cm",
+     "price": 1690,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916386652",
+     "colour": "Noir",
+     "size": "250 × 350 cm",
+     "price": 2390,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916419420",
+     "colour": "Brun chocolat",
+     "size": "60 × 90 cm",
+     "price": 290,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916452188",
+     "colour": "Brun chocolat",
+     "size": "80 × 150 cm",
+     "price": 490,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916484956",
+     "colour": "Brun chocolat",
+     "size": "120 × 180 cm",
+     "price": 790,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916517724",
+     "colour": "Brun chocolat",
+     "size": "160 × 230 cm",
+     "price": 1190,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916550492",
+     "colour": "Brun chocolat",
+     "size": "200 × 300 cm",
+     "price": 1690,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916583260",
+     "colour": "Brun chocolat",
+     "size": "250 × 350 cm",
+     "price": 2390,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916616028",
+     "colour": "Terracotta",
+     "size": "60 × 90 cm",
+     "price": 290,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916648796",
+     "colour": "Terracotta",
+     "size": "80 × 150 cm",
+     "price": 490,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916681564",
+     "colour": "Terracotta",
+     "size": "120 × 180 cm",
+     "price": 790,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916714332",
+     "colour": "Terracotta",
+     "size": "160 × 230 cm",
+     "price": 1190,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916747100",
+     "colour": "Terracotta",
+     "size": "200 × 300 cm",
+     "price": 1690,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916779868",
+     "colour": "Terracotta",
+     "size": "250 × 350 cm",
+     "price": 2390,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916812636",
+     "colour": "Sable",
+     "size": "60 × 90 cm",
+     "price": 290,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916845404",
+     "colour": "Sable",
+     "size": "80 × 150 cm",
+     "price": 490,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916878172",
+     "colour": "Sable",
+     "size": "120 × 180 cm",
+     "price": 790,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916910940",
+     "colour": "Sable",
+     "size": "160 × 230 cm",
+     "price": 1190,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916943708",
+     "colour": "Sable",
+     "size": "200 × 300 cm",
+     "price": 1690,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091916976476",
+     "colour": "Sable",
+     "size": "250 × 350 cm",
+     "price": 2390,
+     "currency": "EUR",
+     "available": true
     }
    ]
   },
   {
    "handle": "mrirt-lignes",
-   "title": "Lignes",
-   "titleEn": "Lines",
+   "title": "Stripes",
    "description": "",
    "rugType": "Mrirt",
    "image": null,
@@ -2591,6 +2734,22 @@
     },
     {
      "name": "Laine naturelle + Noir",
+     "image": null
+    },
+    {
+     "name": "Laine naturelle + Brun chocolat",
+     "image": null
+    },
+    {
+     "name": "Sable + Taupe",
+     "image": null
+    },
+    {
+     "name": "Terracotta + Brun chocolat",
+     "image": null
+    },
+    {
+     "name": "Terracotta + Brun chocolat + Taupe",
      "image": null
     }
    ],
@@ -2699,13 +2858,204 @@
      "price": 2390,
      "currency": "EUR",
      "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917009244",
+     "colour": "Laine naturelle + Brun chocolat",
+     "size": "60 × 90 cm",
+     "price": 290,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917042012",
+     "colour": "Laine naturelle + Brun chocolat",
+     "size": "80 × 150 cm",
+     "price": 490,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917074780",
+     "colour": "Laine naturelle + Brun chocolat",
+     "size": "120 × 180 cm",
+     "price": 790,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917107548",
+     "colour": "Laine naturelle + Brun chocolat",
+     "size": "160 × 230 cm",
+     "price": 1190,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917140316",
+     "colour": "Laine naturelle + Brun chocolat",
+     "size": "200 × 300 cm",
+     "price": 1690,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917173084",
+     "colour": "Laine naturelle + Brun chocolat",
+     "size": "250 × 350 cm",
+     "price": 2390,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917205852",
+     "colour": "Sable + Taupe",
+     "size": "60 × 90 cm",
+     "price": 290,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917238620",
+     "colour": "Sable + Taupe",
+     "size": "80 × 150 cm",
+     "price": 490,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917271388",
+     "colour": "Sable + Taupe",
+     "size": "120 × 180 cm",
+     "price": 790,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917304156",
+     "colour": "Sable + Taupe",
+     "size": "160 × 230 cm",
+     "price": 1190,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917336924",
+     "colour": "Sable + Taupe",
+     "size": "200 × 300 cm",
+     "price": 1690,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917369692",
+     "colour": "Sable + Taupe",
+     "size": "250 × 350 cm",
+     "price": 2390,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917402460",
+     "colour": "Terracotta + Brun chocolat",
+     "size": "60 × 90 cm",
+     "price": 290,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917435228",
+     "colour": "Terracotta + Brun chocolat",
+     "size": "80 × 150 cm",
+     "price": 490,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917467996",
+     "colour": "Terracotta + Brun chocolat",
+     "size": "120 × 180 cm",
+     "price": 790,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917500764",
+     "colour": "Terracotta + Brun chocolat",
+     "size": "160 × 230 cm",
+     "price": 1190,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917533532",
+     "colour": "Terracotta + Brun chocolat",
+     "size": "200 × 300 cm",
+     "price": 1690,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917566300",
+     "colour": "Terracotta + Brun chocolat",
+     "size": "250 × 350 cm",
+     "price": 2390,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917599068",
+     "colour": "Terracotta + Brun chocolat + Taupe",
+     "size": "60 × 90 cm",
+     "price": 290,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917631836",
+     "colour": "Terracotta + Brun chocolat + Taupe",
+     "size": "80 × 150 cm",
+     "price": 490,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917664604",
+     "colour": "Terracotta + Brun chocolat + Taupe",
+     "size": "120 × 180 cm",
+     "price": 790,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917697372",
+     "colour": "Terracotta + Brun chocolat + Taupe",
+     "size": "160 × 230 cm",
+     "price": 1190,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917730140",
+     "colour": "Terracotta + Brun chocolat + Taupe",
+     "size": "200 × 300 cm",
+     "price": 1690,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091917762908",
+     "colour": "Terracotta + Brun chocolat + Taupe",
+     "size": "250 × 350 cm",
+     "price": 2390,
+     "currency": "EUR",
+     "available": true
     }
    ]
   },
   {
    "handle": "mrirt-losanges",
-   "title": "Losanges",
-   "titleEn": "Diamonds",
+   "title": "Geometric",
    "description": "",
    "rugType": "Mrirt",
    "image": null,
@@ -2716,6 +3066,22 @@
     },
     {
      "name": "Terracotta + Brun chocolat + Taupe",
+     "image": null
+    },
+    {
+     "name": "Laine naturelle + Taupe",
+     "image": null
+    },
+    {
+     "name": "Laine naturelle + Noir",
+     "image": null
+    },
+    {
+     "name": "Sable + Taupe",
+     "image": null
+    },
+    {
+     "name": "Terracotta + Brun chocolat",
      "image": null
     }
    ],
@@ -2824,13 +3190,204 @@
      "price": 2390,
      "currency": "EUR",
      "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918090588",
+     "colour": "Laine naturelle + Taupe",
+     "size": "60 × 90 cm",
+     "price": 290,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918123356",
+     "colour": "Laine naturelle + Taupe",
+     "size": "80 × 150 cm",
+     "price": 490,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918156124",
+     "colour": "Laine naturelle + Taupe",
+     "size": "120 × 180 cm",
+     "price": 790,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918188892",
+     "colour": "Laine naturelle + Taupe",
+     "size": "160 × 230 cm",
+     "price": 1190,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918221660",
+     "colour": "Laine naturelle + Taupe",
+     "size": "200 × 300 cm",
+     "price": 1690,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918254428",
+     "colour": "Laine naturelle + Taupe",
+     "size": "250 × 350 cm",
+     "price": 2390,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918287196",
+     "colour": "Laine naturelle + Noir",
+     "size": "60 × 90 cm",
+     "price": 290,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918319964",
+     "colour": "Laine naturelle + Noir",
+     "size": "80 × 150 cm",
+     "price": 490,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918352732",
+     "colour": "Laine naturelle + Noir",
+     "size": "120 × 180 cm",
+     "price": 790,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918385500",
+     "colour": "Laine naturelle + Noir",
+     "size": "160 × 230 cm",
+     "price": 1190,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918418268",
+     "colour": "Laine naturelle + Noir",
+     "size": "200 × 300 cm",
+     "price": 1690,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918451036",
+     "colour": "Laine naturelle + Noir",
+     "size": "250 × 350 cm",
+     "price": 2390,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918483804",
+     "colour": "Sable + Taupe",
+     "size": "60 × 90 cm",
+     "price": 290,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918516572",
+     "colour": "Sable + Taupe",
+     "size": "80 × 150 cm",
+     "price": 490,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918549340",
+     "colour": "Sable + Taupe",
+     "size": "120 × 180 cm",
+     "price": 790,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918582108",
+     "colour": "Sable + Taupe",
+     "size": "160 × 230 cm",
+     "price": 1190,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918614876",
+     "colour": "Sable + Taupe",
+     "size": "200 × 300 cm",
+     "price": 1690,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918647644",
+     "colour": "Sable + Taupe",
+     "size": "250 × 350 cm",
+     "price": 2390,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918680412",
+     "colour": "Terracotta + Brun chocolat",
+     "size": "60 × 90 cm",
+     "price": 290,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918713180",
+     "colour": "Terracotta + Brun chocolat",
+     "size": "80 × 150 cm",
+     "price": 490,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918745948",
+     "colour": "Terracotta + Brun chocolat",
+     "size": "120 × 180 cm",
+     "price": 790,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918778716",
+     "colour": "Terracotta + Brun chocolat",
+     "size": "160 × 230 cm",
+     "price": 1190,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918811484",
+     "colour": "Terracotta + Brun chocolat",
+     "size": "200 × 300 cm",
+     "price": 1690,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091918844252",
+     "colour": "Terracotta + Brun chocolat",
+     "size": "250 × 350 cm",
+     "price": 2390,
+     "currency": "EUR",
+     "available": true
     }
    ]
   },
   {
    "handle": "mrirt-graphique",
-   "title": "Graphique",
-   "titleEn": "Graphic",
+   "title": "Graphic",
    "description": "",
    "rugType": "Mrirt",
    "image": null,
@@ -2841,6 +3398,22 @@
     },
     {
      "name": "Terracotta + Brun chocolat",
+     "image": null
+    },
+    {
+     "name": "Laine naturelle + Taupe",
+     "image": null
+    },
+    {
+     "name": "Laine naturelle + Noir",
+     "image": null
+    },
+    {
+     "name": "Laine naturelle + Brun chocolat",
+     "image": null
+    },
+    {
+     "name": "Terracotta + Brun chocolat + Taupe",
      "image": null
     }
    ],
@@ -2945,6 +3518,529 @@
     {
      "id": "gid://shopify/ProductVariant/59278007599452",
      "colour": "Terracotta + Brun chocolat",
+     "size": "250 × 350 cm",
+     "price": 2390,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919139164",
+     "colour": "Laine naturelle + Taupe",
+     "size": "60 × 90 cm",
+     "price": 290,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919171932",
+     "colour": "Laine naturelle + Taupe",
+     "size": "80 × 150 cm",
+     "price": 490,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919204700",
+     "colour": "Laine naturelle + Taupe",
+     "size": "120 × 180 cm",
+     "price": 790,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919237468",
+     "colour": "Laine naturelle + Taupe",
+     "size": "160 × 230 cm",
+     "price": 1190,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919270236",
+     "colour": "Laine naturelle + Taupe",
+     "size": "200 × 300 cm",
+     "price": 1690,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919303004",
+     "colour": "Laine naturelle + Taupe",
+     "size": "250 × 350 cm",
+     "price": 2390,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919335772",
+     "colour": "Laine naturelle + Noir",
+     "size": "60 × 90 cm",
+     "price": 290,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919368540",
+     "colour": "Laine naturelle + Noir",
+     "size": "80 × 150 cm",
+     "price": 490,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919401308",
+     "colour": "Laine naturelle + Noir",
+     "size": "120 × 180 cm",
+     "price": 790,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919434076",
+     "colour": "Laine naturelle + Noir",
+     "size": "160 × 230 cm",
+     "price": 1190,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919466844",
+     "colour": "Laine naturelle + Noir",
+     "size": "200 × 300 cm",
+     "price": 1690,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919499612",
+     "colour": "Laine naturelle + Noir",
+     "size": "250 × 350 cm",
+     "price": 2390,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919532380",
+     "colour": "Laine naturelle + Brun chocolat",
+     "size": "60 × 90 cm",
+     "price": 290,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919565148",
+     "colour": "Laine naturelle + Brun chocolat",
+     "size": "80 × 150 cm",
+     "price": 490,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919597916",
+     "colour": "Laine naturelle + Brun chocolat",
+     "size": "120 × 180 cm",
+     "price": 790,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919630684",
+     "colour": "Laine naturelle + Brun chocolat",
+     "size": "160 × 230 cm",
+     "price": 1190,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919663452",
+     "colour": "Laine naturelle + Brun chocolat",
+     "size": "200 × 300 cm",
+     "price": 1690,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919696220",
+     "colour": "Laine naturelle + Brun chocolat",
+     "size": "250 × 350 cm",
+     "price": 2390,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919728988",
+     "colour": "Terracotta + Brun chocolat + Taupe",
+     "size": "60 × 90 cm",
+     "price": 290,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919761756",
+     "colour": "Terracotta + Brun chocolat + Taupe",
+     "size": "80 × 150 cm",
+     "price": 490,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919794524",
+     "colour": "Terracotta + Brun chocolat + Taupe",
+     "size": "120 × 180 cm",
+     "price": 790,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919827292",
+     "colour": "Terracotta + Brun chocolat + Taupe",
+     "size": "160 × 230 cm",
+     "price": 1190,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919860060",
+     "colour": "Terracotta + Brun chocolat + Taupe",
+     "size": "200 × 300 cm",
+     "price": 1690,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919892828",
+     "colour": "Terracotta + Brun chocolat + Taupe",
+     "size": "250 × 350 cm",
+     "price": 2390,
+     "currency": "EUR",
+     "available": true
+    }
+   ]
+  },
+  {
+   "handle": "mrirt-organic",
+   "title": "Organic",
+   "description": "",
+   "image": null,
+   "colours": [
+    {
+     "name": "Laine naturelle + Taupe",
+     "image": null
+    },
+    {
+     "name": "Laine naturelle + Noir",
+     "image": null
+    },
+    {
+     "name": "Laine naturelle + Brun chocolat",
+     "image": null
+    },
+    {
+     "name": "Sable + Taupe",
+     "image": null
+    },
+    {
+     "name": "Terracotta + Brun chocolat",
+     "image": null
+    },
+    {
+     "name": "Terracotta + Brun chocolat + Taupe",
+     "image": null
+    }
+   ],
+   "sizes": [
+    "60 × 90 cm",
+    "80 × 150 cm",
+    "120 × 180 cm",
+    "160 × 230 cm",
+    "200 × 300 cm",
+    "250 × 350 cm"
+   ],
+   "images": [],
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/60091919925596",
+     "colour": "Laine naturelle + Taupe",
+     "size": "60 × 90 cm",
+     "price": 290,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919958364",
+     "colour": "Laine naturelle + Taupe",
+     "size": "80 × 150 cm",
+     "price": 490,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091919991132",
+     "colour": "Laine naturelle + Taupe",
+     "size": "120 × 180 cm",
+     "price": 790,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920023900",
+     "colour": "Laine naturelle + Taupe",
+     "size": "160 × 230 cm",
+     "price": 1190,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920056668",
+     "colour": "Laine naturelle + Taupe",
+     "size": "200 × 300 cm",
+     "price": 1690,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920089436",
+     "colour": "Laine naturelle + Taupe",
+     "size": "250 × 350 cm",
+     "price": 2390,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920122204",
+     "colour": "Laine naturelle + Noir",
+     "size": "60 × 90 cm",
+     "price": 290,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920154972",
+     "colour": "Laine naturelle + Noir",
+     "size": "80 × 150 cm",
+     "price": 490,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920187740",
+     "colour": "Laine naturelle + Noir",
+     "size": "120 × 180 cm",
+     "price": 790,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920220508",
+     "colour": "Laine naturelle + Noir",
+     "size": "160 × 230 cm",
+     "price": 1190,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920253276",
+     "colour": "Laine naturelle + Noir",
+     "size": "200 × 300 cm",
+     "price": 1690,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920286044",
+     "colour": "Laine naturelle + Noir",
+     "size": "250 × 350 cm",
+     "price": 2390,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920318812",
+     "colour": "Laine naturelle + Brun chocolat",
+     "size": "60 × 90 cm",
+     "price": 290,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920351580",
+     "colour": "Laine naturelle + Brun chocolat",
+     "size": "80 × 150 cm",
+     "price": 490,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920384348",
+     "colour": "Laine naturelle + Brun chocolat",
+     "size": "120 × 180 cm",
+     "price": 790,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920417116",
+     "colour": "Laine naturelle + Brun chocolat",
+     "size": "160 × 230 cm",
+     "price": 1190,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920449884",
+     "colour": "Laine naturelle + Brun chocolat",
+     "size": "200 × 300 cm",
+     "price": 1690,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920482652",
+     "colour": "Laine naturelle + Brun chocolat",
+     "size": "250 × 350 cm",
+     "price": 2390,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920515420",
+     "colour": "Sable + Taupe",
+     "size": "60 × 90 cm",
+     "price": 290,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920548188",
+     "colour": "Sable + Taupe",
+     "size": "80 × 150 cm",
+     "price": 490,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920580956",
+     "colour": "Sable + Taupe",
+     "size": "120 × 180 cm",
+     "price": 790,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920613724",
+     "colour": "Sable + Taupe",
+     "size": "160 × 230 cm",
+     "price": 1190,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920646492",
+     "colour": "Sable + Taupe",
+     "size": "200 × 300 cm",
+     "price": 1690,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920679260",
+     "colour": "Sable + Taupe",
+     "size": "250 × 350 cm",
+     "price": 2390,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920712028",
+     "colour": "Terracotta + Brun chocolat",
+     "size": "60 × 90 cm",
+     "price": 290,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920744796",
+     "colour": "Terracotta + Brun chocolat",
+     "size": "80 × 150 cm",
+     "price": 490,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920777564",
+     "colour": "Terracotta + Brun chocolat",
+     "size": "120 × 180 cm",
+     "price": 790,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920810332",
+     "colour": "Terracotta + Brun chocolat",
+     "size": "160 × 230 cm",
+     "price": 1190,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920843100",
+     "colour": "Terracotta + Brun chocolat",
+     "size": "200 × 300 cm",
+     "price": 1690,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920875868",
+     "colour": "Terracotta + Brun chocolat",
+     "size": "250 × 350 cm",
+     "price": 2390,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920908636",
+     "colour": "Terracotta + Brun chocolat + Taupe",
+     "size": "60 × 90 cm",
+     "price": 290,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920941404",
+     "colour": "Terracotta + Brun chocolat + Taupe",
+     "size": "80 × 150 cm",
+     "price": 490,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091920974172",
+     "colour": "Terracotta + Brun chocolat + Taupe",
+     "size": "120 × 180 cm",
+     "price": 790,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091921006940",
+     "colour": "Terracotta + Brun chocolat + Taupe",
+     "size": "160 × 230 cm",
+     "price": 1190,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091921039708",
+     "colour": "Terracotta + Brun chocolat + Taupe",
+     "size": "200 × 300 cm",
+     "price": 1690,
+     "currency": "EUR",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/60091921072476",
+     "colour": "Terracotta + Brun chocolat + Taupe",
      "size": "250 × 350 cm",
      "price": 2390,
      "currency": "EUR",

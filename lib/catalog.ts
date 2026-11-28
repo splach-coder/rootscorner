@@ -642,8 +642,10 @@ export const RUG_SHOTS = {
   rug: "/rugs/mrirt-rug.jpg",
   /** Macro of the wool. 784×784 after trimming an 8px baked-in border. */
   pile: "/rugs/mrirt-pile-trim.jpg",
-  /** The rug in a room — the only shot on the page that carries scale. 1206×1889. */
-  room: "/rugs/mrirt-room.jpg",
+  /** The rug in a room, by the fireplace — the only shot on the page that
+   *  carries scale. 1800×2700. V9 (26 Nov): replaces the room with the white
+   *  armchair (mrirt-room.jpg), which the client asked to change. */
+  room: "/rugs/interior-fire.jpg",
 } as const;
 
 /**
@@ -725,7 +727,10 @@ export const RUG_DEMO =
  */
 export const WOVEN_RUGS: WovenRug[] = (() => {
   const stocked = pieces.filter((p) => p.category === "rugs" && p.images.length > 0);
-  if (stocked.length === 0) return HOUSE_WOVEN;
+  // V9 (26 Nov): no stand-ins. Her two photographed rugs were shown as
+  // "déjà tissés, disponibles immédiatement" whenever nothing was in stock,
+  // which the client questioned: only a rug really for sale is shown here.
+  if (stocked.length === 0) return [];
   return stocked.map((p) => ({
     id: p.slug,
     src: p.images[0].src ?? `/pieces/${p.images[0].file}`,

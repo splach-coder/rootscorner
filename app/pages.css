@@ -5593,3 +5593,88 @@ textarea.inquiry-input {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+/* --- V9 (26 Nov) ---------------------------------------------------------- */
+
+/* Made to order: said on every rug collection page, before the choices. A
+   ruled box, not a coloured alert: it has to be read, not to shout. */
+.rug-made {
+  margin: 0.4rem 0 0.2rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--rule);
+  border-left: 2px solid currentColor;
+}
+
+.rug-made p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.rug-made .rug-made-title {
+  margin-bottom: 0.35rem;
+  font-weight: 600;
+}
+
+.rugp-detail-no {
+  margin: 0 0 0.5rem;
+  color: var(--ink-soft);
+}
+
+/* On /mrirt the details sit between the collections and the hands section. */
+.rugs-details-on-landing .rugp-details {
+  padding-top: clamp(2.5rem, 6vw, 5rem);
+}
+
+/* "Remplacer la photo couleur par une version noir et blanc." */
+.mrirt-yarn-bw img {
+  filter: grayscale(1);
+}
+
+/* Cart and checkout: made-to-order reminder and the confirmation box. */
+.cart-made,
+.checkout-made {
+  margin: 0.8rem 0 0;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid var(--rule);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.checkout-confirm {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  margin: 1rem 0 0;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.checkout-confirm input {
+  margin-top: 0.2rem;
+  flex: none;
+}
+
+/* Tamegroute, l'art de la terre — on the Pottery and Ceramics page. */
+.tamegroute {
+  display: grid;
+  gap: 1rem;
+  max-width: 44rem;
+  margin: clamp(3.5rem, 8vw, 6rem) 0 0;
+  padding-top: clamp(1.5rem, 3vw, 2rem);
+  border-top: 1px solid var(--rule);
+}
+
+.tamegroute-heading {
+  margin: 0;
+}
+
+.tamegroute-body {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.tamegroute-body p {
+  margin: 0;
+}

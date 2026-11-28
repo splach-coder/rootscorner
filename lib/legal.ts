@@ -369,10 +369,17 @@ const en: Record<string, LegalDoc> = {
      */
     source: null,
     blocks: [
-      { kind: "h", text: "Delivery times" },
+      // V9 (26 Nov): making time and transport time, kept apart; FedEx express
+      // on request.
+      { kind: "h", text: "Making time" },
+      {
+        kind: "p",
+        text: "Our Mrirt rugs are made to order: allow 2 to 3 months of making before shipping. They are not available immediately from stock. Pieces shown as available are shipped from Marrakech once your order is confirmed.",
+      },
+      { kind: "h", text: "Transport time" },
       {
         kind: "table",
-        head: ["Destination", "Estimated time"],
+        head: ["Destination", "Estimated transport time"],
         rows: [
           ["Morocco", "1 – 2 weeks"],
           ["International", "2 – 8 weeks"],
@@ -380,7 +387,11 @@ const en: Record<string, LegalDoc> = {
       },
       {
         kind: "p",
-        text: "These times apply to available pieces and vary with the destination, availability and nature of each piece. For made-to-measure rugs, making and delivery times depend on the dimensions, the model and the weaving; you will receive an estimate before your order is confirmed.",
+        text: "These times run from the day the piece leaves Marrakech, and vary with the destination and the nature of each piece. For a made-to-order rug they are added to the 2 to 3 months of making." },
+      { kind: "h", text: "FedEx express" },
+      {
+        kind: "p",
+        text: "On request, we can ship your order by FedEx express: about 2 to 3 days of transport. The rate is given on request; ask us before placing your order at therootscornerm@gmail.com.",
       },
       { kind: "h", text: "Shipping costs" },
       {
@@ -883,10 +894,17 @@ const fr: Record<string, LegalDoc> = {
     // Ours since V2, see the English docblock. The house's FAQ copy, restated.
     source: null,
     blocks: [
-      { kind: "h", text: "Délais de livraison" },
+      // V9 (26 Nov) : délais de fabrication et de transport séparés ; FedEx
+      // express sur demande.
+      { kind: "h", text: "Délais de fabrication" },
+      {
+        kind: "p",
+        text: "Nos tapis Mrirt sont fabriqués sur mesure : comptez 2 à 3 mois de fabrication avant l’expédition. Ils ne sont pas disponibles immédiatement en stock. Les pièces indiquées comme disponibles sont expédiées depuis Marrakech dès la confirmation de votre commande.",
+      },
+      { kind: "h", text: "Délais de transport" },
       {
         kind: "table",
-        head: ["Destination", "Délai estimé"],
+        head: ["Destination", "Délai de transport estimé"],
         rows: [
           ["Maroc", "1 – 2 semaines"],
           ["International", "2 – 8 semaines"],
@@ -894,7 +912,11 @@ const fr: Record<string, LegalDoc> = {
       },
       {
         kind: "p",
-        text: "Ces délais concernent les pièces disponibles et varient selon la destination, la disponibilité et la nature de chaque pièce. Pour les tapis réalisés sur mesure, les délais de fabrication et de livraison dépendent des dimensions, du modèle et du travail de tissage. Une estimation vous sera communiquée avant la confirmation de votre commande.",
+        text: "Ces délais courent à partir du départ de la pièce de Marrakech et varient selon la destination et la nature de chaque pièce. Pour un tapis fabriqué sur mesure, ils s’ajoutent aux 2 à 3 mois de fabrication." },
+      { kind: "h", text: "Envoi express FedEx" },
+      {
+        kind: "p",
+        text: "Sur demande, nous pouvons expédier votre commande en express avec FedEx : environ 2 à 3 jours de transport. Le tarif vous est communiqué sur demande ; contactez-nous avant de passer commande à therootscornerm@gmail.com.",
       },
       { kind: "h", text: "Frais de livraison" },
       {

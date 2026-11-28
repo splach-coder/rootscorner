@@ -137,6 +137,7 @@ export default async function RugSeriesPage({
         headPrice={from !== null ? `${l.from} ${formatEuro(from, locale)}` : l.onRequest}
         line={line}
         note={MRIRT.orderNote[locale as Locale]}
+        madeToOrder
         images={series.images.map((i) => ({ src: i.src, w: i.w, h: i.h, alt: `${l.rugName} ${title}` }))}
         exclude={{ series: series.handle }}
         order={

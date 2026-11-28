@@ -8,7 +8,7 @@ import { breadcrumbLd, itemListLd, pageLd, pageMeta, og } from "@/lib/seo";
 import { displayName } from "@/lib/specs";
 import { fill, getDictionary, isLocale, locales, type Locale } from "@/lib/dictionaries";
 import { collectionPieces, groupBySlug, groups, piecesByGroup } from "@/lib/catalog";
-import { ALL_SLUG, COLLECTION, GROUPS } from "@/lib/copy-v2";
+import { ALL_SLUG, COLLECTION, GROUPS, TAMEGROUTE } from "@/lib/copy-v2";
 import { GROUP_OF } from "@/lib/piece-copy";
 
 export function generateStaticParams() {
@@ -118,6 +118,22 @@ export default async function CategoryPage({
               />
             ))}
           </ul>
+
+          {/* V9 (26 Nov): the client's Tamegroute text, on the page that holds
+              the Tamegroute ceramics. */}
+          {category === "poteries-ceramiques" && (
+            <Reveal className="tamegroute">
+              <p className="label tamegroute-eyebrow">{TAMEGROUTE.eyebrow[locale as Locale]}</p>
+              <h2 className="display d-2 tamegroute-heading">{TAMEGROUTE.heading[locale as Locale]}</h2>
+              <div className="tamegroute-body">
+                {TAMEGROUTE.body.map((p, i) => (
+                  <p key={i} className="prose">
+                    {p[locale as Locale]}
+                  </p>
+                ))}
+              </div>
+            </Reveal>
+          )}
 
           <Reveal className="room-rail">
             <p className="label room-rail-key">{COLLECTION.others[locale]}</p>

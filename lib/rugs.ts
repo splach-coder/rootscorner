@@ -62,26 +62,14 @@ export const RUG_PREFIX = "rug:";
  * English site never mixes the two languages (V1 §3).
  */
 const SERIES_TEXT: Record<string, { fr: string; en: string; titleEn: string }> = {
-  "mrirt-uni": {
-    fr: "Laine naturelle, caramel ou taupe.",
-    en: "Natural wool, caramel or taupe.",
-    titleEn: "Plain",
-  },
-  "mrirt-lignes": {
-    fr: "Des lignes graphiques dans des tons naturels.",
-    en: "Graphic lines in natural tones.",
-    titleEn: "Lines",
-  },
-  "mrirt-losanges": {
-    fr: "Un motif traditionnel revisité dans des teintes contemporaines.",
-    en: "A traditional motif, revisited in contemporary shades.",
-    titleEn: "Diamonds",
-  },
-  "mrirt-graphique": {
-    fr: "Des compositions plus affirmées, pensées pour des intérieurs contemporains.",
-    en: "Bolder compositions, conceived for contemporary interiors.",
-    titleEn: "Graphic",
-  },
+  /* V9 (26 Nov): the client renamed the collections after benirugs.com's
+     styles, in English on both sites, each with its French line. The Shopify
+     product titles carry the same names (scripts/shopify-v9.mjs). */
+  "mrirt-uni": { fr: "Tapis unis.", en: "Solid-colour rugs.", titleEn: "Solids" },
+  "mrirt-lignes": { fr: "Rayures.", en: "Stripes.", titleEn: "Stripes" },
+  "mrirt-losanges": { fr: "Losanges et formes géométriques.", en: "Diamonds and geometric shapes.", titleEn: "Geometric" },
+  "mrirt-graphique": { fr: "Dessins graphiques et contrastés.", en: "Graphic, contrasting designs.", titleEn: "Graphic" },
+  "mrirt-organic": { fr: "Motifs libres et irréguliers.", en: "Free, irregular patterns.", titleEn: "Organic" },
 };
 
 const COLOUR_EN: Record<string, string> = {
@@ -102,12 +90,14 @@ const COLOUR_EN: Record<string, string> = {
 
 export function seriesTitle(series: RugSeries, locale: string): string {
   if (locale === "fr") return series.title;
-  return series.titleEn ?? SERIES_TEXT[series.handle]?.titleEn ?? series.title;
+  // V9: the collection names are English on both sites; the code name wins
+  // over an older Shopify translation ("Plain", "Lines"…).
+  return SERIES_TEXT[series.handle]?.titleEn ?? series.titleEn ?? series.title;
 }
 
 export function seriesLine(series: RugSeries, locale: string): string | null {
   const text = SERIES_TEXT[series.handle];
-  if (locale === "fr") return series.description || text?.fr || null;
+  if (locale === "fr") return text?.fr || series.description || null;
   return series.descriptionEn ?? text?.en ?? null;
 }
 

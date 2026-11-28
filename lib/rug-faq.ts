@@ -29,7 +29,7 @@ const FR: RugQuestion[] = [
   {
     key: "lead",
     q: "Quels sont les délais pour un tapis sur mesure ?",
-    a: "Ils dépendent de la taille et du tissage. Le délai vous est confirmé avec le devis, avant tout engagement.",
+    a: "Chaque tapis est fabriqué sur mesure : comptez 2 à 3 mois de fabrication avant l’expédition. Le délai de transport s’y ajoute.",
   },
   {
     key: "variations",
@@ -67,7 +67,7 @@ const EN: RugQuestion[] = [
   {
     key: "lead",
     q: "How long does a made-to-measure rug take?",
-    a: "It depends on the size and the weaving. The time is confirmed with your quote, before you commit to anything.",
+    a: "Each rug is made to order: allow 2 to 3 months of making before shipping. The transport time comes on top.",
   },
   {
     key: "variations",

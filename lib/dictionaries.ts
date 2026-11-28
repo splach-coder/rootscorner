@@ -707,7 +707,7 @@ const en: Dictionary = {
     // Size is the first of the four terms, and the only one a photograph can
     // actually help with.
     roomNote: "Size is the first thing we will ask you.",
-    roomAlt: "A Mrirt rug on the floor of a room with plaster walls",
+    roomAlt: "A Mrirt rug by the fireplace, in a room with plaster walls",
     readyEyebrow: "Available rugs",
     readyHeading: "Already woven",
     readyNote: "One of a kind, like everything else here.",
@@ -1200,7 +1200,7 @@ const fr: Dictionary = {
     roomEyebrow: "Dans une pièce",
     roomHeading: "Quelle taille pour le vôtre",
     roomNote: "La taille est la première chose que nous vous demanderons.",
-    roomAlt: "Un tapis Mrirt au sol dans une pièce aux murs de plâtre",
+    roomAlt: "Un tapis Mrirt devant la cheminée, dans une pièce aux murs de plâtre",
     readyEyebrow: "Tapis disponibles",
     readyHeading: "Déjà tissés",
     readyNote: "Uniques, comme tout le reste ici.",

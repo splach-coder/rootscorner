@@ -16,6 +16,7 @@
 import type { Piece } from "./catalog";
 import { NATURE_LABEL, PIECE_TEXT } from "./piece-names";
 import { PIECE_COPY } from "./piece-copy";
+import { withInches } from "./units";
 
 export type Lang = "fr" | "en";
 
@@ -224,7 +225,9 @@ export function labelFor(piece: Piece, locale: Lang): LabelField[] {
   if (piece.facts) {
     return FACT_KEYS.flatMap((key) => {
       const value = factOf(piece, key, locale);
-      return value ? [{ key, value }] : [];
+      if (!value) return [];
+      // V9: inches beside the centimetres (lib/units.ts).
+      return [{ key, value: key === "dimensions" ? withInches(value, locale) : value }];
     });
   }
   return siteFacts(piece, locale);
@@ -245,7 +248,8 @@ export function siteFacts(piece: Piece, locale: Lang): LabelField[] {
   if (material) fields.push({ key: "material", value: material });
 
   const dims = normaliseDimensions(piece.dimensions, locale);
-  if (dims) fields.push({ key: "dimensions", value: dims });
+  // V9: inches beside the centimetres, for buyers outside Europe (lib/units.ts).
+  if (dims) fields.push({ key: "dimensions", value: withInches(dims, locale) });
 
   if (text?.nature) fields.push({ key: "nature", value: NATURE_LABEL[text.nature][locale] });
 

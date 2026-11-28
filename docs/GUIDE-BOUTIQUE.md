@@ -1,112 +1,128 @@
 # Gérer la boutique — guide pour The Roots Corner
 
-Tout se fait dans **l'administration Shopify** : admin.shopify.com.
-Le site se met à jour tout seul, **toutes les 3 heures**. Une pièce vendue
-apparaît « Vendue » sur le site **immédiatement**.
+Pour Dahab et Yasmin. Tout se fait dans **l'administration Shopify** :
+admin.shopify.com, avec votre propre compte.
+
+**Le site se met à jour tout seul.** Toutes les 10 minutes, il regarde si
+quelque chose a changé dans Shopify et se reconstruit si besoin. Après une
+modification, comptez **10 à 15 minutes** avant de la voir sur le site
+(rechargez la page). Une pièce vendue en ligne passe « Vendue » tout de suite.
 
 ---
 
-## Ajouter une nouvelle pièce
+## 1. Mettre un article en rupture ou vendu
 
-**Produits → Ajouter un produit**
+**Produits → la pièce → Inventaire → quantité 0 → Enregistrer.**
+La pièce reste visible avec la mention « Vendue » et ne peut plus être achetée.
 
-| Champ | Quoi mettre |
-|---|---|
-| Titre | Le nom de la pièce |
-| Description | Ce que vous savez de la pièce — matière, dimensions, origine **si vous la connaissez**. Rien d'autre. |
-| Médias | Les photos. La première est la photo principale. Mettez-en plusieurs : la pièce entière, un détail de la matière, une photo qui montre la taille. |
-| Prix | Le prix TTC en euros |
-| Inventaire | **Suivre la quantité** coché · Quantité **1** · « Continuer à vendre en cas de rupture » **décoché** |
-| Type de produit | Choisissez la pièce du site : **Tabourets & sièges · Pièces africaines · Pots & contenants · Céramiques de Tamegroute · Vases · Objets · Lumière · Tapis** |
-| Statut | **Actif** |
-| Canaux de vente | **Boutique en ligne** coché |
+## 2. Retirer un article du site sans le supprimer
 
-Le **Type** est important : c'est lui qui range la pièce dans la bonne
-catégorie du site. Sans Type, la pièce n'apparaît pas sur le site.
+**Produits → la pièce → Statut : Brouillon → Enregistrer.**
+La pièce disparaît du site mais reste dans Shopify, avec ses photos et ses
+textes. Pour la remettre : Statut **Actif**.
 
-## Changer un prix
+Ne supprimez pas une pièce : un brouillon se remet en ligne en un clic.
 
-Produits → la pièce → Prix → Enregistrer. Visible sur le site au plus tard
-3 heures après.
+## 3. Modifier les photos
 
-## Une pièce est vendue ailleurs (en boutique, sur Instagram…)
+**Produits → la pièce → Médias.**
 
-Produits → la pièce → Inventaire → mettez **0**. Elle passe « Vendue » sur le
-site et ne peut plus être achetée.
+- Ajouter : glissez les photos dans la zone Médias.
+- Changer l'ordre : faites glisser les vignettes. **La première est la photo
+  principale** (celle des listes et des cartes).
+- Retirer : cochez la photo → Supprimer.
 
-## Retirer une pièce du site
+Conseil : photos verticales, au moins 1 600 px de large, lumière naturelle.
 
-Produits → la pièce → Statut **Brouillon**.
+## 4. Modifier les textes et les descriptions
 
-## Une commande arrive
+**Produits → la pièce → Titre / Description** (en français).
+
+L'anglais se modifie à part : **Paramètres → Langues → Anglais → Traduire**,
+ou dans la pièce : **⋯ → Traduire**. Si vous changez le français, pensez à
+mettre l'anglais à jour aussi.
+
+Les détails affichés à côté de la pièce (origine, matière, dimensions, époque,
+état) sont dans **Produits → la pièce → Champs méta du produit** (en bas de la
+page).
+
+Les textes des pages du site (histoire, page Tapis, FAQ, livraison, mentions
+légales…) ne sont pas dans Shopify : envoyez-nous le changement.
+
+## 5. Changer un prix
+
+**Produits → la pièce → Prix → Enregistrer.**
+
+Pour un tapis Mrirt, chaque couleur × taille a son prix : ouvrez la
+collection (par ex. *Solids*) → liste des **variantes** → modifiez le prix.
+Astuce : cochez plusieurs variantes → **Modifier les variantes** pour changer
+tous les prix d'une taille d'un coup.
+
+## 6. Modifier les tailles et les dimensions
+
+- **Une pièce :** Champs méta du produit → **Dimensions**, en centimètres
+  (ex. « Hauteur : 40 cm »). Le site ajoute tout seul les pouces.
+- **Un tapis Mrirt :** ouvrez la collection → Options → **Taille** → ajoutez
+  ou renommez une valeur, toujours sous la forme « 160 × 230 cm ». Le site
+  ajoute tout seul les pouces et les pieds (5′3″ × 7′7″). Mettez ensuite le
+  prix des nouvelles variantes.
+
+## 7. Ajouter un nouveau tapis
+
+**Un tapis déjà tissé (pièce unique) :**
+Produits → Ajouter un produit → Type de produit **Tapis** → dans les Champs
+méta, **Type de tapis** (Mrirt, Tapis vintage, Pouf berbère…) → photos, prix,
+quantité 1 → Actif.
+
+**Une nouvelle collection Mrirt (fabriquée sur mesure) :**
+ouvrez une collection existante → **⋯ → Dupliquer** → renommez-la → gardez le
+Type de produit **Tapis Mrirt**. Les couleurs, tailles et prix sont copiés ;
+remplacez les photos.
+
+Pour le référencement Google de chaque nouveau tapis : en bas de la fiche,
+**Référencement du moteur de recherche → Modifier** : un titre, une
+description, et dans la description de la pièce, la matière, la fabrication
+et l'origine.
+
+## 8. Les frais et les délais de livraison
+
+**Les frais :** **Paramètres → Expédition et livraison → Profil général.**
+Vous y voyez une zone Maroc et une zone International, avec un tarif chacune.
+Cliquez sur le tarif pour changer son nom ou son prix, ou **Ajouter un tarif**
+(par exemple selon le poids ou le prix de la commande).
+
+Aujourd'hui, le tarif est à **0 €, « Livraison à confirmer »** : Shopify
+l'affiche « Gratuit » au paiement. Dès que vous mettez vos vrais tarifs, ils
+s'affichent à la place.
+
+**Les délais** (fabrication 2 à 3 mois, transport Maroc 1 à 2 semaines,
+international 2 à 8 semaines, FedEx express 2 à 3 jours sur demande) sont
+écrits sur les pages du site : envoyez-nous le changement.
+
+## 9. Remettre en ligne une catégorie masquée
+
+Les catégories Beni Ouarain, Azilal, Boucherouite, Boujaad, Kilims et Natte
+touareg sont masquées, pas supprimées.
+
+**Pour en remettre une :** publiez un tapis de ce type (Champs méta → **Type
+de tapis**, ex. « Beni Ouarain »). La catégorie réapparaît toute seule dans le
+menu à la mise à jour suivante. Pour la remettre en ligne vide, demandez-nous.
+
+## 10. Une commande arrive
 
 1. Vous recevez un e-mail de Shopify. Le client reçoit sa confirmation
    automatiquement.
 2. **Commandes → la commande** : adresse, téléphone, pièce, montant payé.
-3. Quand le colis part : **Traiter l'article → numéro de suivi du transporteur
-   → Traiter**. Le client reçoit automatiquement l'e-mail « votre commande est
-   expédiée » avec le lien de suivi, et le voit dans **Mes commandes** sur le
-   site.
+3. Pour un tapis sur mesure, confirmez au client le délai de fabrication
+   (2 à 3 mois) et les frais d'expédition.
+4. Quand le colis part : **Traiter l'article → numéro de suivi → Traiter**.
+   Le client reçoit l'e-mail « votre commande est expédiée » avec le lien de
+   suivi.
 
-⚠️ Sans cette étape 3, le client voit sa commande « non expédiée » pour
-toujours.
+⚠️ Sans l'étape 4, le client voit sa commande « non expédiée » pour toujours.
 
-## Les frais de livraison
+## 11. Le paiement
 
-**Paramètres → Expédition et livraison**. Ce sont les tarifs de votre propre
-page « Livraison » : Maroc 25 €, International 50 €, 80 € à partir de 200 €.
-Vous pouvez les modifier ici à tout moment.
-
-> À vérifier : aujourd'hui une commande de 200 € ou plus paie **plus** de
-> livraison (80 €) qu'une petite (50 €). C'est ce que dit votre page actuelle
-> — dites-nous si c'est voulu.
-
-## Le texte des pages du site
-
-Les textes (histoire, tapis Mrirt, mentions légales…) ne se modifient pas dans
-Shopify. Envoyez-nous le changement et nous le faisons.
-
-## Les séries de tapis Mrirt
-
-Chaque **série** est un produit dans la collection **Tapis Mrirt**
-(Produits → filtrer par type « Tapis Mrirt »), comme sur benirugs.com.
-
-| Pour… | Dans Shopify |
-|---|---|
-| Renommer une série | Ouvrir le produit → **Titre** |
-| Ajouter une couleur | Options → **Couleur** → ajouter une valeur, ex. « Terracotta + Brun chocolat + Taupe » |
-| Ajouter une taille | Options → **Taille** → ajouter une valeur, ex. « 200 × 300 cm » |
-| Mettre une photo de la couleur | Variante → image. Sinon la pastille est dessinée d'après les mots de la couleur. |
-| Nouvelle série | **Dupliquer** une série existante, puis la renommer. Le **Type de produit** doit rester « Tapis Mrirt ». |
-
-Chaque série a sa page sur le site (couleur, taille, prix, « Ajouter au
-panier »), comme sur benirugs.com. Le site se met à jour tout seul en quelques
-minutes.
-
-**Les prix :** ouvrez la série → dans la liste des variantes, mettez le prix de
-chaque couleur × taille. Une variante à **0 €** s'affiche « Prix sur demande »
-et ne peut pas être achetée ; dès que vous mettez un prix, elle se vend. Le
-stock n'est pas suivi : ce sont des tapis tissés sur commande.
-
-⚠️ **À remplacer par vos vraies informations :** les 4 séries (Uni, Lignes,
-Losanges, Graphique), leurs couleurs, et surtout **les prix, qui sont des prix
-d'exemple** (290 € à 2 390 € selon la taille). Tant qu'ils sont en ligne, un
-client peut commander à ces prix. Les photos viennent de vos propres photos de
-tapis ; remplacez-les par celles de chaque série.
-
-## Les photos d'illustration des tapis
-
-En attendant vos propres photos de tapis, les tapis du site utilisent des
-**photos d'illustration**. Elles sont dans Shopify, sur chaque série (Tapis
-Mrirt) et sur les deux tapis « disponibles » (type de produit « Tapis »).
-
-Tant qu'un tapis garde une photo dont le **texte alternatif** est
-« Photo d'illustration », le site :
-- affiche « Photos d'illustration » ;
-- ne montre **pas de prix** et **ne le vend pas** (le client peut demander) ;
-- ne le montre pas à Google.
-
-**Pour mettre vos vrais tapis :** dans Shopify, ouvrez le tapis → supprimez la
-photo d'illustration → ajoutez votre photo. Dès qu'un tapis n'a plus de photo
-d'illustration, il s'affiche avec son prix et se vend normalement. Vérifiez donc
-le prix **avant** de remplacer la photo.
+Ne touchez pas aux réglages de **Paiements** en attendant le retour de votre
+banquier pour CMI. Dès que la banque vous a transmis les éléments,
+envoyez-les-nous et nous l'installons.
