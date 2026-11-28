@@ -110,6 +110,13 @@ export default function Footer({ locale, t, legal: names }: FooterProps) {
       <div className="shell foot-legal">
         <p>
           © {new Date().getFullYear()} {t.rights}
+          {" · "}
+          <strong className="foot-built">
+            Built by{" "}
+            <a href="https://wereact.agency" target="_blank" rel="noreferrer noopener" className="foot-legal-link">
+              WeReact
+            </a>
+          </strong>
         </p>
         <ul>
           {legal.map((link) => (

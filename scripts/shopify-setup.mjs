@@ -200,32 +200,21 @@ const zones = [
     name: "Maroc",
     countries: [{ code: "MA", includeAllProvinces: true }],
     methodDefinitionsToCreate: [
-      { name: "Livraison", active: true, rateDefinition: { price: eur(25) } },
+      { name: "Livraison à confirmer / Shipping to be confirmed", active: true, rateDefinition: { price: eur(0) } },
     ],
   },
   {
     name: "International",
     countries: [{ restOfWorld: true }],
     methodDefinitionsToCreate: [
-      {
-        name: "Livraison internationale",
-        active: true,
-        rateDefinition: { price: eur(50) },
-        priceConditionsToCreate: [{ criteria: eur(199.99), operator: "LESS_THAN_OR_EQUAL_TO" }],
-      },
-      {
-        name: "Livraison internationale",
-        active: true,
-        rateDefinition: { price: eur(80) },
-        priceConditionsToCreate: [{ criteria: eur(200), operator: "GREATER_THAN_OR_EQUAL_TO" }],
-      },
+      { name: "Livraison à confirmer / Shipping to be confirmed", active: true, rateDefinition: { price: eur(0) } },
     ],
   },
 ];
 
 if (DRY) {
   console.log(`shipping:    would delete zones ${oldZones.map((z) => z.name).join(", ")}`);
-  console.log(`shipping:    would create Maroc 25 € · International 50 € (<200) / 80 € (≥200)`);
+  console.log(`shipping:    would create Maroc 0 € · International 0 € (shipping confirmed by email)`);
 } else {
   userErrors(
     await gql(
@@ -239,5 +228,5 @@ if (DRY) {
       },
     ),
   );
-  console.log(`shipping:    ${oldZones.length} example zone(s) removed · Maroc 25 € · International 50 € / 80 € ✓`);
+  console.log(`shipping:    ${oldZones.length} example zone(s) removed · Maroc 0 € · International 0 € (to be confirmed) ✓`);
 }

@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import Reveal from "./Reveal";
 import MoreRugs from "./MoreRugs";
+import EmailText from "./EmailText";
 import RugGallery from "./RugGallery";
 import { RUG_SHOTS } from "@/lib/catalog";
 import { getDictionary, type Locale } from "@/lib/dictionaries";
@@ -139,7 +140,9 @@ export default function RugProduct({
                 <details className="piece-fold">
                   <summary className="label">{l.returnsKey}</summary>
                   <p>{faq.returns}</p>
-                  <p>{l.shippingBody}</p>
+                  <p>
+                    <EmailText text={l.shippingBody} />
+                  </p>
                   <p className="rug-fold-links">
                     <Link href={`/${locale}/legal/withdrawal`} className="label rug-btn">
                       {t.legal.items.withdrawal}

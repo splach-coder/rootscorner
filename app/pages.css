@@ -5584,3 +5584,12 @@ textarea.inquiry-input {
     max-height: 78svh;
   }
 }
+
+/* Footer signature: "Built by WeReact" set bold and in full ink, not the dim legal grey. */
+.foot-built,
+.foot-built .foot-legal-link {
+  font-weight: 700;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

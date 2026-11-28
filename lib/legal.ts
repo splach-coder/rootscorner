@@ -385,7 +385,7 @@ const en: Record<string, LegalDoc> = {
       { kind: "h", text: "Shipping costs" },
       {
         kind: "p",
-        text: "Shipping costs vary with the destination, the dimensions and the nature of the piece, as well as the shipping service chosen. The final amount is always shown to you before you pay. For an accurate quote, please contact us before placing your order.",
+        text: "Shipping costs vary with the destination, the dimensions and the nature of the piece, as well as the shipping service chosen. They are confirmed individually before your order is finalised. For any questions regarding shipping costs or delivery arrangements, please contact us before placing your order: therootscornerm@gmail.com.",
       },
       { kind: "h", text: "Customs duties and taxes" },
       {
@@ -899,7 +899,7 @@ const fr: Record<string, LegalDoc> = {
       { kind: "h", text: "Frais de livraison" },
       {
         kind: "p",
-        text: "Les frais de livraison varient selon la destination, les dimensions et la nature de la pièce, ainsi que le service d’expédition choisi. Le montant définitif vous est toujours communiqué avant le paiement. Pour obtenir une estimation précise, nous vous invitons à nous contacter avant de passer commande.",
+        text: "Les frais de livraison varient selon la destination, les dimensions et la nature de la pièce, ainsi que le service d’expédition choisi. Ils sont confirmés individuellement avant la finalisation de votre commande. Pour toute question concernant les frais de livraison ou les modalités d’envoi, veuillez nous contacter avant de passer commande : therootscornerm@gmail.com.",
       },
       { kind: "h", text: "Droits de douane et taxes" },
       {

@@ -49,7 +49,7 @@ const FR: RugQuestion[] = [
   {
     key: "delivery",
     q: "Combien coûte la livraison ?",
-    a: "Les frais de livraison varient selon la destination, les dimensions et la nature de la pièce. Pour obtenir une estimation précise, nous vous invitons à contacter notre équipe avant de passer commande.",
+    a: "Les frais de livraison varient selon la destination, les dimensions et la nature de la pièce. Les frais de livraison sont confirmés individuellement avant la finalisation de votre commande. Pour toute question concernant les frais de livraison ou les modalités d’envoi, veuillez nous contacter avant de passer commande : therootscornerm@gmail.com.",
   },
 ];
 
@@ -87,7 +87,7 @@ const EN: RugQuestion[] = [
   {
     key: "delivery",
     q: "How much is delivery?",
-    a: "Shipping costs vary with the destination, the dimensions and the nature of the piece. For an accurate estimate, please contact our team before placing your order.",
+    a: "Shipping costs vary with the destination, the dimensions and the nature of the piece. Shipping costs are confirmed individually before your order is finalised. For any questions regarding shipping costs or delivery arrangements, please contact us before placing your order: therootscornerm@gmail.com.",
   },
 ];
 

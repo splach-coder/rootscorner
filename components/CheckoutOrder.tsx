@@ -7,6 +7,7 @@ import { useCart } from "./CartProvider";
 import { cartLines, cartTotal } from "@/lib/cart";
 import { formatPrice, imagePath } from "@/lib/catalog";
 import { displayName } from "@/lib/specs";
+import EmailText from "./EmailText";
 import { paymentReady, startCheckout } from "@/lib/checkout";
 import { rememberCheckout } from "@/lib/cart-sync";
 import type { Locale } from "@/lib/dictionaries";
@@ -144,7 +145,9 @@ export default function CheckoutOrder({
           <span className="display d-2 checkout-total-value">{total}</span>
         </div>
 
-        <p className="prose checkout-shipping">{t.shippingNote}</p>
+        <p className="prose checkout-shipping">
+          <EmailText text={t.shippingNote} />
+        </p>
 
         <button
           type="button"

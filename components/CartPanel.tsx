@@ -9,6 +9,7 @@ import { imagePath } from "@/lib/catalog";
 import { displayName, factOf, originOf } from "@/lib/specs";
 import { whatsappHref } from "@/lib/site";
 import { Picto } from "./BrandMarks";
+import EmailText from "./EmailText";
 import type { Locale } from "@/lib/dictionaries";
 
 export type CartLabels = {
@@ -219,7 +220,9 @@ export default function CartPanel({
                 <span className="label">{t.subtotal}</span>
                 <span className="cart-sum-value">{total}</span>
               </div>
-              <p className="cart-note">{t.shippingNote}</p>
+              <p className="cart-note">
+                <EmailText text={t.shippingNote} />
+              </p>
               <Link href={`/${locale}/checkout`} className="cart-checkout label" onClick={() => setOpen(false)}>
                 <span>{t.checkout}</span>
                 <span className="cart-checkout-sum">{total}</span>

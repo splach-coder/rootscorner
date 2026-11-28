@@ -1,6 +1,7 @@
 import Link from "next/link";
 import PageHead from "./PageHead";
 import Reveal from "./Reveal";
+import EmailText from "./EmailText";
 import { LEGAL_SLUGS, type LegalDoc } from "@/lib/legal";
 import type { Locale } from "@/lib/dictionaries";
 
@@ -68,7 +69,7 @@ export default function LegalPage({
                 case "p":
                   return (
                     <p key={i} className="legal-p">
-                      {block.text}
+                      <EmailText text={block.text} />
                     </p>
                   );
 

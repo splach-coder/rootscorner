@@ -854,7 +854,7 @@ const en: Dictionary = {
     emptyCta: "See the collection",
     remove: "Remove",
     subtotal: "Subtotal",
-    shippingNote: "Shipping is calculated at payment.",
+    shippingNote: "Shipping costs are confirmed individually before your order is finalised. For any questions regarding shipping costs or delivery arrangements, please contact us before placing your order: therootscornerm@gmail.com.",
     checkout: "Go to payment",
     close: "Close",
     unique: "There is one of each: a piece is yours once it is paid for.",
@@ -885,7 +885,7 @@ const en: Dictionary = {
     // duties and import VAT on arrival. "May" and "depending on the country" —
     // the amounts are the destination's, not ours to state.
     shippingNote:
-      "Every piece leaves from Marrakech. Shipping is calculated at payment, once we know where it is going. Outside Morocco, customs duties and import VAT may be charged on delivery, depending on the country.",
+      "Every piece leaves from Marrakech. Shipping costs are confirmed individually before your order is finalised. For any questions regarding shipping costs or delivery arrangements, please contact us before placing your order: therootscornerm@gmail.com. Outside Morocco, customs duties and import VAT may be charged on delivery, depending on the country.",
     pay: "Continue to payment",
     back: "Keep looking",
     empty: "There is nothing to pay for yet.",
@@ -1333,7 +1333,7 @@ const fr: Dictionary = {
     emptyCta: "Voir la collection",
     remove: "Retirer",
     subtotal: "Sous-total",
-    shippingNote: "La livraison est calculée au paiement.",
+    shippingNote: "Les frais de livraison sont confirmés individuellement avant la finalisation de votre commande. Pour toute question concernant les frais de livraison ou les modalités d’envoi, veuillez nous contacter avant de passer commande : therootscornerm@gmail.com.",
     checkout: "Passer au paiement",
     close: "Fermer",
     unique: "Il n’y en a qu’une de chaque : une pièce est à vous une fois réglée.",
@@ -1360,7 +1360,7 @@ const fr: Dictionary = {
     order: "Les pièces",
     subtotal: "Sous-total",
     shippingNote:
-      "Chaque pièce part de Marrakech. La livraison est calculée au paiement, une fois la destination connue. Hors du Maroc, des droits de douane et la TVA à l’importation peuvent être demandés à la livraison, selon le pays.",
+      "Chaque pièce part de Marrakech. Les frais de livraison sont confirmés individuellement avant la finalisation de votre commande. Pour toute question concernant les frais de livraison ou les modalités d’envoi, veuillez nous contacter avant de passer commande : therootscornerm@gmail.com. Hors du Maroc, des droits de douane et la TVA à l’importation peuvent être demandés à la livraison, selon le pays.",
     pay: "Continuer vers le paiement",
     back: "Continuer à regarder",
     empty: "Il n’y a rien à régler pour l’instant.",

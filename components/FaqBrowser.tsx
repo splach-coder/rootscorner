@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 
 import Link from "next/link";
+import EmailText from "./EmailText";
 
 type Group = { id: string; title: string; items: { q: string; a: string[]; link?: { href: string; label: string } }[] };
 
@@ -75,7 +76,9 @@ export default function FaqBrowser({
                 <summary>{item.q}</summary>
                 <div className="faq-v2-answer">
                   {item.a.map((p, j) => (
-                    <p key={j}>{p}</p>
+                    <p key={j}>
+                      <EmailText text={p} />
+                    </p>
                   ))}
                   {item.link && (
                     <Link href={item.link.href} className="link label faq-v2-guide">

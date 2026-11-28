@@ -246,27 +246,25 @@ export const MRIRT = {
   hands: {
     eyebrow: t("Les mains derrière nos tapis", "The hands behind our rugs"),
     // V6 (17 Oct): the client's new text, verbatim.
-    heading: t("Là où le geste devient matière", "Where the gesture becomes material"),
+    // V8 (13 Nov): the client's shorter text, verbatim, and a heading that
+    // names what the section is about.
+    heading: t("Le savoir-faire de Mrirt", "The craft of Mrirt"),
     body: [
       t(
-        "Dans les montagnes du Moyen Atlas, à Mrirt, le tissage est un savoir-faire ancestral, transmis de génération en génération.",
-        "In the mountains of the Middle Atlas, in Mrirt, weaving is an ancestral craft, handed down from generation to generation.",
+        "À Mrirt, au cœur du Moyen Atlas, le tissage fait partie d’un savoir-faire ancestral, transmis de génération en génération.",
+        "In Mrirt, in the heart of the Middle Atlas, weaving is part of an ancestral craft, passed down from generation to generation.",
       ),
       t(
-        "C’est ici que nous collaborons avec une coopérative de femmes qui perpétuent cet artisanat précieux. Devant leurs métiers à tisser, elles travaillent la laine, nouent chaque brin et façonnent peu à peu des tapis aux textures singulières.",
-        "This is where we work with a cooperative of women who carry this precious craft forward. At their looms, they work the wool, knot every strand and little by little shape rugs with singular textures.",
+        "Nous collaborons avec une coopérative de femmes qui façonnent chaque tapis à la main, en travaillant la laine avec patience et précision. Chaque pièce est unique, marquée par ses textures, ses reliefs et les subtilités du travail artisanal.",
+        "We work with a cooperative of women who shape every rug by hand, working the wool with patience and precision. Each piece is unique, marked by its textures, its relief and the subtleties of handcraft.",
       ),
       t(
-        "Chaque pièce demande du temps, de la patience et une connaissance des matières qui s’affine au fil des années. Rien n’est tout à fait identique : les irrégularités, les reliefs et les nuances font partie de leur beauté.",
-        "Each piece asks for time, patience and a knowledge of materials that deepens over the years. Nothing is quite identical: the irregularities, the relief and the shades are part of their beauty.",
+        "Chez The Roots Corner, nous souhaitons mettre en lumière ces femmes, leur savoir-faire et les traditions qui donnent vie à chaque création.",
+        "At The Roots Corner, we want to shine a light on these women, their craft and the traditions that bring each creation to life.",
       ),
       t(
-        "Pour The Roots Corner, ces rencontres sont au cœur de notre démarche. Nous choisissons des pièces qui racontent une histoire, portent la trace de la main et témoignent d’un patrimoine vivant.",
-        "For The Roots Corner, these encounters are at the heart of what we do. We choose pieces that tell a story, carry the trace of the hand and bear witness to a living heritage.",
-      ),
-      t(
-        "Derrière chaque tapis, il y a bien plus qu’un objet : des gestes, des femmes et un savoir-faire que nous souhaitons faire découvrir au-delà des frontières du Maroc.",
-        "Behind every rug there is much more than an object: gestures, women and a craft we want to share beyond the borders of Morocco.",
+        "Bien plus qu’un tapis, chaque pièce porte en elle une histoire et un héritage vivant du Maroc.",
+        "More than a rug, each piece carries a story and a living heritage of Morocco.",
       ),
     ],
   },
@@ -348,8 +346,8 @@ export const FAQ: { id: string; title: Both; items: { q: Both; a: Both[] }[] }[]
             "Shipping costs vary with the destination, the dimensions and the nature of the piece.",
           ),
           t(
-            "Pour obtenir une estimation précise, nous vous invitons à contacter notre équipe avant de passer commande.",
-            "For an accurate estimate, please contact our team before placing your order.",
+            "Les frais de livraison sont confirmés individuellement avant la finalisation de votre commande. Pour toute question concernant les frais de livraison ou les modalités d’envoi, veuillez nous contacter avant de passer commande : therootscornerm@gmail.com.",
+            "Shipping costs are confirmed individually before your order is finalised. For any questions regarding shipping costs or delivery arrangements, please contact us before placing your order: therootscornerm@gmail.com.",
           ),
         ],
       },

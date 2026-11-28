@@ -58,8 +58,8 @@ export function rugLabels(locale: Locale) {
       : "Wool, handwoven in Mrirt, in the Middle Atlas, by a women’s cooperative.",
     shipping: fr ? "Livraison" : "Shipping",
     shippingBody: fr
-      ? "Les frais de livraison varient selon la destination, les dimensions et la nature de la pièce. Hors du Maroc, des droits de douane et des taxes à l’importation peuvent s’appliquer."
-      : "Shipping costs vary with the destination, the dimensions and the nature of the piece. Outside Morocco, customs duties and import taxes may apply.",
+      ? "Les frais de livraison varient selon la destination, les dimensions et la nature de la pièce. Ils sont confirmés individuellement avant la finalisation de votre commande. Pour toute question concernant les frais de livraison ou les modalités d’envoi, veuillez nous contacter avant de passer commande : therootscornerm@gmail.com. Hors du Maroc, des droits de douane et des taxes à l’importation peuvent s’appliquer."
+      : "Shipping costs vary with the destination, the dimensions and the nature of the piece. They are confirmed individually before your order is finalised. For any questions regarding shipping costs or delivery arrangements, please contact us before placing your order: therootscornerm@gmail.com. Outside Morocco, customs duties and import taxes may apply.",
     custom: fr ? "Une autre taille, une autre couleur ?" : "Another size, another colour?",
     customBody: fr
       ? "Chaque tapis est tissé sur commande : décrivez-nous le vôtre."
