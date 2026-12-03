@@ -1,11 +1,11 @@
 {
- "pulledAt": "2026-11-28T22:40:00.036Z",
- "hash": "e334607320adfcc4",
+ "pulledAt": "2026-12-03T19:20:09.292Z",
+ "hash": "c8108105cdcfb3b6",
  "pieces": {
   "handcrafted-wood-stool---cote-d-ivoire": {
    "price": 480,
    "available": true,
-   "title": "Tabouret sculpté à la main, Côte d’Ivoire",
+   "title": "Stool N° 09",
    "text": [
     "Sculpté dans le bois, ce tabouret séduit par ses lignes singulières, sa patine naturelle et son caractère brut.",
     "Ses irrégularités, ses marques du temps et ses petites imperfections font toute son authenticité. Chaque pièce est unique, façonnée par la main de l’artisan et le temps qui passe.",
@@ -83,7 +83,7 @@
   "hand-carved-tribal-stool-wood": {
    "price": 480,
    "available": true,
-   "title": "Tabouret tribal sculpté en bois",
+   "title": "Stool N° 08",
    "text": [
     "Sculpté dans le bois, ce tabouret séduit par ses lignes singulières, sa patine naturelle et son caractère brut.",
     "Ses irrégularités, ses marques du temps et ses petites imperfections font toute son authenticité. Chaque pièce est unique, façonnée par la main de l’artisan et le temps qui passe.",
@@ -160,7 +160,7 @@
   "handmade-wooden-stool": {
    "price": 480,
    "available": true,
-   "title": "Cameroon Stool N° 01",
+   "title": "Stool N° 07",
    "text": [
     "Sculpté dans le bois et fabriqué au Cameroun.",
     "Inspiré de la tradition sculpturale bamiléké de l’ouest du Cameroun, ce tabouret se distingue par sa structure ajourée, ses motifs géométriques et son travail du bois en relief. Sa silhouette sculpturale et sa patine profonde en font une pièce de caractère, entre artisanat traditionnel et art décoratif.",
@@ -193,6 +193,7 @@
      "alt": null
     }
    ],
+   "enTitle": "Cameroon Stool N° 01",
    "enText": [
     "Carved from wood and made in Cameroon.",
     "Inspired by the Bamileke sculptural tradition of western Cameroon, this stool stands out for its openwork structure, its geometric motifs and its wood carved in relief. Its sculptural silhouette and deep patina make it a piece of character, between traditional craft and decorative art.",
@@ -219,7 +220,7 @@
   "decorative-wooden-stool": {
    "price": 480,
    "available": true,
-   "title": "Tabouret en bois",
+   "title": "Stool N° 06",
    "text": [
     "Sculpté dans le bois, ce tabouret séduit par ses lignes singulières, sa patine naturelle et son caractère brut.",
     "Ses irrégularités, ses marques du temps et ses petites imperfections font toute son authenticité. Chaque pièce est unique, façonnée par la main de l’artisan et le temps qui passe.",
@@ -276,7 +277,7 @@
   "wooden-carved-stool": {
    "price": 480,
    "available": true,
-   "title": "Tabouret en bois noir, Côte d’Ivoire",
+   "title": "Stool N° 05",
    "text": [
     "Sculpté dans le bois, ce tabouret séduit par ses lignes singulières, sa patine naturelle et son caractère brut.",
     "Ses irrégularités, ses marques du temps et ses petites imperfections font toute son authenticité. Chaque pièce est unique, façonnée par la main de l’artisan et le temps qui passe.",
@@ -334,7 +335,7 @@
   "handcrafted-stool": {
    "price": 480,
    "available": true,
-   "title": "Tabouret en bois brun",
+   "title": "Stool N° 04",
    "text": [
     "Sculpté dans le bois, ce tabouret séduit par ses lignes singulières, sa patine naturelle et son caractère brut.",
     "Ses irrégularités, ses marques du temps et ses petites imperfections font toute son authenticité. Chaque pièce est unique, façonnée par la main de l’artisan et le temps qui passe.",
@@ -399,7 +400,7 @@
   "handcrafted-varnished-wooden-stool": {
    "price": 300,
    "available": false,
-   "title": "Tabouret ajouré en bois",
+   "title": "Stool N° 03",
    "text": [
     "Sculpté dans le bois, ce tabouret séduit par ses lignes singulières, sa patine naturelle et son caractère brut.",
     "Ses irrégularités, ses marques du temps et ses petites imperfections font toute son authenticité. Chaque pièce est unique, façonnée par la main de l’artisan et le temps qui passe.",
@@ -458,7 +459,7 @@
   "handcrafted-wooden-stool": {
    "price": 300,
    "available": false,
-   "title": "Tabouret ajouré en bois noir",
+   "title": "Stool N° 02",
    "text": [
     "Sculpté dans le bois, ce tabouret séduit par ses lignes singulières, sa patine naturelle et son caractère brut.",
     "Ses irrégularités, ses marques du temps et ses petites imperfections font toute son authenticité. Chaque pièce est unique, façonnée par la main de l’artisan et le temps qui passe.",
@@ -516,7 +517,7 @@
   "handcrafted-stool-from-cameroon": {
    "price": 480,
    "available": true,
-   "title": "Cameroon Stool N° 02",
+   "title": "Stool N° 01",
    "text": [
     "Fabriqué au Cameroun.",
     "Sculpté dans le bois, ce tabouret séduit par ses lignes singulières, sa patine naturelle et son caractère brut.",
@@ -555,6 +556,7 @@
      "alt": null
     }
    ],
+   "enTitle": "Cameroon Stool N° 02",
    "enText": [
     "Made in Cameroon.",
     "Carved from wood, this stool draws you in with its singular lines, its natural patina and its raw character.",
@@ -1906,7 +1908,7 @@
   },
   "turtle-shaped-indonesia": {
    "price": 380,
-   "available": true,
+   "available": false,
    "title": "Objet en forme de tortue, Indonésie",
    "text": [
     "Objet décoratif indonésien représentant une tortue.",
