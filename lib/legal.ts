@@ -374,7 +374,7 @@ const en: Record<string, LegalDoc> = {
       { kind: "h", text: "Making time" },
       {
         kind: "p",
-        text: "Our Mrirt rugs are made to order: allow 2 to 3 months of making before shipping. They are not available immediately from stock. Pieces shown as available are shipped from Marrakech once your order is confirmed.",
+        text: "Our Mrirt rugs are made to order. Making time before shipping: 12 weeks for standard sizes, 16 to 24 weeks for larger sizes (from 275 × 370 cm / 9' × 12'). They are not available immediately from stock. Pieces shown as available are shipped from Marrakech once your order is confirmed.",
       },
       { kind: "h", text: "Transport time" },
       {
@@ -387,7 +387,7 @@ const en: Record<string, LegalDoc> = {
       },
       {
         kind: "p",
-        text: "These times run from the day the piece leaves Marrakech, and vary with the destination and the nature of each piece. For a made-to-order rug they are added to the 2 to 3 months of making." },
+        text: "These times run from the day the piece leaves Marrakech, and vary with the destination and the nature of each piece. For a made-to-order rug they are added to the making time (12 weeks for standard sizes, 16 to 24 weeks from 275 × 370 cm / 9' × 12')." },
       { kind: "h", text: "FedEx express" },
       {
         kind: "p",
@@ -425,7 +425,7 @@ const en: Record<string, LegalDoc> = {
       { kind: "h", text: "1. Right of withdrawal" },
       {
         kind: "p",
-        text: "If you are buying as a consumer, you may withdraw from your purchase within 14 days of receiving it, without giving a reason.",
+        text: "If you are buying as a consumer and your order is delivered in Europe, you may withdraw from your purchase within 14 days of receiving it, without giving a reason, subject to the legal exceptions.",
       },
       {
         kind: "p",
@@ -434,7 +434,7 @@ const en: Record<string, LegalDoc> = {
       { kind: "h", text: "2. Returning a piece" },
       {
         kind: "p",
-        text: "Send the piece back within 14 days of telling us, carefully packed, in the condition in which you received it. Return shipping is at your expense. Our pieces are fragile and most are one of a kind, so we recommend a tracked and insured shipment: write to us first and we will tell you how to pack it safely.",
+        text: "Send the piece back within 14 days of telling us, carefully packed, in the condition in which you received it. If you have simply changed your mind, return shipping is at your expense. Our pieces are fragile and most are one of a kind, so we recommend a tracked and insured shipment: write to us first and we will tell you how to pack it safely.",
       },
       { kind: "h", text: "3. Refund" },
       {
@@ -444,20 +444,25 @@ const en: Record<string, LegalDoc> = {
       { kind: "h", text: "4. Made-to-measure rugs" },
       {
         kind: "p",
-        text: "A Mrirt rug woven to your own dimensions or your own design is made to your specifications, and the right of withdrawal does not apply to it. Finished rugs and rugs from our collections in a listed size are covered by it like any other piece.",
+        text: "Customised items, or items made to your specifications, such as a Mrirt rug woven to your own dimensions or your own design, are not eligible for the right of withdrawal where the legal exception applies. Finished rugs and rugs from our collections in a listed size are covered by it like any other piece.",
       },
-      { kind: "h", text: "5. Pieces damaged on arrival" },
+      { kind: "h", text: "5. Pieces damaged or defective on arrival" },
       {
         kind: "p",
         text: "If a piece arrives broken or damaged, contact us as soon as possible after delivery, within 7 days if you can, with photographs of the package and of the piece, and keep the packaging.",
       },
       {
         kind: "p",
-        text: "Once the damage is confirmed, we refund the piece in full, delivery included. If you prefer, we can instead arrange a repair where one is possible, or a credit note. A credit note is only ever offered as a choice, never imposed.",
+        text: "Once the damage or defect is confirmed, the cost of returning and of replacing the piece is borne by The Roots Corner, and we refund the piece in full, delivery included. If you prefer, we can instead arrange a repair where one is possible, or a credit note. A credit note is only ever offered as a choice, never imposed.",
       },
       {
         kind: "p",
         text: "None of this affects the legal guarantees that apply to your purchase.",
+      },
+      { kind: "h", text: "6. Cancelling an order" },
+      {
+        kind: "p",
+        text: "You may ask to cancel an order within 24 hours of its confirmation, depending on how far the making or the shipping has progressed. Write to us at therootscornerm@gmail.com or by WhatsApp as soon as possible.",
       },
     ],
   },
@@ -899,7 +904,7 @@ const fr: Record<string, LegalDoc> = {
       { kind: "h", text: "Délais de fabrication" },
       {
         kind: "p",
-        text: "Nos tapis Mrirt sont fabriqués sur mesure : comptez 2 à 3 mois de fabrication avant l’expédition. Ils ne sont pas disponibles immédiatement en stock. Les pièces indiquées comme disponibles sont expédiées depuis Marrakech dès la confirmation de votre commande.",
+        text: "Nos tapis Mrirt sont fabriqués sur commande. Délai de fabrication avant l’expédition : 12 semaines pour les tailles standards, 16 à 24 semaines pour les grandes dimensions (à partir de 275 × 370 cm / 9' × 12'). Ils ne sont pas disponibles immédiatement en stock. Les pièces indiquées comme disponibles sont expédiées depuis Marrakech dès la confirmation de votre commande.",
       },
       { kind: "h", text: "Délais de transport" },
       {
@@ -912,7 +917,7 @@ const fr: Record<string, LegalDoc> = {
       },
       {
         kind: "p",
-        text: "Ces délais courent à partir du départ de la pièce de Marrakech et varient selon la destination et la nature de chaque pièce. Pour un tapis fabriqué sur mesure, ils s’ajoutent aux 2 à 3 mois de fabrication." },
+        text: "Ces délais courent à partir du départ de la pièce de Marrakech et varient selon la destination et la nature de chaque pièce. Pour un tapis fabriqué sur mesure, ils s’ajoutent au délai de fabrication (12 semaines pour les tailles standards, 16 à 24 semaines à partir de 275 × 370 cm / 9' × 12')." },
       { kind: "h", text: "Envoi express FedEx" },
       {
         kind: "p",
@@ -942,7 +947,7 @@ const fr: Record<string, LegalDoc> = {
       { kind: "h", text: "1. Droit de rétractation" },
       {
         kind: "p",
-        text: "Si vous achetez en tant que consommateur, vous disposez de 14 jours à compter de la réception de votre commande pour vous rétracter, sans avoir à vous justifier.",
+        text: "Si vous achetez en tant que consommateur et que votre commande est livrée en Europe, vous disposez de 14 jours à compter de la réception de votre commande pour vous rétracter, sans avoir à vous justifier, sous réserve des exceptions légales.",
       },
       {
         kind: "p",
@@ -951,7 +956,7 @@ const fr: Record<string, LegalDoc> = {
       { kind: "h", text: "2. Retour de la pièce" },
       {
         kind: "p",
-        text: "Renvoyez la pièce dans les 14 jours qui suivent, soigneusement emballée et dans l’état où vous l’avez reçue. Les frais de retour sont à votre charge. Nos pièces sont fragiles et le plus souvent uniques : nous recommandons un envoi suivi et assuré : écrivez-nous d’abord, nous vous dirons comment l’emballer en toute sécurité.",
+        text: "Renvoyez la pièce dans les 14 jours qui suivent, soigneusement emballée et dans l’état où vous l’avez reçue. En cas de changement d’avis, les frais de retour sont à votre charge. Nos pièces sont fragiles et le plus souvent uniques : nous recommandons un envoi suivi et assuré : écrivez-nous d’abord, nous vous dirons comment l’emballer en toute sécurité.",
       },
       { kind: "h", text: "3. Remboursement" },
       {
@@ -961,20 +966,25 @@ const fr: Record<string, LegalDoc> = {
       { kind: "h", text: "4. Tapis sur mesure" },
       {
         kind: "p",
-        text: "Un tapis Mrirt tissé selon vos propres dimensions ou votre propre motif est confectionné selon vos spécifications : le droit de rétractation ne s’y applique pas. Les tapis déjà tissés et les tapis de nos collections dans une taille proposée en bénéficient comme toute autre pièce.",
+        text: "Les articles personnalisés ou fabriqués selon vos spécifications, comme un tapis Mrirt tissé selon vos propres dimensions ou votre propre motif, ne sont pas éligibles au droit de rétractation lorsque l’exception légale s’applique. Les tapis déjà tissés et les tapis de nos collections dans une taille proposée en bénéficient comme toute autre pièce.",
       },
-      { kind: "h", text: "5. Pièces endommagées à la réception" },
+      { kind: "h", text: "5. Pièces endommagées ou défectueuses à la réception" },
       {
         kind: "p",
         text: "Si une pièce arrive cassée ou endommagée, contactez-nous dès que possible après la livraison, si possible sous 7 jours, avec des photos du colis et de la pièce, et conservez l’emballage.",
       },
       {
         kind: "p",
-        text: "Une fois le dommage constaté, nous remboursons intégralement la pièce, livraison comprise. Si vous le préférez, nous pouvons à la place organiser une réparation lorsqu’elle est possible, ou établir un avoir. L’avoir est toujours proposé comme un choix, jamais imposé.",
+        text: "Une fois le dommage ou le défaut constaté, les frais de retour et de remplacement sont pris en charge par The Roots Corner, et nous remboursons intégralement la pièce, livraison comprise. Si vous le préférez, nous pouvons à la place organiser une réparation lorsqu’elle est possible, ou établir un avoir. L’avoir est toujours proposé comme un choix, jamais imposé.",
       },
       {
         kind: "p",
         text: "Rien de ceci ne limite les garanties légales applicables à votre achat.",
+      },
+      { kind: "h", text: "6. Annulation d’une commande" },
+      {
+        kind: "p",
+        text: "Vous pouvez demander l’annulation d’une commande dans les 24 heures suivant sa validation, sous réserve de l’avancement de la fabrication ou de l’expédition. Écrivez-nous dès que possible à therootscornerm@gmail.com ou par WhatsApp.",
       },
     ],
   },

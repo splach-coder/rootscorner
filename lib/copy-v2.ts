@@ -292,8 +292,8 @@ export const MRIRT = {
     {
       q: t("Quels sont les délais de confection ?", "How long does a rug take to make?"),
       a: t(
-        "Chaque tapis est fabriqué sur mesure : comptez 2 à 3 mois de fabrication avant l’expédition. Le délai de transport s’y ajoute.",
-        "Each rug is made to order: allow 2 to 3 months of making before shipping. The transport time comes on top.",
+        "Chaque tapis est fabriqué sur commande. Délai de fabrication avant l’expédition : tailles standards, 12 semaines ; grandes dimensions (à partir de 275 × 370 cm / 9' × 12'), 16 à 24 semaines. Le délai de transport s’y ajoute.",
+        "Each rug is made to order. Making time before shipping: standard sizes, 12 weeks; larger sizes (from 275 × 370 cm / 9' × 12'), 16 to 24 weeks. The transport time comes on top.",
       ),
     },
     {
@@ -334,12 +334,25 @@ export const FAQ: { id: string; title: Both; items: { q: Both; a: Both[] }[] }[]
           ),
           // V9 (26 Nov): making time apart from transport; FedEx on request.
           t(
-            "Les tapis Mrirt sont fabriqués sur mesure : comptez 2 à 3 mois de fabrication avant l’expédition, auxquels s’ajoute le délai de transport.",
-            "Mrirt rugs are made to order: allow 2 to 3 months of making before shipping, plus the transport time.",
+            "Ces délais ne concernent pas les tapis Mrirt, fabriqués sur commande : délai de fabrication avant l’expédition de 12 semaines pour les tailles standards et de 16 à 24 semaines pour les grandes dimensions (à partir de 275 × 370 cm / 9' × 12'), auxquels s’ajoute le délai de transport.",
+            "These times do not apply to Mrirt rugs, which are made to order: making time before shipping is 12 weeks for standard sizes and 16 to 24 weeks for larger sizes (from 275 × 370 cm / 9' × 12'), plus the transport time.",
           ),
           t(
             "Sur demande, un envoi express FedEx est possible : environ 2 à 3 jours de transport, tarif communiqué sur demande.",
             "On request, FedEx express shipping is possible: about 2 to 3 days of transport, rate given on request.",
+          ),
+        ],
+      },
+      {
+        q: t("Quel est le délai de fabrication d’un tapis ?", "How long does a rug take to make?"),
+        a: [
+          t(
+            "Cela concerne uniquement les tapis Mrirt fabriqués sur commande, et non les autres pièces.",
+            "This applies only to made-to-order Mrirt rugs, not to our other pieces.",
+          ),
+          t(
+            "Tailles standards : 12 semaines. Grandes dimensions (à partir de 275 × 370 cm / 9' × 12') : 16 à 24 semaines. Le délai de transport s’y ajoute.",
+            "Standard sizes: 12 weeks. Larger sizes (from 275 × 370 cm / 9' × 12'): 16 to 24 weeks. The transport time comes on top.",
           ),
         ],
       },
@@ -607,9 +620,9 @@ export const RUG_DETAILS: {
         "A natural wool, chosen for its softness and its generous texture. Its plush feel, its relief and its density give every rug a presence of its own. A living material, made to last through time.",
       ),
     ],
-    src: "/rugs/mrirt-pile-trim.jpg",
-    w: 784,
-    h: 784,
+    src: "/rugs/rug-wool-sq.jpg",
+    w: 1000,
+    h: 1000,
   },
   {
     key: "weaving",
@@ -620,9 +633,9 @@ export const RUG_DETAILS: {
         "Each rug takes shape through meticulous work done by hand. The gesture, the time and the skill of the women weavers give birth to a singular piece, where every detail counts.",
       ),
     ],
-    src: "/rugs/mrirt-rug.jpg",
-    w: 1800,
-    h: 3200,
+    src: "/rugs/rug-weaving-sq.jpg",
+    w: 1000,
+    h: 1000,
   },
   {
     key: "custom",
@@ -634,9 +647,9 @@ export const RUG_DETAILS: {
       ),
     ],
     link: t("Décrivez-nous votre projet dans la rubrique « Tapis sur mesure ».", "Describe your project in the “Made-to-measure rugs” section."),
-    src: "/rugs/series/floor-shelves.jpg",
-    w: 1600,
-    h: 2400,
+    src: "/rugs/rug-room-measure.jpg",
+    w: 899,
+    h: 899,
   },
 ];
 
@@ -647,19 +660,23 @@ export const RUG_DETAILS: {
 export const MADE_TO_ORDER = {
   title: t("Tapis fabriqué sur mesure", "Made-to-order rug"),
   lines: [
-    t("Délai de fabrication : 2 à 3 mois.", "Making time: 2 to 3 months."),
+    t("Délai de fabrication : tailles standards, 12 semaines.", "Making time: standard sizes, 12 weeks."),
+    t(
+      "Grandes dimensions (à partir de 275 × 370 cm / 9' × 12') : 16 à 24 semaines.",
+      "Larger sizes (from 275 × 370 cm / 9' × 12'): 16 to 24 weeks.",
+    ),
     t(
       "Ce tapis n’est pas disponible immédiatement en stock.",
       "This rug is not available immediately from stock.",
     ),
   ],
   cart: t(
-    "Les tapis Mrirt sont fabriqués sur mesure : comptez 2 à 3 mois de fabrication avant l’expédition. Ils ne sont pas disponibles immédiatement en stock.",
-    "Mrirt rugs are made to order: allow 2 to 3 months of making before shipping. They are not available immediately from stock.",
+    "Les tapis Mrirt sont fabriqués sur commande : 12 semaines de fabrication avant l’expédition pour les tailles standards, 16 à 24 semaines pour les grandes dimensions (à partir de 275 × 370 cm / 9' × 12'). Ils ne sont pas disponibles immédiatement en stock.",
+    "Mrirt rugs are made to order: 12 weeks of making before shipping for standard sizes, 16 to 24 weeks for larger sizes (from 275 × 370 cm / 9' × 12'). They are not available immediately from stock.",
   ),
   confirm: t(
-    "J’ai bien compris que mon tapis est fabriqué sur mesure, avec un délai de fabrication de 2 à 3 mois avant son expédition.",
-    "I understand that my rug is made to order, with a making time of 2 to 3 months before it ships.",
+    "J’ai bien compris que mon tapis est fabriqué sur commande, avec un délai de fabrication de 12 semaines (tailles standards) ou de 16 à 24 semaines (à partir de 275 × 370 cm / 9' × 12') avant son expédition.",
+    "I understand that my rug is made to order, with a making time of 12 weeks (standard sizes) or 16 to 24 weeks (from 275 × 370 cm / 9' × 12') before it ships.",
   ),
 };
 
