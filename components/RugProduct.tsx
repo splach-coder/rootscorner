@@ -5,7 +5,8 @@ import Reveal from "./Reveal";
 import MoreRugs from "./MoreRugs";
 import EmailText from "./EmailText";
 import RugDetails from "./RugDetails";
-import { MADE_TO_ORDER } from "@/lib/copy-v2";
+import RugTabs from "./RugTabs";
+import { CARE_GUIDE, MADE_TO_ORDER } from "@/lib/copy-v2";
 import RugGallery from "./RugGallery";
 import { RUG_SHOTS } from "@/lib/catalog";
 import { getDictionary, type Locale } from "@/lib/dictionaries";
@@ -103,9 +104,7 @@ export default function RugProduct({
               {madeToOrder && (
                 <div className="rug-made" role="note">
                   <p className="label rug-made-title">{MADE_TO_ORDER.title[locale]}</p>
-                  {MADE_TO_ORDER.lines.map((line, i) => (
-                    <p key={i}>{line[locale]}</p>
-                  ))}
+                  <p>{MADE_TO_ORDER.lines[2][locale]}</p>
                 </div>
               )}
 
@@ -113,42 +112,76 @@ export default function RugProduct({
 
               {order}
 
-              <div className="rug-lead">
-                <p className="label rug-lead-key">{l.leadKey}</p>
-                <p className="rug-lead-body">{l.leadBody}</p>
-              </div>
-              <div className="rug-folds">
-                <details className="piece-fold">
-                  <summary className="label">{l.variationsKey}</summary>
-                  <p>{faq.variations}</p>
-                </details>
-                <details className="piece-fold">
-                  <summary className="label">{l.helpKey}</summary>
-                  <p>{l.helpBody}</p>
-                  <p className="rug-fold-links">
-                    {wa && (
-                      <a href={wa} className="label rug-btn rug-btn-fill" target="_blank" rel="noreferrer noopener">
-                        {l.helpWhatsapp}
-                      </a>
-                    )}
-                    <Link href={`/${locale}/mrirt#sur-mesure`} className="label rug-btn">
-                      {l.helpForm}
-                    </Link>
-                  </p>
-                </details>
-                <details className="piece-fold">
-                  <summary className="label">{l.returnsKey}</summary>
-                  <p>{faq.returns}</p>
-                  <p>
-                    <EmailText text={l.shippingBody} />
-                  </p>
-                  <p className="rug-fold-links">
-                    <Link href={`/${locale}/legal/withdrawal`} className="label rug-btn">
-                      {t.legal.items.withdrawal}
-                    </Link>
-                  </p>
-                </details>
-              </div>
+              <RugTabs
+                label={l.tabsLabel}
+                tabs={[
+                  {
+                    key: "lead",
+                    label: l.leadKey,
+                    content: (
+                      <>
+                        <p>{l.leadBody}</p>
+                        <ul className="rug-lead-list">
+                          <li>{l.leadStandard}</li>
+                          <li>{l.leadLarge}</li>
+                        </ul>
+                        <p>{l.leadTransport}</p>
+                      </>
+                    ),
+                  },
+                  { key: "variations", label: l.variationsKey, content: <p>{faq.variations}</p> },
+                  {
+                    key: "returns",
+                    label: l.returnsKey,
+                    content: (
+                      <>
+                        <p>{faq.returns}</p>
+                        <p>
+                          <EmailText text={l.shippingBody} />
+                        </p>
+                        <p className="rug-fold-links">
+                          <Link href={`/${locale}/legal/withdrawal`} className="label rug-btn">
+                            {t.legal.items.withdrawal}
+                          </Link>
+                        </p>
+                      </>
+                    ),
+                  },
+                  {
+                    key: "care",
+                    label: l.careKey,
+                    content: (
+                      <>
+                        <p>{CARE_GUIDE.sections[0].body[0][locale]}</p>
+                        <p className="rug-fold-links">
+                          <Link href={`/${locale}/guide-entretien#tapis`} className="label rug-btn">
+                            {l.careLink}
+                          </Link>
+                        </p>
+                      </>
+                    ),
+                  },
+                  {
+                    key: "help",
+                    label: l.helpTab,
+                    content: (
+                      <>
+                        <p>{l.helpBody}</p>
+                        <p className="rug-fold-links">
+                          {wa && (
+                            <a href={wa} className="label rug-btn rug-btn-fill" target="_blank" rel="noreferrer noopener">
+                              {l.helpWhatsapp}
+                            </a>
+                          )}
+                          <Link href={`/${locale}/mrirt#sur-mesure`} className="label rug-btn">
+                            {l.helpForm}
+                          </Link>
+                        </p>
+                      </>
+                    ),
+                  },
+                ]}
+              />
             </div>
           </div>
 

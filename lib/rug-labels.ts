@@ -41,6 +41,7 @@ export function rugLabels(locale: Locale) {
       ? "Tissés selon vos dimensions et vos choix."
       : "Woven to your dimensions and your choices.",
     colour: fr ? "Couleur" : "Colour",
+    otherColour: fr ? "Autre couleur (sur demande)" : "Other colour (on request)",
     size: fr ? "Taille" : "Size",
     from: fr ? "À partir de" : "From",
     onRequest: fr ? "Prix sur demande" : "Price on request",
@@ -71,10 +72,19 @@ export function rugLabels(locale: Locale) {
     craftLink: fr ? "Le tissage" : "The weaving",
     leadKey: fr ? "Délai" : "Lead time",
     leadBody: fr
-      ? "Chaque tapis Mrirt est tissé entièrement à la main, sur commande, par une coopérative de femmes du Moyen Atlas. Délai de fabrication, avant l’expédition : tailles standards 12 semaines ; grandes dimensions (à partir de 275 × 370 cm / 9' × 12') 16 à 24 semaines."
-      : "Every Mrirt rug is woven entirely by hand, to order, by a women’s cooperative in the Middle Atlas. Making time, before shipping: standard sizes 12 weeks; larger sizes (from 275 × 370 cm / 9' × 12') 16 to 24 weeks.",
+      ? "Chaque tapis Mrirt est tissé entièrement à la main, sur commande, par une coopérative de femmes du Moyen Atlas. Délais de fabrication avant l’expédition :"
+      : "Every Mrirt rug is woven entirely by hand, to order, by a women’s cooperative in the Middle Atlas. Making time before shipping:",
+    leadStandard: fr ? "Tailles standards : 12 semaines" : "Standard sizes: 12 weeks",
+    leadLarge: fr
+      ? "Grandes dimensions (à partir de 275 × 370 cm / 9' × 12') : 16 à 24 semaines"
+      : "Larger sizes (from 275 × 370 cm / 9' × 12'): 16 to 24 weeks",
+    leadTransport: fr ? "Le délai de transport s’y ajoute." : "The transport time comes on top.",
+    tabsLabel: fr ? "Informations sur le tapis" : "Rug information",
+    careKey: fr ? "Entretien" : "Care",
+    careLink: fr ? "Voir le guide d’entretien" : "See the care guide",
     leadNote: fr ? "Fabrication sur commande : 12 semaines (16 à 24 semaines à partir de 275 × 370 cm)." : "Made to order: 12 weeks (16 to 24 weeks from 275 × 370 cm).",
     variationsKey: fr ? "Variations naturelles" : "Natural variations",
+    helpTab: fr ? "Aide" : "Help",
     helpKey: fr ? "Besoin d’aide ? Parlez-nous de votre tapis" : "Need help? Talk to us about your rug",
     helpBody: fr
       ? "Nous vous accompagnons dans le choix de la collection, de la couleur et de la taille, et nous répondons personnellement."

@@ -8,6 +8,8 @@ import { rugSizeLabel } from "@/lib/units";
 
 type Labels = {
   colour: string;
+  /** Last colour option: any other wool colour, asked for by message. */
+  otherColour?: string;
   size: string;
   from: string;
   onRequest: string;
@@ -35,6 +37,8 @@ type Labels = {
  * Real radio inputs throughout, so it is a radio group to a keyboard and a
  * screen reader; only the drawing is ours. Escape and an outside click close.
  */
+const OTHER_COLOUR = "__other__";
+
 export default function RugBuy({
   series,
   swatches,
@@ -82,7 +86,7 @@ export default function RugBuy({
    * 10 Oct: "you get sent back to the form and have to find the rug again").
    * The values are spelt exactly as the form's options (lib/rug-options.ts).
    */
-  const colourShown = colourLabels[colour] ?? colour;
+  const colourShown = colour === OTHER_COLOUR ? (labels.otherColour ?? "") : (colourLabels[colour] ?? colour);
   const name = seriesLabel ?? series.title;
   const sentence =
     locale === "fr"
@@ -111,14 +115,17 @@ export default function RugBuy({
           id="rug-colour"
           label={labels.colour}
           value={colour}
-          display={colourLabels[colour] ?? colour}
+          display={colourShown}
           swatch={swatches[colour]}
           layout="list"
-          options={series.colours.map((c) => ({
-            value: c.name,
-            label: colourLabels[c.name] ?? c.name,
-            swatch: swatches[c.name],
-          }))}
+          options={[
+            ...series.colours.map((c) => ({
+              value: c.name,
+              label: colourLabels[c.name] ?? c.name,
+              swatch: swatches[c.name],
+            })),
+            ...(labels.otherColour ? [{ value: OTHER_COLOUR, label: labels.otherColour }] : []),
+          ]}
           onChange={setColour}
         />
       )}

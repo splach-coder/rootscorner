@@ -439,7 +439,7 @@ const en: Record<string, LegalDoc> = {
       { kind: "h", text: "3. Refund" },
       {
         kind: "p",
-        text: "We refund the price of the piece and the standard delivery cost within 14 days of your withdrawal, by the payment method you used. We may wait until the piece is back with us. If it comes back damaged by handling beyond what was needed to examine it, the refund may be reduced accordingly.",
+        text: "We refund the price of the piece within 14 days of your withdrawal, by the payment method you used. If you have changed your mind, the shipping costs, delivery and return, remain at your expense. We may wait until the piece is back with us. If it comes back damaged by handling beyond what was needed to examine it, the refund may be reduced accordingly.",
       },
       { kind: "h", text: "4. Made-to-measure rugs" },
       {
@@ -449,7 +449,7 @@ const en: Record<string, LegalDoc> = {
       { kind: "h", text: "5. Pieces damaged or defective on arrival" },
       {
         kind: "p",
-        text: "If a piece arrives broken or damaged, contact us as soon as possible after delivery, within 7 days if you can, with photographs of the package and of the piece, and keep the packaging.",
+        text: "If a piece arrives broken or damaged, contact us directly within 24 hours of delivery, with photographs of the package and of the piece, and keep the packaging.",
       },
       {
         kind: "p",
@@ -961,7 +961,7 @@ const fr: Record<string, LegalDoc> = {
       { kind: "h", text: "3. Remboursement" },
       {
         kind: "p",
-        text: "Nous remboursons le prix de la pièce et les frais de livraison standard dans les 14 jours suivant votre rétractation, par le moyen de paiement utilisé. Nous pouvons attendre d’avoir récupéré la pièce. Si elle nous revient abîmée par une manipulation allant au-delà de ce qui était nécessaire pour l’examiner, le remboursement peut être réduit d’autant.",
+        text: "Nous remboursons le prix de la pièce dans les 14 jours suivant votre rétractation, par le moyen de paiement utilisé. En cas de changement d’avis, les frais d’expédition, à l’aller comme au retour, restent à votre charge. Nous pouvons attendre d’avoir récupéré la pièce. Si elle nous revient abîmée par une manipulation allant au-delà de ce qui était nécessaire pour l’examiner, le remboursement peut être réduit d’autant.",
       },
       { kind: "h", text: "4. Tapis sur mesure" },
       {
@@ -971,7 +971,7 @@ const fr: Record<string, LegalDoc> = {
       { kind: "h", text: "5. Pièces endommagées ou défectueuses à la réception" },
       {
         kind: "p",
-        text: "Si une pièce arrive cassée ou endommagée, contactez-nous dès que possible après la livraison, si possible sous 7 jours, avec des photos du colis et de la pièce, et conservez l’emballage.",
+        text: "Si une pièce arrive cassée ou endommagée, contactez-nous directement dans les 24 heures suivant la livraison, avec des photos du colis et de la pièce, et conservez l’emballage.",
       },
       {
         kind: "p",

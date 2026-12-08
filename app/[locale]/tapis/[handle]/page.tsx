@@ -150,6 +150,7 @@ export default async function RugSeriesPage({
             locale={locale}
             labels={{
               colour: l.colour,
+              otherColour: l.otherColour,
               size: l.size,
               from: l.from,
               onRequest: l.onRequest,
