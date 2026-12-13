@@ -364,8 +364,16 @@ export const FAQ: { id: string; title: Both; items: { q: Both; a: Both[] }[] }[]
             "Shipping costs vary with the destination, the dimensions and the nature of the piece.",
           ),
           t(
-            "Les frais de livraison sont confirmés individuellement avant la finalisation de votre commande. Pour toute question concernant les frais de livraison ou les modalités d’envoi, veuillez nous contacter avant de passer commande : therootscornerm@gmail.com.",
-            "Shipping costs are confirmed individually before your order is finalised. For any questions regarding shipping costs or delivery arrangements, please contact us before placing your order: therootscornerm@gmail.com.",
+            "Tapis : la livraison est gratuite pour les commandes livrées en Europe, car elle est déjà incluse dans le prix. Pour le reste du monde, les frais de livraison varient en fonction du pays de destination : ajoutez le tapis à votre panier et renseignez votre adresse, les frais exacts sont calculés et affichés avant la validation de votre commande.",
+            "Rugs: delivery is free for orders delivered in Europe, because it is already included in the price. For the rest of the world, shipping costs vary with the destination country: add the rug to your cart and enter your address, and the exact cost is calculated and shown before you confirm your order.",
+          ),
+          t(
+            "Tabourets et autres pièces : la livraison n’est pas gratuite. Les frais dépendent du produit, de son poids, de ses dimensions et de sa destination ; ils sont ajoutés séparément au panier et connus avant la finalisation de votre commande.",
+            "Stools and other pieces: delivery is not free. The cost depends on the product, its weight, its dimensions and its destination; it is added separately to the cart and known before you finalise your order.",
+          ),
+          t(
+            "Pour toute question concernant les frais de livraison ou les modalités d’envoi, veuillez nous contacter avant de passer commande : therootscornerm@gmail.com.",
+            "For any questions regarding shipping costs or delivery arrangements, please contact us before placing your order: therootscornerm@gmail.com.",
           ),
         ],
       },
@@ -373,12 +381,20 @@ export const FAQ: { id: string; title: Both; items: { q: Both; a: Both[] }[] }[]
         q: t("Comment suivre ma commande ?", "How do I track my order?"),
         a: [
           t(
-            "Dès l’expédition de votre commande, vous recevrez un e-mail contenant les informations nécessaires à son suivi.",
-            "As soon as your order ships, you will receive an email with everything you need to track it.",
+            "Le suivi dépend du mode de livraison choisi.",
+            "Tracking depends on the delivery method you chose.",
           ),
           t(
-            "Vous pourrez également suivre son acheminement depuis la rubrique « Mes commandes » de notre site.",
-            "You can also follow its progress from the “My orders” section of our site.",
+            "Transport classique : le suivi est assuré directement par The Roots Corner. Contactez-nous par e-mail pour obtenir des informations sur l’acheminement de votre colis : therootscornerm@gmail.com.",
+            "Standard transport: tracking is handled directly by The Roots Corner. Write to us by email for information on how your parcel is getting on: therootscornerm@gmail.com.",
+          ),
+          t(
+            "DHL et FedEx : vous recevez automatiquement un lien de suivi et les notifications d’expédition de votre commande.",
+            "DHL and FedEx: you automatically receive a tracking link and the shipping notifications for your order.",
+          ),
+          t(
+            "Vous pouvez aussi suivre votre commande depuis la rubrique « Mes commandes » de notre site.",
+            "You can also follow your order from the “My orders” section of our site.",
           ),
         ],
       },
@@ -386,12 +402,12 @@ export const FAQ: { id: string; title: Both; items: { q: Both; a: Both[] }[] }[]
         q: t("Les droits de douane et les taxes sont-ils inclus ?", "Are customs duties and taxes included?"),
         a: [
           t(
-            "Pour les commandes internationales, des droits de douane et des taxes à l’importation peuvent s’appliquer selon la réglementation du pays de destination.",
-            "For international orders, customs duties and import taxes may apply under the rules of the destination country.",
+            "Pour les commandes livrées en Europe, aucun frais de douane supplémentaire n’est appliqué.",
+            "For orders delivered in Europe, no additional customs charges apply.",
           ),
           t(
-            "Ces frais ne sont inclus ni dans le prix d’achat ni dans les frais de livraison et restent à la charge du client.",
-            "These costs are included neither in the purchase price nor in the shipping cost, and are paid by the customer.",
+            "Pour les commandes expédiées en dehors de l’Europe, des frais de douane et d’éventuelles taxes d’importation peuvent s’appliquer selon le pays de destination. Ils ne sont inclus ni dans le prix d’achat ni dans les frais de livraison et restent à la charge du client.",
+            "For orders shipped outside Europe, customs duties and any import taxes may apply depending on the destination country. They are included neither in the purchase price nor in the shipping cost, and are paid by the customer.",
           ),
           t(
             "Pour toute question relative à une livraison internationale, notre équipe se tient à votre disposition avant votre commande.",
@@ -707,3 +723,28 @@ export const TAMEGROUTE = {
     t("Chaque pièce est unique.", "Each piece is unique."),
   ],
 };
+
+/** V19 (Dec): the client's text on the African stools, shown on their room. */
+export const STOOLS_HISTORY = {
+  eyebrow: t("Histoire", "History"),
+  heading: t("Les tabourets africains", "African stools"),
+  body: [
+    t(
+      "Au fil de ses découvertes à travers l’Afrique, The Roots Corner explore des objets qui racontent une histoire et témoignent d’un savoir-faire artisanal unique.",
+      "Through its discoveries across Africa, The Roots Corner explores objects that tell a story and bear witness to a unique artisanal craft.",
+    ),
+    t(
+      "Le Maroc occupe une place centrale dans l’univers de la marque, mais son regard s’étend bien au-delà de ses frontières. À travers différentes régions du continent africain, The Roots Corner part à la découverte de traditions, de matières et de cultures qui inspirent sa sélection.",
+      "Morocco holds a central place in the brand’s world, but its gaze extends well beyond its borders. Across different regions of the African continent, The Roots Corner sets out to discover the traditions, materials and cultures that inspire its selection.",
+    ),
+    t(
+      "Les tabourets traditionnels en sont une belle illustration. D’origine et de styles variés, ils se distinguent par leurs formes singulières, leurs matières naturelles et leur caractère authentique. Chaque pièce reflète une identité culturelle et un héritage artisanal qui méritent d’être préservés et transmis.",
+      "Traditional stools are a fine illustration. Varied in origin and style, they stand out for their singular shapes, natural materials and authentic character. Each piece reflects a cultural identity and an artisanal heritage that deserve to be preserved and passed on.",
+    ),
+  ],
+};
+
+export const UNIQUE_ONE = t(
+  "Chaque pièce est unique et disponible en un seul exemplaire.",
+  "Each piece is unique and available in a single example.",
+);

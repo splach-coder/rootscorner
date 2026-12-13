@@ -23,7 +23,7 @@ import {
   groupOf,
   groupBySlug,
 } from "@/lib/catalog";
-import { MRIRT, PRODUCT } from "@/lib/copy-v2";
+import { MRIRT, PRODUCT, UNIQUE_ONE } from "@/lib/copy-v2";
 import { displayName, labelFor, materialOf, originOf, pieceWords } from "@/lib/specs";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbLd, pageMeta, pieceOg, productLd } from "@/lib/seo";
@@ -217,7 +217,7 @@ export default async function PiecePage({
           order={
             <div className="rug-buy">
               <p className="piece-unique label">
-                {t.selection.unique}
+                {UNIQUE_ONE[locale as Locale]}
                 {piece.available && (
                   <>
                     <span aria-hidden="true"> · </span>

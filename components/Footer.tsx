@@ -3,7 +3,7 @@ import { Wordmark } from "./BrandMarks";
 import FooterNewsletter from "./FooterNewsletter";
 import type { Locale } from "@/lib/dictionaries";
 import { CARE_GUIDE, FOOTER } from "@/lib/copy-v2";
-import { SOCIAL } from "@/lib/site";
+import { CONTACT_EMAIL, SOCIAL } from "@/lib/site";
 
 type FooterProps = {
   locale: Locale;
@@ -87,6 +87,11 @@ export default function Footer({ locale, t, legal: names }: FooterProps) {
           <div className="foot-col">
             <p className="label foot-col-title">{FOOTER.groups.follow[locale]}</p>
             <ul>
+              <li>
+                <a href={`mailto:${CONTACT_EMAIL}`} className="foot-link">
+                  {CONTACT_EMAIL}
+                </a>
+              </li>
               {SOCIAL.map((channel) => (
                 <li key={channel.key}>
                   <a href={channel.href} className="foot-link" target="_blank" rel="noreferrer noopener">

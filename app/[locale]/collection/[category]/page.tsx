@@ -8,7 +8,7 @@ import { breadcrumbLd, itemListLd, pageLd, pageMeta, og } from "@/lib/seo";
 import { displayName } from "@/lib/specs";
 import { fill, getDictionary, isLocale, locales, type Locale } from "@/lib/dictionaries";
 import { collectionPieces, groupBySlug, groups, piecesByGroup } from "@/lib/catalog";
-import { ALL_SLUG, COLLECTION, GROUPS, TAMEGROUTE } from "@/lib/copy-v2";
+import { ALL_SLUG, COLLECTION, GROUPS, STOOLS_HISTORY, TAMEGROUTE } from "@/lib/copy-v2";
 import { GROUP_OF } from "@/lib/piece-copy";
 
 export function generateStaticParams() {
@@ -127,6 +127,20 @@ export default async function CategoryPage({
               <h2 className="display d-2 tamegroute-heading">{TAMEGROUTE.heading[locale as Locale]}</h2>
               <div className="tamegroute-body">
                 {TAMEGROUTE.body.map((p, i) => (
+                  <p key={i} className="prose">
+                    {p[locale as Locale]}
+                  </p>
+                ))}
+              </div>
+            </Reveal>
+          )}
+
+          {category === "sieges-tabourets" && (
+            <Reveal className="tamegroute">
+              <p className="label tamegroute-eyebrow">{STOOLS_HISTORY.eyebrow[locale as Locale]}</p>
+              <h2 className="display d-2 tamegroute-heading">{STOOLS_HISTORY.heading[locale as Locale]}</h2>
+              <div className="tamegroute-body">
+                {STOOLS_HISTORY.body.map((p, i) => (
                   <p key={i} className="prose">
                     {p[locale as Locale]}
                   </p>
