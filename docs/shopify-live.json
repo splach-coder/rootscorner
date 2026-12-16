@@ -1,6 +1,6 @@
 {
- "pulledAt": "2026-12-12T18:58:39.927Z",
- "hash": "257d8ca6d53be31e",
+ "pulledAt": "2026-12-16T15:05:58.595Z",
+ "hash": "58a319d0d9a13cf2",
  "pieces": {
   "handcrafted-wood-stool---cote-d-ivoire": {
    "price": 480,
@@ -1147,7 +1147,7 @@
   "handmade-pottery-vase-made-in-morocco": {
    "price": 165,
    "available": false,
-   "title": "Vase sculptural en céramique, Tamegroute",
+   "title": "Bougeoir sculptural en céramique, Tamegroute",
    "text": [
     "Vase marocain en céramique composé de plusieurs formes tubulaires.",
     "Ce vase présente une construction associant différents volumes cylindriques. Les ouvertures et les éléments tubulaires font partie de sa forme. Il peut être présenté comme objet décoratif indépendamment de son utilisation comme vase."
@@ -1559,10 +1559,10 @@
   },
   "decorative-wooden-tray": {
    "price": 185,
-   "available": true,
-   "title": "Ancienne tablette coranique, Maroc",
+   "available": false,
+   "title": "Ancienne tablette, Maroc",
    "text": [
-    "Témoins d’une tradition séculaire, les tablettes coraniques en bois étaient utilisées dans les écoles traditionnelles pour l’apprentissage de l’écriture arabe et la mémorisation des versets du Coran.",
+    "Témoins d’une tradition séculaire, les tablettes coraniques en bois étaient utilisées dans les écoles traditionnelles pour l’apprentissage de l’écriture arabe.",
     "Les élèves y inscrivaient leurs leçons à l’encre, avant de les effacer pour recommencer. Ce geste, répété au fil des apprentissages, a progressivement marqué le bois, lui donnant cette patine singulière, empreinte du temps et de son usage.",
     "Avec sa surface usée et ses attaches anciennes, cette tablette évoque un patrimoine où le savoir se transmettait de génération en génération. Aujourd’hui, elle trouve une nouvelle place comme objet de collection, chargée d’histoire et de mémoire."
    ],
