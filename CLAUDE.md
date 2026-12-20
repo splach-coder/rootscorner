@@ -5244,3 +5244,51 @@ photo 2 detached (not deleted, still in Files) from the clay pot and the
 openwork black stool. Site: "Pouf berbère" added to the rug kinds, the
 Mrirt "Les mains" text replaced. The video question is answered in chat,
 nothing built.
+
+## 80. Client feedback V19 (20 Dec) — shipping by country, rugs by the m²
+
+`Website Feedback_V19.pdf` (24 pages; not committed, 25 MB). Part of it went
+out as V12 on 13 Dec; the rest is this pass.
+
+**In Shopify** (`scripts/shopify-v19.mjs`, idempotent, `--dry` first):
+- The drum the house added had no Type, so the pull skipped it. Type set to
+  "Objets Anciens et Artisanat"; it shows in that room now.
+- **Mrirt rugs at 300 € / m²** (`RUG_RATE`), every variant priced from its
+  "Taille" value, rounded to the euro: 60 × 90 = 162 €, 160 × 230 = 1 104 €.
+  The old mock prices (290 to 2 390 €) are gone. Re-run after adding a size.
+- **Shipping** from the house's table (parcel 1 to 30 kg): zones Europe 90 /
+  120 / 150 / 180 / 210 € in both profiles; rugs free to FR, BE, NL, ES only
+  (Spain in full, Balearics included). Spain and Italy are split by region so
+  the Balearics, Sicily and Sardinia take 210 €; Corsica cannot be split from
+  France in Shopify and takes 90 €. Morocco and the rest of the world stay
+  "à confirmer" at 0 €. No DHL / FedEx rates: the house has not priced them.
+- **English translations:** 30 product titles / descriptions were stale
+  (Shopify keeps the old English when the French changes and marks it
+  outdated), plus the new drum, 5 collection titles and the facts. All
+  re-translated from the current French and registered.
+
+**`shopify-pull.mjs` now keeps Shopify's English even when it equals the
+French.** It used to drop it, and the English page then fell back to the
+site's old names, which is why "Stool N° 07" read "Cameroon Stool N° 01" in
+English. That was the "English does not follow my French" complaint.
+
+**Site:** cart and checkout say "Chaque pièce est unique et disponible en un
+seul exemplaire" and that shipping is calculated at checkout · "Frais de
+livraison calculés au moment du paiement · Informations sur la livraison"
+under every price, on collection pages, and the free-delivery line under a
+rug's order bar · rug tabs: Délai, Livraison, Annulation, Retours et
+remboursements, Entretien (the house's texts), Variations, Aide; the tab row
+WRAPS now (a hidden-scrollbar row cut "Retours et livraison" in half) ·
+`/legal/delivery` is the house's "Politique de livraison, d'annulation et de
+retour", verbatim, plus the rug free-delivery and making-time section · FAQ:
+cancel / return answers, the withdrawal-policy link (`FAQ` items take an
+optional `link`), damaged = write within 24 h, the address under Contact ·
+"Notre histoire" chapter 3 replaced · the four new rug reel photographs
+(`public/rugs/reel/`, cropped off the phone screenshots' black bars) · the
+lake photograph beside "Les tabourets africains" · less space in the
+cooperative panel and between rug sections.
+
+**Open, the house's to answer:** DHL / FedEx prices; a 7-day withdrawal in
+their text against 14 days on the withdrawal page for EU buyers; §6 of their
+policy has an unfinished bullet ("Une"); rest-of-world rates; product weights
+(the table is per parcel of 1 to 30 kg, a large rug may exceed it).

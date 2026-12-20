@@ -6,7 +6,7 @@ import MoreRugs from "./MoreRugs";
 import EmailText from "./EmailText";
 import RugDetails from "./RugDetails";
 import RugTabs from "./RugTabs";
-import { CARE_GUIDE, MADE_TO_ORDER } from "@/lib/copy-v2";
+import { MADE_TO_ORDER, PRODUCT } from "@/lib/copy-v2";
 import RugGallery from "./RugGallery";
 import { RUG_SHOTS } from "@/lib/catalog";
 import { getDictionary, type Locale } from "@/lib/dictionaries";
@@ -15,10 +15,12 @@ import { rugFaq } from "@/lib/rug-faq";
 import { whatsappHref } from "@/lib/site";
 
 /** The house's own photographs of its rugs in rooms. */
+// V19 (Dec): the house replaced the three room shots with these four.
 const REEL = [
-  { src: "/rugs/series/floor-fire.jpg", w: 1600, h: 2400 },
-  { src: "/rugs/interior-fire.jpg", w: 1800, h: 2700 },
-  { src: "/rugs/series/floor-shelves.jpg", w: 1600, h: 2400 },
+  { src: "/rugs/reel/wool-fleece.jpg", w: 735, h: 1306 },
+  { src: "/rugs/reel/loom.jpg", w: 735, h: 1306 },
+  { src: "/rugs/reel/fringes.jpg", w: 735, h: 1306 },
+  { src: "/rugs/reel/sheep.jpg", w: 735, h: 1306 },
 ];
 
 export type RugImage = { src: string; w: number; h: number; alt: string };
@@ -112,6 +114,14 @@ export default function RugProduct({
 
               {order}
 
+              <p className="label piece-ship">
+                {PRODUCT.rugFreeShipping[locale]}
+                <span aria-hidden="true"> · </span>
+                <Link href={`/${locale}/legal/delivery`} className="link">
+                  {PRODUCT.shippingInfo[locale]}
+                </Link>
+              </p>
+
               <RugTabs
                 label={l.tabsLabel}
                 tabs={[
@@ -129,16 +139,40 @@ export default function RugProduct({
                       </>
                     ),
                   },
-                  { key: "variations", label: l.variationsKey, content: <p>{faq.variations}</p> },
+                  // V19 (Dec): the house's standard text, one tab per subject.
                   {
-                    key: "returns",
-                    label: l.returnsKey,
+                    key: "delivery",
+                    label: l.deliveryTab,
                     content: (
                       <>
-                        <p>{faq.returns}</p>
-                        <p>
-                          <EmailText text={l.shippingBody} />
+                        {l.deliveryText.map((p, i) => (
+                          <p key={i}>
+                            <EmailText text={p} />
+                          </p>
+                        ))}
+                        <p className="rug-fold-links">
+                          <Link href={`/${locale}/legal/delivery`} className="label rug-btn">
+                            {l.policyLink}
+                          </Link>
                         </p>
+                      </>
+                    ),
+                  },
+                  { key: "cancel", label: l.cancelTab, content: <>{l.cancelText.map((p, i) => (
+                          <p key={i}>
+                            <EmailText text={p} />
+                          </p>
+                        ))}</> },
+                  {
+                    key: "returns",
+                    label: l.returnsTab,
+                    content: (
+                      <>
+                        {l.returnsText.map((p, i) => (
+                          <p key={i}>
+                            <EmailText text={p} />
+                          </p>
+                        ))}
                         <p className="rug-fold-links">
                           <Link href={`/${locale}/legal/withdrawal`} className="label rug-btn">
                             {t.legal.items.withdrawal}
@@ -149,10 +183,14 @@ export default function RugProduct({
                   },
                   {
                     key: "care",
-                    label: l.careKey,
+                    label: l.careTab,
                     content: (
                       <>
-                        <p>{CARE_GUIDE.sections[0].body[0][locale]}</p>
+                        {l.careText.map((p, i) => (
+                          <p key={i}>
+                            <EmailText text={p} />
+                          </p>
+                        ))}
                         <p className="rug-fold-links">
                           <Link href={`/${locale}/guide-entretien#tapis`} className="label rug-btn">
                             {l.careLink}
@@ -161,6 +199,7 @@ export default function RugProduct({
                       </>
                     ),
                   },
+                  { key: "variations", label: l.variationsKey, content: <p>{faq.variations}</p> },
                   {
                     key: "help",
                     label: l.helpTab,

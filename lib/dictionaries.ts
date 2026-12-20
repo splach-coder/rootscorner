@@ -854,10 +854,12 @@ const en: Dictionary = {
     emptyCta: "See the collection",
     remove: "Remove",
     subtotal: "Subtotal",
-    shippingNote: "Shipping costs are confirmed individually before your order is finalised. For any questions regarding shipping costs or delivery arrangements, please contact us before placing your order: therootscornerm@gmail.com.",
+    // V19: shipping is calculated by Shopify from the address, before paying.
+    shippingNote: "Shipping is calculated at checkout from your delivery address, before you pay. Rugs: free delivery to France, Belgium, the Netherlands and Spain. Outside the European Union, customs duties and import taxes may apply. Questions: therootscornerm@gmail.com.",
     checkout: "Go to payment",
     close: "Close",
-    unique: "There is one of each: a piece is yours once it is paid for.",
+    // V19: the house's wording.
+    unique: "Each piece is unique and available in a single example.",
     add: "Add to cart",
     added: "In your cart",
     view: "See the cart",
@@ -885,7 +887,7 @@ const en: Dictionary = {
     // duties and import VAT on arrival. "May" and "depending on the country" —
     // the amounts are the destination's, not ours to state.
     shippingNote:
-      "Every piece leaves from Marrakech. Shipping costs are confirmed individually before your order is finalised. For any questions regarding shipping costs or delivery arrangements, please contact us before placing your order: therootscornerm@gmail.com. Outside Morocco, customs duties and import VAT may be charged on delivery, depending on the country.",
+      "Every piece leaves from Marrakech. Shipping is calculated on the next step, from your delivery address, and shown before you pay. Rugs: free delivery to France, Belgium, the Netherlands and Spain; other destinations are charged. Outside the European Union, customs duties and import taxes may apply and are paid by the customer. Questions: therootscornerm@gmail.com.",
     pay: "Continue to payment",
     back: "Keep looking",
     empty: "There is nothing to pay for yet.",
@@ -1333,10 +1335,10 @@ const fr: Dictionary = {
     emptyCta: "Voir la collection",
     remove: "Retirer",
     subtotal: "Sous-total",
-    shippingNote: "Les frais de livraison sont confirmés individuellement avant la finalisation de votre commande. Pour toute question concernant les frais de livraison ou les modalités d’envoi, veuillez nous contacter avant de passer commande : therootscornerm@gmail.com.",
+    shippingNote: "Les frais de livraison sont calculés au moment du paiement, selon votre adresse de livraison, avant de payer. Tapis : livraison gratuite en France, en Belgique, aux Pays-Bas et en Espagne. Hors Union européenne, des droits de douane et taxes d’importation peuvent s’appliquer. Questions : therootscornerm@gmail.com.",
     checkout: "Passer au paiement",
     close: "Fermer",
-    unique: "Il n’y en a qu’une de chaque : une pièce est à vous une fois réglée.",
+    unique: "Chaque pièce est unique et disponible en un seul exemplaire.",
     add: "Ajouter au panier",
     added: "Dans votre panier",
     view: "Voir le panier",
@@ -1360,7 +1362,7 @@ const fr: Dictionary = {
     order: "Les pièces",
     subtotal: "Sous-total",
     shippingNote:
-      "Chaque pièce part de Marrakech. Les frais de livraison sont confirmés individuellement avant la finalisation de votre commande. Pour toute question concernant les frais de livraison ou les modalités d’envoi, veuillez nous contacter avant de passer commande : therootscornerm@gmail.com. Hors du Maroc, des droits de douane et la TVA à l’importation peuvent être demandés à la livraison, selon le pays.",
+      "Chaque pièce part de Marrakech. Les frais de livraison sont calculés à l’étape suivante, selon votre adresse de livraison, et affichés avant le paiement. Tapis : livraison gratuite en France, en Belgique, aux Pays-Bas et en Espagne ; les autres destinations sont payantes. Hors Union européenne, des droits de douane et taxes d’importation peuvent s’appliquer et restent à la charge du client. Questions : therootscornerm@gmail.com.",
     pay: "Continuer vers le paiement",
     back: "Continuer à regarder",
     empty: "Il n’y a rien à régler pour l’instant.",

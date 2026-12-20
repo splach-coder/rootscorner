@@ -39,8 +39,14 @@ Conseil : photos verticales, au moins 1 600 px de large, lumière naturelle.
 **Produits → la pièce → Titre / Description** (en français).
 
 L'anglais se modifie à part : **Paramètres → Langues → Anglais → Traduire**,
-ou dans la pièce : **⋯ → Traduire**. Si vous changez le français, pensez à
-mettre l'anglais à jour aussi.
+ou dans la pièce : **⋯ → Traduire**. **L'anglais ne suit pas tout seul** :
+quand vous changez le français, Shopify garde l'ancien anglais et le marque
+« obsolète ». Dans l'écran de traduction, les champs à revoir sont signalés ;
+corrigez l'anglais, puis **Enregistrer**. Le site se met à jour en 5 à 15
+minutes.
+
+Astuce : en haut de l'écran de traduction, le filtre **« Obsolète »** liste
+toutes les pièces dont le français a changé depuis la dernière traduction.
 
 Les détails affichés à côté de la pièce (origine, matière, dimensions, époque,
 état) sont dans **Produits → la pièce → Champs méta du produit** (en bas de la
@@ -86,14 +92,23 @@ et l'origine.
 
 ## 8. Les frais et les délais de livraison
 
-**Les frais :** **Paramètres → Expédition et livraison → Profil général.**
-Vous y voyez une zone Maroc et une zone International, avec un tarif chacune.
-Cliquez sur le tarif pour changer son nom ou son prix, ou **Ajouter un tarif**
-(par exemple selon le poids ou le prix de la commande).
+**Les frais :** **Paramètres → Expédition et livraison.** Deux profils :
 
-Aujourd'hui, le tarif est à **0 €, « Livraison à confirmer »** : Shopify
-l'affiche « Gratuit » au paiement. Dès que vous mettez vos vrais tarifs, ils
-s'affichent à la place.
+- **Profil général** (tabourets et autres pièces) : votre tableau de 1 à 30 kg,
+  une zone par prix : Europe 90 € (France, Belgique, Espagne, Pays-Bas),
+  120 €, 150 €, 180 €, 210 € (Grèce, Malte, Baléares, Sicile, Sardaigne).
+- **Tapis (livraison gratuite FR, BE, NL, ES)** : 0 € pour ces quatre pays,
+  le même tableau pour le reste de l'Europe.
+
+Les autres pays (Maroc, reste du monde) sont à **0 €, « Livraison à
+confirmer »** : Shopify l'affiche « Gratuit » au paiement. Cliquez sur un
+tarif pour changer son nom ou son prix, ou **Ajouter un tarif** dans une zone
+(par exemple DHL ou FedEx, avec leur prix) : le client choisit alors entre les
+tarifs d'une même zone au paiement.
+
+Le prix des tapis Mrirt est calculé à **300 € le m²** d'après la taille (par
+ex. 160 × 230 cm = 3,68 m² = 1 104 €). Pour changer ce tarif, ou après avoir
+ajouté une taille : demandez-nous, un script recalcule toutes les variantes.
 
 **Les délais** (fabrication 2 à 3 mois, transport Maroc 1 à 2 semaines,
 international 2 à 8 semaines, FedEx express 2 à 3 jours sur demande) sont

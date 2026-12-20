@@ -360,49 +360,95 @@ const en: Record<string, LegalDoc> = {
 
   delivery: {
     slug: "delivery",
-    title: "Delivery Policy",
+    title: "Shipping, Cancellation and Returns Policy",
     /*
-     * OURS since V2 (10 Oct): the house asked for the fixed rates (€25 / €50 /
-     * €80) to go, and for this page, the FAQ, the product pages and checkout
-     * to say the same thing. Every sentence restates their FAQ copy. The
-     * transcription of the old page is kept in docs/reference/legal/.
+     * V19 (Dec): the house's own policy text, which replaces the V9 page.
+     * The French is theirs, verbatim; the English is our translation. Two
+     * things were added, both the house's own statements elsewhere in V19:
+     * free rug delivery to four countries (they ask for it to be visible in
+     * several places), and the rug making times already on the rug pages.
+     * One bullet of §6 in their document is unfinished ("Une") and is left
+     * out until they complete it. TO BE REVIEWED BY THE HOUSE'S ADVISER.
      */
     source: null,
     blocks: [
-      // V9 (26 Nov): making time and transport time, kept apart; FedEx express
-      // on request.
-      { kind: "h", text: "Making time" },
+      { kind: "h", text: "Rugs: free delivery to France, Belgium, the Netherlands and Spain" },
       {
         kind: "p",
-        text: "Our Mrirt rugs are made to order. Making time before shipping: 12 weeks for standard sizes, 16 to 24 weeks for larger sizes (from 275 × 370 cm / 9' × 12'). They are not available immediately from stock. Pieces shown as available are shipped from Marrakech once your order is confirmed.",
+        text: "For rugs, delivery is included in the price for orders delivered to France, Belgium, the Netherlands and Spain. Free delivery applies only to these four countries: for every other country, additional shipping costs apply. Simply add the rug to your cart and enter your address, and the exact shipping cost is calculated automatically and shown before you confirm your order.",
       },
-      { kind: "h", text: "Transport time" },
       {
-        kind: "table",
-        head: ["Destination", "Estimated transport time"],
-        rows: [
-          ["Morocco", "1 – 2 weeks"],
-          ["International", "2 – 8 weeks"],
+        kind: "p",
+        text: "Our Mrirt rugs are made to order. Making time before shipping: 12 weeks for standard sizes, 16 to 24 weeks for larger sizes (from 275 × 370 cm / 9' × 12'). The transport time comes on top.",
+      },
+      { kind: "h", text: "1. Delivery and shipping" },
+      { kind: "p", text: "All The Roots Corner orders are prepared and shipped from Marrakech, Morocco." },
+      { kind: "p", text: "We deliver within Morocco and internationally, depending on the destinations available." },
+      { kind: "p", text: "Several delivery options may be offered depending on the destination:" },
+      {
+        kind: "ul",
+        items: [
+          "DHL: express delivery with tracking.",
+          "FedEx: express delivery with tracking.",
+          "Standard delivery: a classic shipping option, depending on the destinations available.",
         ],
       },
       {
         kind: "p",
-        text: "These times run from the day the piece leaves Marrakech, and vary with the destination and the nature of each piece. For a made-to-order rug they are added to the making time (12 weeks for standard sizes, 16 to 24 weeks from 275 × 370 cm / 9' × 12')." },
-      { kind: "h", text: "FedEx express" },
-      {
-        kind: "p",
-        text: "On request, we can ship your order by FedEx express: about 2 to 3 days of transport. The rate is given on request; ask us before placing your order at therootscornerm@gmail.com.",
+        text: "Shipping costs are paid in full by the customer, whatever the destination, except for rugs delivered to France, Belgium, the Netherlands and Spain (see above). They vary with the destination country, the weight and volume of the parcel, and the delivery method chosen.",
       },
-      { kind: "h", text: "Shipping costs" },
+      { kind: "p", text: "The delivery options and their rates are shown when you order, once you have entered your delivery address." },
+      { kind: "p", text: "Each piece is carefully prepared and packed to give it the best protection in transit, taking its nature and fragility into account." },
+      { kind: "h", text: "2. Preparation and delivery times" },
+      { kind: "p", text: "Orders are processed Monday to Friday, excluding public holidays." },
+      { kind: "p", text: "Preparation and delivery times may vary with the availability of the items, their nature, their volume, their destination and the delivery method selected." },
+      { kind: "p", text: "Once the order has shipped, a tracking number is sent when the chosen service allows it." },
+      { kind: "p", text: "Delivery times are indicative and may vary with the carrier, customs formalities or circumstances beyond our control." },
+      { kind: "h", text: "3. Cancelling an order" },
+      { kind: "p", text: "Customers have 24 hours after confirming their order to ask for it to be cancelled." },
+      { kind: "p", text: "Any cancellation request must be sent by email to therootscornerm@gmail.com, giving the order number." },
+      { kind: "p", text: "After that, the order may already be in preparation or shipped and can no longer be cancelled under this procedure." },
+      { kind: "p", text: "This does not limit the legal rights of withdrawal the customer may have under the applicable law." },
+      { kind: "h", text: "4. International delivery and customs charges" },
+      { kind: "p", text: "Orders shipped to countries of the European Union may benefit from an exemption from customs duties, under the trade agreements between Morocco and the European Union, provided the rules of origin are met." },
+      { kind: "p", text: "However, import VAT and any customs clearance fees may still apply depending on how the parcel is shipped." },
+      { kind: "p", text: "For orders shipped to other international destinations, customs duties, taxes or additional charges may also apply. These depend on the regulations of the destination country." },
+      { kind: "h", text: "5. Returns and right of withdrawal" },
+      { kind: "p", text: "For orders subject to Moroccan law, the customer has 7 days from receipt of the order to exercise the right of withdrawal, under the conditions set out by the applicable law." },
+      { kind: "p", text: "For any return request, please contact us at therootscornerm@gmail.com, giving your order number and the items concerned." },
+      { kind: "p", text: "We will send you the arrangements and the return address." },
+      { kind: "p", text: "Items must be returned in their original condition, unused and properly packed, with any accessories." },
+      { kind: "p", text: "Return costs are paid by the customer, except where the return concerns a defective, damaged or non-conforming item, subject to the applicable legal provisions." },
+      { kind: "p", text: "The rights of withdrawal of customers living in other countries remain subject to the law in force in their country." },
+      { kind: "h", text: "6. Damaged or defective items" },
+      { kind: "p", text: "We take the greatest care in preparing and packing every order." },
+      { kind: "p", text: "If your item arrives damaged or defective, or does not match your order, please contact us as soon as possible at therootscornerm@gmail.com." },
+      { kind: "p", text: "So that we can look into the situation and, if necessary, make a claim with the carrier, please send us:" },
       {
-        kind: "p",
-        text: "Shipping costs vary with the destination, the dimensions and the nature of the piece, as well as the shipping service chosen. They are confirmed individually before your order is finalised. For any questions regarding shipping costs or delivery arrangements, please contact us before placing your order: therootscornerm@gmail.com.",
+        kind: "ul",
+        items: [
+          "your order number;",
+          "clear photographs of the item concerned;",
+          "photographs of the outer and inner packaging.",
+        ],
       },
-      { kind: "h", text: "Customs duties and taxes" },
-      {
-        kind: "p",
-        text: "Every piece ships from Marrakech, Morocco. For international orders, customs duties and import taxes may apply depending on the regulations of the destination country. They are included neither in the price of the piece nor in the shipping costs, and are payable by the customer.",
-      },
+      { kind: "p", text: "We will look into your request and offer you a suitable solution, in line with your legal rights." },
+      { kind: "h", text: "7. Lost or undelivered parcels" },
+      { kind: "p", text: "If the tracking of your order shows a delivery problem, or if your parcel seems to be lost, please contact us so that we can carry out the necessary checks with the carrier." },
+      { kind: "p", text: "If a parcel is returned to us because it was not collected or the delivery details provided were incorrect, we will contact you to agree on what happens next." },
+      { kind: "p", text: "Any additional costs for a new shipment may be charged, subject to the applicable legal rules." },
+      { kind: "h", text: "8. Handmade, vintage and one-of-a-kind pieces" },
+      { kind: "p", text: "The Roots Corner offers a selection of furniture, decorative objects, handmade, vintage and sometimes one-of-a-kind pieces from Morocco and other horizons." },
+      { kind: "p", text: "Some pieces are handmade from natural materials or with traditional craft techniques. Others are antique or vintage objects that may show the marks of time, irregularities or features of their own history." },
+      { kind: "p", text: "Slight variations in colour, texture, dimensions or finish may also exist from one piece to another." },
+      { kind: "p", text: "These characteristics are part of the character, authenticity and uniqueness of each piece. They are not necessarily a defect." },
+      { kind: "p", text: "We invite you to look carefully at the descriptions and photographs of each item before ordering." },
+      { kind: "h", text: "9. Refunds" },
+      { kind: "p", text: "When a refund is due, it is made through the original payment method, within the applicable legal time limits." },
+      { kind: "p", text: "Refund arrangements may vary with the nature of the return and the situation concerned." },
+      { kind: "h", text: "10. Contact us" },
+      { kind: "p", text: "For any question about a delivery, a cancellation, a return or an order, you can contact us at: therootscornerm@gmail.com" },
+      { kind: "p", text: "We will be happy to help you." },
       { kind: "h", text: "Countries we ship to" },
       { kind: "p", text: COUNTRIES },
     ],
@@ -895,44 +941,87 @@ const fr: Record<string, LegalDoc> = {
 
   delivery: {
     slug: "delivery",
-    title: "Livraison",
-    // Ours since V2, see the English docblock. The house's FAQ copy, restated.
+    title: "Politique de livraison, d’annulation et de retour",
+    // V19 : le texte de la maison, mot pour mot. Voir le commentaire anglais.
     source: null,
     blocks: [
-      // V9 (26 Nov) : délais de fabrication et de transport séparés ; FedEx
-      // express sur demande.
-      { kind: "h", text: "Délais de fabrication" },
+      { kind: "h", text: "Tapis : livraison gratuite en France, en Belgique, aux Pays-Bas et en Espagne" },
       {
         kind: "p",
-        text: "Nos tapis Mrirt sont fabriqués sur commande. Délai de fabrication avant l’expédition : 12 semaines pour les tailles standards, 16 à 24 semaines pour les grandes dimensions (à partir de 275 × 370 cm / 9' × 12'). Ils ne sont pas disponibles immédiatement en stock. Les pièces indiquées comme disponibles sont expédiées depuis Marrakech dès la confirmation de votre commande.",
+        text: "Pour les tapis, les frais de livraison sont déjà inclus dans le prix de vente pour les commandes livrées en France, en Belgique, aux Pays-Bas et en Espagne. La livraison gratuite est uniquement valable pour ces quatre pays : pour tous les autres pays, des frais de livraison supplémentaires seront appliqués. Il vous suffit d’ajouter le tapis à votre panier et de renseigner votre adresse afin que les frais de livraison exacts soient automatiquement calculés et affichés avant la validation de votre commande.",
       },
-      { kind: "h", text: "Délais de transport" },
       {
-        kind: "table",
-        head: ["Destination", "Délai de transport estimé"],
-        rows: [
-          ["Maroc", "1 – 2 semaines"],
-          ["International", "2 – 8 semaines"],
+        kind: "p",
+        text: "Nos tapis Mrirt sont fabriqués sur commande. Délai de fabrication avant l’expédition : 12 semaines pour les tailles standards, 16 à 24 semaines pour les grandes dimensions (à partir de 275 × 370 cm / 9' × 12'). Le délai de transport s’y ajoute.",
+      },
+      { kind: "h", text: "1. Livraison et expédition" },
+      { kind: "p", text: "Toutes les commandes The Roots Corner sont préparées et expédiées depuis Marrakech, au Maroc." },
+      { kind: "p", text: "Nous proposons une livraison au Maroc ainsi qu’à l’international, selon les destinations disponibles." },
+      { kind: "p", text: "Plusieurs options de livraison peuvent être proposées selon la destination :" },
+      {
+        kind: "ul",
+        items: [
+          "DHL : livraison express avec suivi.",
+          "FedEx : livraison express avec suivi.",
+          "Livraison standard : option d’expédition classique, selon les destinations disponibles.",
         ],
       },
       {
         kind: "p",
-        text: "Ces délais courent à partir du départ de la pièce de Marrakech et varient selon la destination et la nature de chaque pièce. Pour un tapis fabriqué sur mesure, ils s’ajoutent au délai de fabrication (12 semaines pour les tailles standards, 16 à 24 semaines à partir de 275 × 370 cm / 9' × 12')." },
-      { kind: "h", text: "Envoi express FedEx" },
-      {
-        kind: "p",
-        text: "Sur demande, nous pouvons expédier votre commande en express avec FedEx : environ 2 à 3 jours de transport. Le tarif vous est communiqué sur demande ; contactez-nous avant de passer commande à therootscornerm@gmail.com.",
+        text: "Les frais de livraison sont entièrement à la charge du client, quelle que soit la destination, à l’exception des tapis livrés en France, en Belgique, aux Pays-Bas et en Espagne (voir ci-dessus). Ils varient en fonction du pays de destination, du poids et du volume du colis, ainsi que du mode de livraison choisi.",
       },
-      { kind: "h", text: "Frais de livraison" },
+      { kind: "p", text: "Les différentes options de livraison et leurs tarifs sont communiqués au moment de la commande, après avoir renseigné votre adresse de livraison." },
+      { kind: "p", text: "Chaque pièce est soigneusement préparée et emballée afin de garantir une protection optimale durant le transport, en tenant compte de sa nature et de sa fragilité." },
+      { kind: "h", text: "2. Délais de préparation et de livraison" },
+      { kind: "p", text: "Les commandes sont traitées du lundi au vendredi, hors jours fériés." },
+      { kind: "p", text: "Les délais de préparation et de livraison peuvent varier selon la disponibilité des articles, leur nature, leur volume, leur destination et le mode de livraison sélectionné." },
+      { kind: "p", text: "Une fois la commande expédiée, un numéro de suivi est communiqué lorsque le service choisi le permet." },
+      { kind: "p", text: "Les délais de livraison sont indicatifs et peuvent varier en fonction du transporteur, des formalités douanières ou de circonstances indépendantes de notre volonté." },
+      { kind: "h", text: "3. Annulation de commande" },
+      { kind: "p", text: "Les clients disposent d’un délai de 24 heures après la validation de leur commande pour demander son annulation." },
+      { kind: "p", text: "Toute demande d’annulation doit être envoyée par e-mail à therootscornerm@gmail.com, en précisant le numéro de commande." },
+      { kind: "p", text: "Passé ce délai, la commande peut déjà être en cours de préparation ou d’expédition et ne pourra plus être annulée dans le cadre de cette procédure." },
+      { kind: "p", text: "Cette disposition ne limite pas les droits légaux de rétractation dont le client peut bénéficier conformément à la législation applicable." },
+      { kind: "h", text: "4. Livraison internationale et frais de douane" },
+      { kind: "p", text: "Les commandes expédiées vers les pays de l’Union européenne peuvent bénéficier d’une exonération des droits de douane, conformément aux accords commerciaux entre le Maroc et l’Union européenne, sous réserve que les conditions d’origine soient remplies." },
+      { kind: "p", text: "Toutefois, la TVA à l’importation et d’éventuels frais de dédouanement peuvent rester applicables selon les modalités d’expédition." },
+      { kind: "p", text: "Pour les commandes expédiées vers d’autres destinations internationales, des droits de douane, taxes ou frais supplémentaires peuvent également s’appliquer. Ceux-ci dépendent de la réglementation du pays de destination." },
+      { kind: "h", text: "5. Retours et droit de rétractation" },
+      { kind: "p", text: "Pour les commandes soumises à la législation marocaine, le client dispose d’un délai de 7 jours pour exercer son droit de rétractation, à compter de la réception de sa commande, conformément aux conditions prévues par la loi applicable." },
+      { kind: "p", text: "Pour toute demande de retour, veuillez nous contacter à l’adresse suivante : therootscornerm@gmail.com, en indiquant votre numéro de commande et les articles concernés." },
+      { kind: "p", text: "Nous vous communiquerons les modalités ainsi que l’adresse de retour." },
+      { kind: "p", text: "Les articles doivent être retournés dans leur état d’origine, non utilisés et correctement emballés, avec leurs accessoires éventuels." },
+      { kind: "p", text: "Les frais de retour sont à la charge du client, sauf lorsque le retour concerne un article défectueux, endommagé ou non conforme, sous réserve des dispositions légales applicables." },
+      { kind: "p", text: "Les droits de rétractation applicables aux clients résidant dans d’autres pays restent soumis à la législation en vigueur dans leur pays." },
+      { kind: "h", text: "6. Articles endommagés ou défectueux" },
+      { kind: "p", text: "Nous apportons le plus grand soin à la préparation et à l’emballage de chaque commande." },
+      { kind: "p", text: "Si votre article arrive endommagé, défectueux ou ne correspond pas à votre commande, nous vous invitons à nous contacter dès que possible à therootscornerm@gmail.com." },
+      { kind: "p", text: "Afin de nous permettre d’examiner la situation et, si nécessaire, d’effectuer une réclamation auprès du transporteur, merci de nous transmettre :" },
       {
-        kind: "p",
-        text: "Les frais de livraison varient selon la destination, les dimensions et la nature de la pièce, ainsi que le service d’expédition choisi. Ils sont confirmés individuellement avant la finalisation de votre commande. Pour toute question concernant les frais de livraison ou les modalités d’envoi, veuillez nous contacter avant de passer commande : therootscornerm@gmail.com.",
+        kind: "ul",
+        items: [
+          "votre numéro de commande ;",
+          "des photos claires de l’article concerné ;",
+          "des photos de l’emballage extérieur et intérieur.",
+        ],
       },
-      { kind: "h", text: "Droits de douane et taxes" },
-      {
-        kind: "p",
-        text: "Toutes nos pièces sont expédiées depuis Marrakech, au Maroc. Pour les commandes internationales, des droits de douane et des taxes à l’importation peuvent s’appliquer selon la réglementation du pays de destination. Ces frais ne sont inclus ni dans le prix d’achat ni dans les frais de livraison et restent à la charge du client.",
-      },
+      { kind: "p", text: "Nous étudierons votre demande et vous proposerons une solution adaptée, conformément à vos droits légaux." },
+      { kind: "h", text: "7. Colis perdus ou non réceptionnés" },
+      { kind: "p", text: "Si le suivi de votre commande indique un problème de livraison ou si votre colis semble perdu, veuillez nous contacter afin que nous puissions effectuer les vérifications nécessaires auprès du transporteur." },
+      { kind: "p", text: "Si un colis nous est retourné parce qu’il n’a pas été récupéré ou que les informations de livraison fournies étaient incorrectes, nous vous contacterons afin de convenir de la suite à donner." },
+      { kind: "p", text: "D’éventuels frais supplémentaires liés à une nouvelle expédition pourront être appliqués, sous réserve des règles légales applicables." },
+      { kind: "h", text: "8. Particularités des pièces artisanales, vintage et uniques" },
+      { kind: "p", text: "The Roots Corner propose une sélection de mobilier, d’objets décoratifs, de pièces artisanales, vintage et parfois uniques, provenant du Maroc et d’autres horizons." },
+      { kind: "p", text: "Certaines pièces sont fabriquées à la main à partir de matières naturelles ou selon des techniques artisanales traditionnelles. D’autres sont des objets anciens ou vintage qui peuvent présenter des marques du temps, des irrégularités ou des particularités propres à leur histoire." },
+      { kind: "p", text: "De légères variations de couleur, de texture, de dimensions ou de finition peuvent également exister d’une pièce à l’autre." },
+      { kind: "p", text: "Ces caractéristiques contribuent au caractère, à l’authenticité et à l’unicité de chaque pièce. Elles ne constituent pas nécessairement un défaut." },
+      { kind: "p", text: "Nous vous invitons à consulter attentivement les descriptions et les photographies de chaque article avant de passer commande." },
+      { kind: "h", text: "9. Remboursements" },
+      { kind: "p", text: "Lorsqu’un remboursement est dû, celui-ci est effectué via le moyen de paiement initial, conformément aux délais légaux applicables." },
+      { kind: "p", text: "Les modalités de remboursement peuvent varier selon la nature du retour et la situation concernée." },
+      { kind: "h", text: "10. Nous contacter" },
+      { kind: "p", text: "Pour toute question concernant une livraison, une annulation, un retour ou une commande, vous pouvez nous contacter à l’adresse suivante : therootscornerm@gmail.com" },
+      { kind: "p", text: "Nous serons ravis de vous accompagner." },
       { kind: "h", text: "Pays desservis" },
       { kind: "p", text: COUNTRIES },
     ],

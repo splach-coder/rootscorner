@@ -8,7 +8,8 @@ import { breadcrumbLd, itemListLd, pageLd, pageMeta, og } from "@/lib/seo";
 import { displayName } from "@/lib/specs";
 import { fill, getDictionary, isLocale, locales, type Locale } from "@/lib/dictionaries";
 import { collectionPieces, groupBySlug, groups, piecesByGroup } from "@/lib/catalog";
-import { ALL_SLUG, COLLECTION, GROUPS, STOOLS_HISTORY, TAMEGROUTE } from "@/lib/copy-v2";
+import Image from "@/components/Img";
+import { ALL_SLUG, COLLECTION, GROUPS, PRODUCT, STOOLS_HISTORY, TAMEGROUTE } from "@/lib/copy-v2";
 import { GROUP_OF } from "@/lib/piece-copy";
 
 export function generateStaticParams() {
@@ -101,6 +102,14 @@ export default async function CategoryPage({
               n: pieces.length,
             })}
           </p>
+          {/* V19: shipping is paid by the buyer, calculated from the address. */}
+          <p className="label piece-ship collection-ship">
+            {PRODUCT.shippingAtCheckout[locale as Locale]}
+            <span aria-hidden="true"> · </span>
+            <Link href={`/${locale}/legal/delivery`} className="link">
+              {PRODUCT.shippingInfo[locale as Locale]}
+            </Link>
+          </p>
         </Reveal>
       </section>
 
@@ -136,16 +145,28 @@ export default async function CategoryPage({
           )}
 
           {category === "sieges-tabourets" && (
-            <Reveal className="tamegroute">
-              <p className="label tamegroute-eyebrow">{STOOLS_HISTORY.eyebrow[locale as Locale]}</p>
-              <h2 className="display d-2 tamegroute-heading">{STOOLS_HISTORY.heading[locale as Locale]}</h2>
-              <div className="tamegroute-body">
-                {STOOLS_HISTORY.body.map((p, i) => (
-                  <p key={i} className="prose">
-                    {p[locale as Locale]}
-                  </p>
-                ))}
+            <Reveal className="tamegroute stools-history">
+              <div className="stools-history-said">
+                <p className="label tamegroute-eyebrow">{STOOLS_HISTORY.eyebrow[locale as Locale]}</p>
+                <h2 className="display d-2 tamegroute-heading">{STOOLS_HISTORY.heading[locale as Locale]}</h2>
+                <div className="tamegroute-body">
+                  {STOOLS_HISTORY.body.map((p, i) => (
+                    <p key={i} className="prose">
+                      {p[locale as Locale]}
+                    </p>
+                  ))}
+                </div>
               </div>
+              {/* V19: the house's photograph for this text. */}
+              <figure className="stools-history-plate">
+                <Image
+                  src={STOOLS_HISTORY.photo.src}
+                  alt=""
+                  width={STOOLS_HISTORY.photo.w}
+                  height={STOOLS_HISTORY.photo.h}
+                  sizes="(max-width: 860px) 100vw, 40vw"
+                />
+              </figure>
             </Reveal>
           )}
 

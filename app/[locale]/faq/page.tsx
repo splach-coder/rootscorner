@@ -58,7 +58,11 @@ export default async function FaqPage({
     ...FAQ.map((c) => ({
       id: c.id,
       title: c.title[lang],
-      items: c.items.map((i) => ({ q: i.q[lang], a: i.a.map((p) => p[lang]) })),
+      items: c.items.map((i) => ({
+        q: i.q[lang],
+        a: i.a.map((p) => p[lang]),
+        link: i.link ? { href: `/${locale}${i.link.path}`, label: i.link.label[lang] } : undefined,
+      })),
     })),
     {
       id: "tapis-mrirt",

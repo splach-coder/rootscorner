@@ -92,6 +92,59 @@ export function rugLabels(locale: Locale) {
     helpWhatsapp: fr ? "Écrire sur WhatsApp" : "Write on WhatsApp",
     helpForm: fr ? "Le formulaire sur mesure" : "The made-to-measure form",
     returnsKey: fr ? "Retours et livraison" : "Returns and delivery",
+    // V19 (Dec): the house's standard text for every rug, one tab each.
+    // French verbatim; the English is our translation.
+    deliveryTab: fr ? "Livraison" : "Delivery",
+    deliveryText: fr
+      ? [
+          "Toutes nos pièces sont expédiées depuis Marrakech, au Maroc.",
+          "Nous livrons au Maroc ainsi que dans le monde entier, en Europe et à l’international.",
+          "La livraison est gratuite pour les commandes expédiées en France, en Belgique, aux Pays-Bas et en Espagne.",
+          "Pour les autres destinations, les frais de livraison varient en fonction du pays de destination. Il vous suffit d’ajouter le tapis à votre panier et de renseigner votre adresse afin que les frais de livraison exacts soient automatiquement calculés et affichés avant la validation de votre commande.",
+          "Pour les commandes expédiées hors de l’Union européenne, des droits de douane et taxes d’importation peuvent éventuellement s’appliquer. Ceux-ci restent à la charge du client.",
+        ]
+      : [
+          "All our pieces are shipped from Marrakech, Morocco.",
+          "We deliver within Morocco and worldwide, in Europe and internationally.",
+          "Delivery is free for orders shipped to France, Belgium, the Netherlands and Spain.",
+          "For other destinations, shipping costs vary with the destination country. Simply add the rug to your cart and enter your address, and the exact shipping cost is calculated automatically and shown before you confirm your order.",
+          "For orders shipped outside the European Union, customs duties and import taxes may apply. They are paid by the customer.",
+        ],
+    cancelTab: fr ? "Annulation" : "Cancellation",
+    cancelText: fr
+      ? [
+          "Vous disposez d’un délai de 24 heures après la validation de votre commande pour demander son annulation. Passé ce délai, la commande entre en préparation et ne pourra plus être annulée selon cette procédure.",
+          "Pour toute demande d’annulation, merci de nous contacter directement par e-mail : therootscornerm@gmail.com.",
+        ]
+      : [
+          "You have 24 hours after confirming your order to ask for it to be cancelled. After that, the order goes into preparation and can no longer be cancelled under this procedure.",
+          "For any cancellation request, please contact us directly by email: therootscornerm@gmail.com.",
+        ],
+    returnsTab: fr ? "Retours et remboursements" : "Returns and refunds",
+    returnsText: fr
+      ? [
+          "Vous disposez d’un délai de rétractation de 7 jours à compter de la réception de votre commande pour demander un retour ou un remboursement, conformément aux conditions applicables.",
+          "Les tapis réalisés sur mesure ou personnalisés ne sont pas éligibles au droit de rétractation, conformément à la réglementation applicable.",
+          "En cas de réception d’un article endommagé ou non conforme, contactez-nous afin que nous puissions trouver une solution adaptée. Les pièces reconnues comme endommagées pourront faire l’objet d’un remboursement intégral.",
+          "Pour toute demande de retour ou de remboursement, veuillez nous contacter par e-mail avant de renvoyer votre commande : therootscornerm@gmail.com.",
+        ]
+      : [
+          "You have a 7-day withdrawal period from receipt of your order to ask for a return or a refund, under the applicable conditions.",
+          "Rugs made to measure or personalised are not eligible for the right of withdrawal, under the applicable regulations.",
+          "If you receive a damaged item or one that is not as described, contact us so that we can find a suitable solution. Pieces confirmed as damaged may be refunded in full.",
+          "For any return or refund request, please contact us by email before sending your order back: therootscornerm@gmail.com.",
+        ],
+    careTab: fr ? "Entretien" : "Care",
+    careText: fr
+      ? [
+          "Nos tapis artisanaux en laine nécessitent un entretien adapté afin de préserver leur beauté, leur texture et leur qualité au fil du temps.",
+          "Retrouvez nos conseils d’entretien pour prendre soin de votre tapis et le conserver dans les meilleures conditions.",
+        ]
+      : [
+          "Our handmade wool rugs need suitable care to keep their beauty, their texture and their quality over time.",
+          "Find our care advice to look after your rug and keep it in the best condition.",
+        ],
+    policyLink: fr ? "Politique de livraison, d’annulation et de retour" : "Shipping, cancellation and returns policy",
     faqTitle: fr ? "Questions fréquentes" : "Frequently asked",
     faqAll: fr ? "Toutes les questions" : "All questions",
     // The rug product page, built on benirugs.com's structure (client, 6 Oct).

@@ -1379,3 +1379,96 @@ html[data-intro="run"]:not([data-lift]) .hero-video {
     width: 100%;
   }
 }
+
+/* --- V19 (Dec) --------------------------------------------------------- */
+
+/* Rug tabs wrap onto a second line instead of scrolling: a scrolled row with
+   a hidden scrollbar cut "Retours et livraison" in half and gave no sign that
+   there was more. */
+.rug-tablist {
+  flex-wrap: wrap;
+  column-gap: 1.4rem;
+  row-gap: 0;
+  overflow: visible;
+}
+
+.rug-tab {
+  white-space: normal;
+  text-align: left;
+}
+
+/* "Frais de livraison calculés au moment du paiement · Informations sur la
+   livraison", under every price (and under a rug's order bar). */
+.piece-ship {
+  margin: 0.7rem 0 0;
+  color: var(--ink-soft);
+  line-height: 1.6;
+  text-transform: none;
+  letter-spacing: 0.04em;
+}
+
+.piece-ship .link {
+  color: var(--ink);
+}
+
+.collection-ship {
+  margin-top: 0.4rem;
+}
+
+/* Less white space on the rug page (V19 p.6): the cooperative panel put its
+   heading at the top and its words at the bottom with the panel's whole
+   height between them. Now one block, centred. */
+.rugp-process-said {
+  align-content: center;
+  gap: 1.2rem;
+}
+
+.rugp-process-said h2 {
+  margin-top: 0.4rem;
+}
+
+.rugp-process,
+.rugp-reel {
+  margin-top: clamp(2.6rem, 5vw, 4.5rem);
+}
+
+/* The house's four reel photographs are tall phone frames: show them whole. */
+.rugp-reel .rugg-reel .rugg-slide {
+  aspect-ratio: 735 / 1306;
+}
+
+/* Les tabourets africains: the text and the house's photograph side by side. */
+.stools-history {
+  max-width: none;
+}
+
+.stools-history-said {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+  max-width: 44rem;
+}
+
+.stools-history-plate {
+  margin: 0;
+}
+
+.stools-history-plate img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (min-width: 860px) {
+  .stools-history {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: clamp(2rem, 5vw, 4.5rem);
+    align-items: start;
+  }
+
+  .stools-history-plate img {
+    max-height: 80svh;
+    width: auto;
+    max-width: 100%;
+  }
+}

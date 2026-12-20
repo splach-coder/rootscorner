@@ -131,8 +131,8 @@ export const PRODUCT = {
     condition: t("État", "Condition"),
   },
   shippingBody: t(
-    "Pour les pièces disponibles, les délais estimés sont de 1 à 2 semaines au Maroc et de 2 à 8 semaines à l’international. Les frais de livraison varient selon la destination, les dimensions et la nature de la pièce.",
-    "For available pieces, estimated delivery is 1 to 2 weeks in Morocco and 2 to 8 weeks internationally. Shipping costs vary with the destination, the dimensions and the nature of the piece.",
+    "Pour les pièces disponibles, les délais estimés sont de 1 à 2 semaines au Maroc et de 2 à 8 semaines à l’international. Les frais de livraison sont à la charge du client : le montant est calculé en fonction de l’adresse de livraison et affiché au moment de la commande.",
+    "For available pieces, estimated delivery is 1 to 2 weeks in Morocco and 2 to 8 weeks internationally. Shipping costs are paid by the customer: the amount is calculated from the delivery address and shown when you order.",
   ),
   returnsBody: t(
     "Les pièces éligibles peuvent être retournées dans un délai de 14 jours suivant leur réception, conformément à notre politique de rétractation.",
@@ -140,6 +140,14 @@ export const PRODUCT = {
   ),
   policyLink: t("Politique de rétractation", "Withdrawal policy"),
   deliveryLink: t("Politique de livraison", "Delivery policy"),
+  /** V19: under every price, with a link to the delivery page. */
+  shippingAtCheckout: t("Frais de livraison calculés au moment du paiement", "Shipping calculated at checkout"),
+  shippingInfo: t("Informations sur la livraison", "Shipping information"),
+  /** V19: under a rug's price. Free to these four countries only. */
+  rugFreeShipping: t(
+    "Livraison gratuite en France, Belgique, Pays-Bas et Espagne. Autres destinations : frais calculés au moment du paiement",
+    "Free delivery to France, Belgium, the Netherlands and Spain. Other destinations: shipping calculated at checkout",
+  ),
   /** V2 §7: a buyer can ask for an accurate shipping quote before ordering. */
   quote: t("Demander une estimation de livraison", "Ask for a shipping quote"),
   size: t("Taille", "Size"),
@@ -199,18 +207,23 @@ export const STORY = {
     },
     {
       heading: t("The Roots Corner, une histoire à partager", "The Roots Corner, a story to share"),
+      // V19 (Dec): the house's new text for this chapter, verbatim.
       body: [
         t(
           "The Roots Corner est née de l’envie de réunir ces découvertes et de les partager.",
           "The Roots Corner was born of the wish to bring these discoveries together and to share them.",
         ),
         t(
-          "Depuis Marrakech, nous sélectionnons du mobilier, des objets anciens, des céramiques et des pièces artisanales venus du Maroc et d’autres horizons.",
-          "From Marrakech, we select furniture, antique objects, ceramics and handmade pieces from Morocco and other horizons.",
+          "Depuis Marrakech, nous sélectionnons des tapis tissés à la main au sein de coopératives artisanales, témoins d’un savoir-faire transmis de génération en génération. Nous proposons également du mobilier, des objets anciens, des céramiques et des pièces singulières, issus du Maroc et d’autres horizons.",
+          "From Marrakech, we select rugs handwoven within artisan cooperatives, bearing witness to a skill passed down from generation to generation. We also offer furniture, antique objects, ceramics and singular pieces from Morocco and other horizons.",
         ),
         t(
-          "Derrière cette démarche, il y a le souhait de faire découvrir les artisans, les traditions et les savoir-faire qui nous inspirent, et de donner à ces objets une place dans de nouveaux intérieurs, sans effacer ce qui fait leur identité.",
-          "Behind this approach is the wish to bring to light the artisans, traditions and skills that inspire us, and to give these objects a place in new interiors without erasing what makes them who they are.",
+          "Derrière chaque pièce, il y a une histoire, un geste et un savoir-faire transmis au fil des générations. Certains objets évoquent des souvenirs personnels, d’autres témoignent de traditions artisanales que nous souhaitons préserver et faire découvrir.",
+          "Behind every piece there is a story, a gesture and a skill handed down through the generations. Some objects recall personal memories; others bear witness to craft traditions we wish to preserve and share.",
+        ),
+        t(
+          "Notre démarche consiste à donner une nouvelle place à ces pièces dans des intérieurs contemporains, sans jamais leur faire perdre leur âme ni ce qui les rend uniques.",
+          "Our approach is to give these pieces a new place in contemporary interiors, without ever letting them lose their soul or what makes them unique.",
         ),
       ],
     },
@@ -307,7 +320,8 @@ export const MRIRT = {
 };
 
 /** §7 — the general FAQ, the client's final copy, in its four categories. */
-export const FAQ: { id: string; title: Both; items: { q: Both; a: Both[] }[] }[] = [
+export type FaqLink = { path: string; label: Both };
+export const FAQ: { id: string; title: Both; items: { q: Both; a: Both[]; link?: FaqLink }[] }[] = [
   {
     id: "commandes-livraisons",
     title: t("Commandes et livraisons", "Orders and delivery"),
@@ -364,12 +378,12 @@ export const FAQ: { id: string; title: Both; items: { q: Both; a: Both[] }[] }[]
             "Shipping costs vary with the destination, the dimensions and the nature of the piece.",
           ),
           t(
-            "Tapis : la livraison est gratuite pour les commandes livrées en Europe, car elle est déjà incluse dans le prix. Pour le reste du monde, les frais de livraison varient en fonction du pays de destination : ajoutez le tapis à votre panier et renseignez votre adresse, les frais exacts sont calculés et affichés avant la validation de votre commande.",
-            "Rugs: delivery is free for orders delivered in Europe, because it is already included in the price. For the rest of the world, shipping costs vary with the destination country: add the rug to your cart and enter your address, and the exact cost is calculated and shown before you confirm your order.",
+            "Tapis : la livraison est gratuite uniquement pour les commandes livrées en France, en Belgique, aux Pays-Bas et en Espagne, car elle est déjà incluse dans le prix. Pour tous les autres pays, des frais de livraison supplémentaires s’appliquent : ajoutez le tapis à votre panier et renseignez votre adresse, les frais exacts sont calculés et affichés avant la validation de votre commande.",
+            "Rugs: delivery is free only for orders delivered to France, Belgium, the Netherlands and Spain, because it is already included in the price. For every other country, additional shipping costs apply: add the rug to your cart and enter your address, and the exact cost is calculated and shown before you confirm your order.",
           ),
           t(
-            "Tabourets et autres pièces : la livraison n’est pas gratuite. Les frais dépendent du produit, de son poids, de ses dimensions et de sa destination ; ils sont ajoutés séparément au panier et connus avant la finalisation de votre commande.",
-            "Stools and other pieces: delivery is not free. The cost depends on the product, its weight, its dimensions and its destination; it is added separately to the cart and known before you finalise your order.",
+            "Tabourets et autres pièces : la livraison n’est pas gratuite. Les frais dépendent du produit, de son poids, de ses dimensions et de sa destination ; ils sont calculés selon votre adresse de livraison et affichés avant la finalisation de votre commande.",
+            "Stools and other pieces: delivery is not free. The cost depends on the product, its weight, its dimensions and its destination; it is calculated from your delivery address and shown before you finalise your order.",
           ),
           t(
             "Pour toute question concernant les frais de livraison ou les modalités d’envoi, veuillez nous contacter avant de passer commande : therootscornerm@gmail.com.",
@@ -489,33 +503,57 @@ export const FAQ: { id: string; title: Both; items: { q: Both; a: Both[] }[] }[]
           ),
         ],
       },
+      // V19 (Dec): the house's cancel and return answers, verbatim, and a
+      // direct link to the withdrawal policy.
       {
-        q: t("Puis-je retourner un article ?", "Can I return an item?"),
+        q: t("Puis-je annuler ma commande ?", "Can I cancel my order?"),
         a: [
           t(
-            "Les pièces éligibles peuvent être retournées dans un délai de 14 jours suivant leur réception, conformément à notre politique de rétractation.",
-            "Eligible pieces can be returned within 14 days of receipt, in line with our withdrawal policy.",
+            "Oui. Vous pouvez annuler votre commande dans les 24 heures suivant sa validation. Passé ce délai, l’annulation ne sera plus possible.",
+            "Yes. You can cancel your order within 24 hours of confirming it. After that, cancellation is no longer possible.",
+          ),
+          t(
+            "Pour toute demande, contactez-nous à therootscornerm@gmail.com.",
+            "For any request, contact us at therootscornerm@gmail.com.",
+          ),
+        ],
+      },
+      {
+        q: t("Puis-je retourner ma commande ?", "Can I return my order?"),
+        a: [
+          t(
+            "Oui. En cas de changement d’avis, les frais directs de retour vers Marrakech sont à votre charge.",
+            "Yes. If you change your mind, the direct cost of returning it to Marrakech is yours to pay.",
+          ),
+          t(
+            "Les articles doivent être retournés dans leur état d’origine. En cas d’article défectueux ou non conforme, veuillez nous contacter. Toute marchandise retournée fera l’objet d’un contrôle minutieux afin de vérifier son état et de s’assurer qu’elle n’a pas été utilisée ou endommagée.",
+            "Items must be returned in their original condition. If an item is defective or not as described, please contact us. Every returned item is checked carefully to verify its condition and make sure it has not been used or damaged.",
+          ),
+          t(
+            "Si des traces d’utilisation ou des dégradations sont constatées, le retour pourra être refusé. La marchandise sera alors réexpédiée au client et aucun remboursement ne pourra être effectué.",
+            "If signs of use or damage are found, the return may be refused. The item will then be sent back to the customer and no refund can be made.",
           ),
           t(
             "Les tapis réalisés sur mesure selon vos spécifications personnelles ne bénéficient pas du droit de rétractation habituel.",
             "Rugs made to measure to your own specifications do not carry the usual right of withdrawal.",
           ),
           t(
-            "Pour connaître l’ensemble des conditions applicables, nous vous invitons à consulter notre Politique de rétractation.",
-            "For all the conditions that apply, please see our Withdrawal Policy.",
+            "Pour toute demande, contactez-nous à therootscornerm@gmail.com.",
+            "For any request, contact us at therootscornerm@gmail.com.",
           ),
         ],
+        link: { path: "/legal/withdrawal", label: t("Consulter notre politique de rétractation", "See our withdrawal policy") },
       },
       {
         q: t("Que faire si ma commande arrive endommagée ?", "What if my order arrives damaged?"),
         a: [
           t(
-            "Si votre commande vous parvient endommagée, nous vous invitons à contacter notre équipe dans les meilleurs délais.",
-            "If your order reaches you damaged, please contact our team as soon as possible.",
+            "En cas de problème constaté à la réception de votre commande (produit endommagé, colis abîmé ou autre anomalie), vous devez impérativement contacter The Roots Corner par e-mail dans les 24 heures suivant la réception de votre commande : therootscornerm@gmail.com.",
+            "If you find a problem when your order arrives (a damaged product, a damaged parcel or anything else wrong), you must contact The Roots Corner by email within 24 hours of receiving your order: therootscornerm@gmail.com.",
           ),
           t(
-            "Nous examinerons votre demande avec attention afin de vous proposer une solution adaptée.",
-            "We will look at your request carefully and offer you a suitable solution.",
+            "L’objectif est de nous permettre de prendre connaissance du problème le plus rapidement possible et de trouver une solution adaptée.",
+            "This lets us learn about the problem as quickly as possible and find a suitable solution.",
           ),
         ],
       },
@@ -532,6 +570,8 @@ export const FAQ: { id: string; title: Both; items: { q: Both; a: Both[] }[] }[]
             "Pour toute question concernant notre collection, une pièce en particulier, un tapis sur mesure ou une commande en cours, notre équipe se tient à votre disposition par e-mail ou via notre formulaire de contact.",
             "For any question about our collection, a particular piece, a made-to-measure rug or an order in progress, our team is available by email or through our contact form.",
           ),
+          // V19: the address, visible.
+          t("E-mail : therootscornerm@gmail.com", "Email: therootscornerm@gmail.com"),
         ],
       },
     ],
@@ -728,6 +768,8 @@ export const TAMEGROUTE = {
 export const STOOLS_HISTORY = {
   eyebrow: t("Histoire", "History"),
   heading: t("Les tabourets africains", "African stools"),
+  /** V19: the house's photograph (sent in the PDF; a full-size file may follow). */
+  photo: { src: "/stools/history.jpg", w: 1032, h: 1280 },
   body: [
     t(
       "Au fil de ses découvertes à travers l’Afrique, The Roots Corner explore des objets qui racontent une histoire et témoignent d’un savoir-faire artisanal unique.",

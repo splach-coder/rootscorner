@@ -318,6 +318,14 @@ export default async function PiecePage({
                         soldNote: t.piece.soldNote,
                       }}
                     />
+                    {/* V19: shipping is added at checkout, and says where to read about it. */}
+                    <p className="label piece-ship">
+                      {PRODUCT.shippingAtCheckout[lang]}
+                      <span aria-hidden="true"> · </span>
+                      <Link href={`/${locale}/legal/delivery`} className="link">
+                        {PRODUCT.shippingInfo[lang]}
+                      </Link>
+                    </p>
                     <Link href={enquiry} className="link label piece-ask">
                       {t.piece.enquire}
                     </Link>

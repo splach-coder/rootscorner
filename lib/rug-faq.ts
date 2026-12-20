@@ -49,7 +49,7 @@ const FR: RugQuestion[] = [
   {
     key: "delivery",
     q: "Combien coûte la livraison ?",
-    a: "Pour les tapis, la livraison est gratuite en Europe : elle est déjà incluse dans le prix. Pour le reste du monde, les frais varient selon le pays de destination et sont calculés et affichés avant la validation de votre commande. Pour toute question concernant les frais de livraison ou les modalités d’envoi, veuillez nous contacter avant de passer commande : therootscornerm@gmail.com.",
+    a: "Pour les tapis, la livraison est gratuite uniquement en France, en Belgique, aux Pays-Bas et en Espagne : elle est déjà incluse dans le prix. Pour tous les autres pays, des frais de livraison supplémentaires s’appliquent : ils varient selon le pays de destination et sont calculés et affichés avant la validation de votre commande. Pour toute question concernant les frais de livraison ou les modalités d’envoi, veuillez nous contacter avant de passer commande : therootscornerm@gmail.com.",
   },
 ];
 
@@ -87,7 +87,7 @@ const EN: RugQuestion[] = [
   {
     key: "delivery",
     q: "How much is delivery?",
-    a: "For rugs, delivery is free in Europe: it is already included in the price. For the rest of the world, costs vary with the destination country and are calculated and shown before you confirm your order. For any questions regarding shipping costs or delivery arrangements, please contact us before placing your order: therootscornerm@gmail.com.",
+    a: "For rugs, delivery is free only to France, Belgium, the Netherlands and Spain: it is already included in the price. For every other country, additional shipping costs apply: they vary with the destination country and are calculated and shown before you confirm your order. For any questions regarding shipping costs or delivery arrangements, please contact us before placing your order: therootscornerm@gmail.com.",
   },
 ];
 

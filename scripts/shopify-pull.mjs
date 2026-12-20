@@ -201,10 +201,13 @@ function englishOf(p) {
   const e = english[p.handle];
   if (!e) return {};
   const out = {};
-  if (e.title?.trim() && e.title.trim() !== p.title.trim()) out.enTitle = e.title.trim();
-  const fr = paragraphs(p.descriptionHtml, p.description);
+  // V19: Shopify's English wins even when it reads the same as the French
+  // ("Stool N° 09" in both). Dropping it there sent the English page back to
+  // the site's old name ("Cameroon Stool N° 01"), which is why the house saw
+  // English that did not follow their French edits.
+  if (e.title?.trim()) out.enTitle = e.title.trim();
   const en = paragraphs(e.descriptionHtml, e.description);
-  if (en.length && en.join("\n") !== fr.join("\n")) out.enText = en;
+  if (en.length) out.enText = en;
   return out;
 }
 /* The details in both languages; English only where it differs. */
