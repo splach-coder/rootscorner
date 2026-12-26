@@ -5303,3 +5303,9 @@ WhatsApp copy, 848×478; a larger original should replace it. Two studio rug
 photographs are placed by eye (`HOUSE_PHOTOS` in `lib/rugs.ts`), NOT confirmed
 by the house: IMG_0735, turned upright, on Solids "Laine naturelle"; IMG_0739 on
 Organic "Laine naturelle + Taupe". Photographs added in Shopify replace them.
+
+**26 Dec, delivery rates.** The 0 € "à confirmer" rates (Morocco, rest of the
+world) are switched off in both profiles (`scripts/shopify-no-zero-rates.mjs`);
+a country sells once the house gives it a rate. The cart MUST keep
+`buyerIdentity: { countryCode: FR }` (`lib/checkout.ts`): without a country
+Shopify assumes Morocco and, with no Moroccan rate, empties every cart.

@@ -61,15 +61,20 @@ export type CheckoutResult =
 
 type CartCreate = {
   cartCreate?: {
-    cart?: { id?: string; checkoutUrl?: string } | null;
+    cart?: { id?: string; checkoutUrl?: string; totalQuantity?: number } | null;
     userErrors?: { message: string }[];
   };
 };
 
+/*
+  The cart opens as France, and the buyer picks their real country at checkout.
+  With no country Shopify assumes the store's own, Morocco, and silently empties
+  the cart when Morocco has no delivery rate: nobody anywhere could buy.
+*/
 const CART_CREATE = `
   mutation trcCartCreate($lines: [CartLineInput!]!, $language: LanguageCode) @inContext(language: $language) {
-    cartCreate(input: { lines: $lines }) {
-      cart { id checkoutUrl }
+    cartCreate(input: { lines: $lines, buyerIdentity: { countryCode: FR } }) {
+      cart { id checkoutUrl totalQuantity }
       userErrors { field message }
     }
   }
@@ -117,6 +122,9 @@ export async function startCheckout(slugs: string[], locale = "fr"): Promise<Che
     });
     if (errors?.length) return { ok: false, reason: "failed" };
     if (data?.cartCreate?.userErrors?.length) return { ok: false, reason: "failed" };
+
+    // Shopify drops a line it will not sell and still answers with a cart.
+    if ((data?.cartCreate?.cart?.totalQuantity ?? 0) < lines.length) return { ok: false, reason: "failed" };
 
     const url = data?.cartCreate?.cart?.checkoutUrl;
     const cartId = data?.cartCreate?.cart?.id;
