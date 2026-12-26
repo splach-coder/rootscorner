@@ -41,13 +41,38 @@ export type RugSeries = {
   sizes: string[];
   images: { src: string; w: number; h: number; alt: string | null }[];
   variants: RugVariant[];
+  /** Set while the only photograph is a HOUSE_PHOTOS one: the colour it shows. */
+  photoOf?: string;
 };
 
-const SERIES: RugSeries[] = ((live as { rugSeries?: RugSeries[] }).rugSeries ?? []).map((s) => ({
-  ...s,
-  images: s.images ?? [],
-  variants: s.variants ?? [],
-}));
+/**
+ * The house's studio photographs (26 Dec), for a collection with none in
+ * Shopify; photographs added there take over. Each shows ONE colour, so the
+ * others get no tile and no cart picture rather than a rug of another colour.
+ */
+const HOUSE_PHOTOS: Record<string, { colour: string; src: string; w: number; h: number }> = {
+  "mrirt-uni": { colour: "Laine naturelle", src: "/rugs/series/solids-natural.jpg", w: 864, h: 1152 },
+  "mrirt-organic": { colour: "Laine naturelle + Taupe", src: "/rugs/series/organic-natural-taupe.jpg", w: 864, h: 1152 },
+};
+
+function withHousePhoto(s: RugSeries): RugSeries {
+  const photo = HOUSE_PHOTOS[s.handle];
+  if (!photo || s.images.length || !s.colours.some((c) => c.name === photo.colour)) return s;
+  return {
+    ...s,
+    photoOf: photo.colour,
+    images: [{ src: photo.src, w: photo.w, h: photo.h, alt: null }],
+    colours: s.colours.map((c) => (c.name === photo.colour ? { ...c, image: photo.src } : c)),
+  };
+}
+
+const SERIES: RugSeries[] = ((live as { rugSeries?: RugSeries[] }).rugSeries ?? []).map((s) =>
+  withHousePhoto({
+    ...s,
+    images: s.images ?? [],
+    variants: s.variants ?? [],
+  }),
+);
 
 export const RUG_PREFIX = "rug:";
 
@@ -171,7 +196,7 @@ export function rugAsPiece(entry: string, locale: string): Piece | null {
   const found = findVariant(entry.slice(RUG_PREFIX.length));
   if (!found || found.variant.price <= 0 || !found.variant.available || isIllustrativeSeries(found.series)) return null;
   const { series, variant } = found;
-  const image = series.colours.find((c) => c.name === variant.colour)?.image ?? series.images[0]?.src;
+  const image = series.colours.find((c) => c.name === variant.colour)?.image ?? (series.photoOf ? undefined : series.images[0]?.src);
   const images: PieceImage[] = image
     ? [{ file: image, original: image, src: image, w: series.images[0]?.w ?? 800, h: series.images[0]?.h ?? 1000 }]
     : [];

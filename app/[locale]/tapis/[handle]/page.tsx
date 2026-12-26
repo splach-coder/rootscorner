@@ -113,7 +113,7 @@ export default async function RugSeriesPage({
             "@type": "Product",
             name: `${l.rugName} ${title}`,
             url: `${SITE_URL}/${locale}/tapis/${handle}`,
-            ...(series.images[0] ? { image: series.images.map((i) => i.src) } : {}),
+            ...(series.images[0] ? { image: series.images.map((i) => new URL(i.src, SITE_URL).href) } : {}),
             brand: { "@type": "Brand", name: "The Roots Corner" },
             offers: {
               "@type": "AggregateOffer",

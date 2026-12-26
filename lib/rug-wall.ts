@@ -41,7 +41,9 @@ export function rugWall(locale: Locale, rugType?: string) {
       return sr.colours.map((c, i) => {
         const img = c.image
           ? { src: c.image, w: sr.images[0]?.w ?? 1600, h: sr.images[0]?.h ?? 2000 }
-          : sr.images[i % Math.max(1, sr.images.length)];
+          : sr.photoOf
+            ? undefined
+            : sr.images[i % Math.max(1, sr.images.length)];
         const from = isIllustrativeSeries(sr)
           ? []
           : sr.variants.filter((v) => v.colour === c.name && v.price > 0).map((v) => v.price);
@@ -71,7 +73,15 @@ export function rugWall(locale: Locale, rugType?: string) {
   };
 }
 
-/** The rugs page's own opening photograph: the house's, a rug by a fire. */
+/**
+ * The film that opens the rugs page (client V19). Hosted in Shopify Files:
+ * iPhones need byte ranges, which this site's static assets do not answer.
+ * To replace it: node scripts/shopify-video.mjs <file.mp4>
+ */
+export const RUGS_FILM =
+  "https://cdn.shopify.com/videos/c/vp/59d5e96c3b264eea9944e76b995ed372/59d5e96c3b264eea9944e76b995ed372.SD-480p-1.5Mbps-106724790.mp4";
+
+/** The rugs' photograph in the header's menu: the house's, a rug by a fire. */
 export const RUGS_COVER = { src: "/rugs/series/floor-fire.jpg", w: 1600, h: 2400 };
 
 /**

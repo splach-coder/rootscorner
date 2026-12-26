@@ -5292,3 +5292,14 @@ cooperative panel and between rug sections.
 their text against 14 days on the withdrawal page for EU buyers; §6 of their
 policy has an unfinished bullet ("Une"); rest-of-world rates; product weights
 (the table is per parcel of 1 to 30 kg, a large rug may exceed it).
+
+**26 Dec, the original media.** The reel now uses the house's original files
+(`wool-ball`, `rug-outdoors`, `wool-fringes`, `sheep-field`), not the
+screenshot crops. `/mrirt` opens on their film (`RUGS_FILM` in
+`lib/rug-wall.ts`) over its first frame. Films go in Shopify Files with
+`node scripts/shopify-video.mjs <file.mp4>`, never in `public/`: our static
+assets do not answer byte ranges, which iPhones need. The film received is a
+WhatsApp copy, 848×478; a larger original should replace it. Two studio rug
+photographs are placed by eye (`HOUSE_PHOTOS` in `lib/rugs.ts`), NOT confirmed
+by the house: IMG_0735, turned upright, on Solids "Laine naturelle"; IMG_0739 on
+Organic "Laine naturelle + Taupe". Photographs added in Shopify replace them.

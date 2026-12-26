@@ -4,7 +4,7 @@ import RugBrowser from "@/components/RugBrowser";
 import RugCard from "@/components/RugCard";
 import RugDetails from "@/components/RugDetails";
 import { allRugSeries } from "@/lib/rugs";
-import { rugWall } from "@/lib/rug-wall";
+import { RUGS_FILM, rugWall } from "@/lib/rug-wall";
 import { rugLabels } from "@/lib/rug-labels";
 import { rugChoices } from "@/lib/rug-options";
 import { CARE_GUIDE, MRIRT } from "@/lib/copy-v2";
@@ -144,10 +144,16 @@ export default async function MrirtPage({
            A room with a rug in it, full bleed, the name of the page set over
            its top edge the way Beni sets theirs — and, as on the homepage, no
            tint laid over the photograph: the type carries its own soft shadow
-           (client, 5 Oct). The house's own photograph. --- */}
+           (client, 5 Oct). Since V19 it is the house's film, sheep to loom,
+           over its own first frame. --- */}
       <section className="hero rugs-page-hero">
         <div className="hero-media">
-          <HeroMedia src="/rugs/series/floor-fire.jpg" width={1600} height={2400} />
+          <HeroMedia
+            src="/rugs/film/tapis-berbere-poster.jpg"
+            width={848}
+            height={478}
+            video={RUGS_FILM}
+          />
         </div>
         <div className="hero-plate">
           <Reveal as="div" className="hero-inner shell">

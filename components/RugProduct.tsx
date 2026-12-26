@@ -14,13 +14,13 @@ import { rugLabels } from "@/lib/rug-labels";
 import { rugFaq } from "@/lib/rug-faq";
 import { whatsappHref } from "@/lib/site";
 
-/** The house's own photographs of its rugs in rooms. */
+/** The house's own photographs: the wool, a rug, the flock. */
 // V19 (Dec): the house replaced the three room shots with these four.
 const REEL = [
-  { src: "/rugs/reel/wool-fleece.jpg", w: 735, h: 1306 },
-  { src: "/rugs/reel/loom.jpg", w: 735, h: 1306 },
-  { src: "/rugs/reel/fringes.jpg", w: 735, h: 1306 },
-  { src: "/rugs/reel/sheep.jpg", w: 735, h: 1306 },
+  { src: "/rugs/reel/wool-ball.jpg", w: 735, h: 1286, alt: { fr: "Une pelote de laine filée, derrière des bâtons de bois", en: "A ball of spun wool behind wooden sticks" } },
+  { src: "/rugs/reel/rug-outdoors.jpg", w: 735, h: 1271, alt: { fr: "Un tapis noir et ocre à franges, suspendu en plein air", en: "A black and ochre fringed rug hanging outdoors" } },
+  { src: "/rugs/reel/wool-fringes.jpg", w: 735, h: 1272, alt: { fr: "Des franges de laine nouées, perlées d'eau", en: "Knotted wool fringes beaded with water" } },
+  { src: "/rugs/reel/sheep-field.jpg", w: 735, h: 1269, alt: { fr: "Des moutons dans un champ de chaume", en: "Sheep in a stubble field" } },
 ];
 
 export type RugImage = { src: string; w: number; h: number; alt: string };
@@ -248,7 +248,7 @@ export default function RugProduct({
 
         {/* --- 4. A big slider of the rugs at home — the house's own rooms. --- */}
         <section className="rugp-reel">
-          <RugGallery variant="reel" slides={REEL.map((r) => ({ ...r, alt: t.mrirtPage.roomAlt }))} labels={{ prev: l.prev, next: l.next }} />
+          <RugGallery variant="reel" slides={REEL.map((r) => ({ ...r, alt: r.alt[locale] }))} labels={{ prev: l.prev, next: l.next }} />
         </section>
 
         {/* --- 5. How it is made. --- */}
