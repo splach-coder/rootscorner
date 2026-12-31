@@ -586,7 +586,7 @@ const en: Dictionary = {
     // restated as a promise the site makes.
     deliveryNote: "Delivery policy",
     // The house's own delivery table (lib/legal.ts).
-    deliveryTimes: "Morocco: 1 to 2 weeks · International: 2 to 8 weeks",
+    deliveryTimes: "Standard delivery: 15 working days (estimate)",
     enquire: "Ask about this piece",
     enquireNote: "Tell us which piece and we will come back to you.",
     soldNote: "This one has gone. There is no second.",
@@ -1087,7 +1087,7 @@ const fr: Dictionary = {
     care: "Entretien",
     delivery: "Livraison",
     deliveryNote: "Politique de livraison",
-    deliveryTimes: "Maroc : 1 à 2 semaines · International : 2 à 8 semaines",
+    deliveryTimes: "Livraison standard : 15 jours ouvrés (estimation)",
     enquire: "Demander cette pièce",
     enquireNote: "Dites-nous laquelle et nous revenons vers vous.",
     soldNote: "Celle-ci est partie. Il n’y en a pas de seconde.",

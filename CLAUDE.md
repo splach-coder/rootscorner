@@ -5309,3 +5309,13 @@ world) are switched off in both profiles (`scripts/shopify-no-zero-rates.mjs`);
 a country sells once the house gives it a rate. The cart MUST keep
 `buyerIdentity: { countryCode: FR }` (`lib/checkout.ts`): without a country
 Shopify assumes Morocco and, with no Moroccan rate, empties every cart.
+
+**31 Dec, last round.** The two photographed rugs are AVAILABLE, natural beige,
+never taupe (client): `AVAILABLE_RUGS` in `lib/catalog.ts`, on request until the
+house gives size and price. Their Shopify drafts are ready
+(`scripts/shopify-available-rugs.mjs`); activating one replaces its stand-in by
+handle. On Solids and Organic the same photographs only illustrate
+(`housePhoto`): no colour is named. Delivery time is one text,
+`STANDARD_DELIVERY` (15 working days), repeated in `lib/legal.ts`; the old
+"1 to 2 / 2 to 8 weeks" is gone. "Tapis berbères" is the sixth tile of
+/collection. RUG_DETAILS 04 is cropped so no floor shows.

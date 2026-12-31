@@ -89,6 +89,8 @@ export const COLLECTION = {
   countOne: t("{n} pièce", "{n} piece"),
   all: t("Toute la collection", "The whole collection"),
   others: t("Les autres catégories", "The other categories"),
+  /** The rugs' tile among the categories, in the client's words (31 Dec). */
+  rugs: t("Tapis berbères", "Berber Rugs"),
 };
 
 /** V3: every piece of the collection on one page, "Toute la collection". */
@@ -131,8 +133,8 @@ export const PRODUCT = {
     condition: t("État", "Condition"),
   },
   shippingBody: t(
-    "Pour les pièces disponibles, les délais estimés sont de 1 à 2 semaines au Maroc et de 2 à 8 semaines à l’international. Les frais de livraison sont à la charge du client : le montant est calculé en fonction de l’adresse de livraison et affiché au moment de la commande.",
-    "For available pieces, estimated delivery is 1 to 2 weeks in Morocco and 2 to 8 weeks internationally. Shipping costs are paid by the customer: the amount is calculated from the delivery address and shown when you order.",
+    "Pour les pièces disponibles, le délai de livraison standard est estimé à 15 jours ouvrés. Les frais de livraison sont à la charge du client : le montant est calculé en fonction de l’adresse de livraison et affiché au moment de la commande.",
+    "For available pieces, standard delivery is estimated at 15 working days. Shipping costs are paid by the customer: the amount is calculated from the delivery address and shown when you order.",
   ),
   returnsBody: t(
     "Les pièces éligibles peuvent être retournées dans un délai de 14 jours suivant leur réception, conformément à notre politique de rétractation.",
@@ -305,8 +307,8 @@ export const MRIRT = {
     {
       q: t("Quels sont les délais de confection ?", "How long does a rug take to make?"),
       a: t(
-        "Chaque tapis est fabriqué sur commande. Délai de fabrication avant l’expédition : tailles standards, 12 semaines ; grandes dimensions (à partir de 275 × 370 cm / 9' × 12'), 16 à 24 semaines. Le délai de transport s’y ajoute.",
-        "Each rug is made to order. Making time before shipping: standard sizes, 12 weeks; larger sizes (from 275 × 370 cm / 9' × 12'), 16 to 24 weeks. The transport time comes on top.",
+        "Chaque tapis est fabriqué sur commande. Délai de fabrication avant l’expédition : tailles standards, 12 semaines ; grandes dimensions (à partir de 275 × 370 cm / 9' × 12'), 16 à 24 semaines. Le délai de livraison standard, estimé à 15 jours ouvrés, s’y ajoute.",
+        "Each rug is made to order. Making time before shipping: standard sizes, 12 weeks; larger sizes (from 275 × 370 cm / 9' × 12'), 16 to 24 weeks. Standard delivery, estimated at 15 working days, comes on top.",
       ),
     },
     {
@@ -317,6 +319,31 @@ export const MRIRT = {
       ),
     },
   ],
+};
+
+/**
+ * 31 Dec: the client's own wording, verbatim, so that no buyer misreads the
+ * delivery time. One source for the FAQ, the piece pages, the rug pages and
+ * the checkout page; the delivery policy (lib/legal.ts) repeats it.
+ */
+export const STANDARD_DELIVERY = {
+  title: t("Délai de livraison standard", "Standard delivery time"),
+  body: [
+    t(
+      "Le délai de livraison standard est estimé à 15 jours ouvrés.",
+      "Standard delivery is estimated at 15 working days.",
+    ),
+    t(
+      "Ce délai peut exceptionnellement varier en raison de circonstances indépendantes de notre volonté, notamment les formalités douanières, les délais portuaires, les conditions de transport maritime ou les contraintes logistiques.",
+      "This time may exceptionally vary because of circumstances beyond our control, in particular customs formalities, port delays, sea transport conditions or logistical constraints.",
+    ),
+    t(
+      "Nous mettons tout en œuvre pour assurer une livraison dans les meilleurs délais et vous informerons de tout retard éventuel.",
+      "We do everything we can to deliver as soon as possible and will let you know of any delay.",
+    ),
+  ],
+  /** One line, under a price. */
+  short: t("Livraison standard : 15 jours ouvrés (estimation)", "Standard delivery: 15 working days (estimate)"),
 };
 
 /** §7 — the general FAQ, the client's final copy, in its four categories. */
@@ -338,18 +365,11 @@ export const FAQ: { id: string; title: Both; items: { q: Both; a: Both[]; link?:
       {
         q: t("Quels sont les délais de livraison ?", "How long does delivery take?"),
         a: [
-          t(
-            "Les délais de livraison varient selon la destination, la disponibilité et la nature de chaque pièce.",
-            "Delivery times vary with the destination, availability and nature of each piece.",
-          ),
-          t(
-            "Pour les pièces disponibles, les délais estimés sont de 1 à 2 semaines au Maroc et de 2 à 8 semaines à l’international, selon la destination et les caractéristiques de l’objet.",
-            "For available pieces, estimated delivery is 1 to 2 weeks in Morocco and 2 to 8 weeks internationally, depending on the destination and the object.",
-          ),
+          ...STANDARD_DELIVERY.body,
           // V9 (26 Nov): making time apart from transport; FedEx on request.
           t(
-            "Ces délais ne concernent pas les tapis Mrirt, fabriqués sur commande : délai de fabrication avant l’expédition de 12 semaines pour les tailles standards et de 16 à 24 semaines pour les grandes dimensions (à partir de 275 × 370 cm / 9' × 12'), auxquels s’ajoute le délai de transport.",
-            "These times do not apply to Mrirt rugs, which are made to order: making time before shipping is 12 weeks for standard sizes and 16 to 24 weeks for larger sizes (from 275 × 370 cm / 9' × 12'), plus the transport time.",
+            "Les tapis Mrirt fabriqués sur commande demandent en plus un délai de fabrication avant l’expédition de 12 semaines pour les tailles standards et de 16 à 24 semaines pour les grandes dimensions (à partir de 275 × 370 cm / 9' × 12'), auxquels s’ajoute le délai de livraison standard.",
+            "Made-to-order Mrirt rugs also need a making time before shipping: 12 weeks for standard sizes and 16 to 24 weeks for larger sizes (from 275 × 370 cm / 9' × 12'), plus the standard delivery time.",
           ),
           t(
             "Sur demande, un envoi express FedEx est possible : environ 2 à 3 jours de transport, tarif communiqué sur demande.",
@@ -365,8 +385,8 @@ export const FAQ: { id: string; title: Both; items: { q: Both; a: Both[]; link?:
             "This applies only to made-to-order Mrirt rugs, not to our other pieces.",
           ),
           t(
-            "Tailles standards : 12 semaines. Grandes dimensions (à partir de 275 × 370 cm / 9' × 12') : 16 à 24 semaines. Le délai de transport s’y ajoute.",
-            "Standard sizes: 12 weeks. Larger sizes (from 275 × 370 cm / 9' × 12'): 16 to 24 weeks. The transport time comes on top.",
+            "Tailles standards : 12 semaines. Grandes dimensions (à partir de 275 × 370 cm / 9' × 12') : 16 à 24 semaines. Le délai de livraison standard, estimé à 15 jours ouvrés, s’y ajoute.",
+            "Standard sizes: 12 weeks. Larger sizes (from 275 × 370 cm / 9' × 12'): 16 to 24 weeks. Standard delivery, estimated at 15 working days, comes on top.",
           ),
         ],
       },
@@ -703,9 +723,10 @@ export const RUG_DETAILS: {
       ),
     ],
     link: t("Décrivez-nous votre projet dans la rubrique « Tapis sur mesure ».", "Describe your project in the “Made-to-measure rugs” section."),
-    src: "/rugs/rug-room-measure.jpg",
-    w: 899,
-    h: 899,
+    // 31 Dec: cropped in so that no floor shows around the rug.
+    src: "/rugs/rug-room-close.jpg",
+    w: 900,
+    h: 900,
   },
 ];
 

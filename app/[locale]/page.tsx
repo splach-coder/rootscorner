@@ -52,7 +52,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const rugSlides: RugSlide[] = [
     ...allRugSeries().flatMap((series) => {
       const img = series.images[0];
-      if (!img) return [];
+      // A borrowed photograph: that very rug is in the list below, available.
+      if (!img || series.housePhoto) return [];
       const from = fromPrice(series);
       const title = seriesTitle(series, locale);
       return [
@@ -77,14 +78,14 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       const price = piece ? formatPrice(piece, locale) : null;
       return {
         key: `woven-${woven.id}`,
-        href: woven.slug ? `/${locale}/piece/${woven.slug}` : `/${locale}/mrirt#disponibles`,
+        href: woven.slug ? `/${locale}/piece/${woven.slug}` : `/${locale}/contact?rug=${woven.id}`,
         src: woven.src,
         w: woven.width,
         h: woven.height,
         alt: woven.name?.[lang] ?? t.mrirtPage.woven.alts[key],
         kind: rl.availableWord,
         name: woven.name?.[lang] ?? t.mrirtPage.woven.items[key],
-        line: null,
+        line: woven.colour?.[lang] ?? null,
         price: price ?? rl.onRequest,
       };
     }),

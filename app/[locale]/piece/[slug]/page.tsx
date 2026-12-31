@@ -23,7 +23,7 @@ import {
   groupOf,
   groupBySlug,
 } from "@/lib/catalog";
-import { MRIRT, PRODUCT, UNIQUE_ONE } from "@/lib/copy-v2";
+import { MRIRT, PRODUCT, STANDARD_DELIVERY, UNIQUE_ONE } from "@/lib/copy-v2";
 import { displayName, labelFor, materialOf, originOf, pieceWords } from "@/lib/specs";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbLd, pageMeta, pieceOg, productLd } from "@/lib/seo";
@@ -320,6 +320,8 @@ export default async function PiecePage({
                     />
                     {/* V19: shipping is added at checkout, and says where to read about it. */}
                     <p className="label piece-ship">
+                      {STANDARD_DELIVERY.short[lang]}
+                      <br />
                       {PRODUCT.shippingAtCheckout[lang]}
                       <span aria-hidden="true"> · </span>
                       <Link href={`/${locale}/legal/delivery`} className="link">

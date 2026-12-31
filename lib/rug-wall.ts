@@ -24,7 +24,7 @@ export function rugWall(locale: Locale, rugType?: string) {
       const piece = woven.slug ? pieceBySlug(woven.slug) : undefined;
       return {
         key: `woven-${woven.id}`,
-        href: woven.slug ? `/${locale}/piece/${woven.slug}` : `/${locale}/mrirt#sur-mesure`,
+        href: woven.slug ? `/${locale}/piece/${woven.slug}` : `/${locale}/contact?rug=${woven.id}`,
         src: woven.src,
         w: woven.width,
         h: woven.height,
@@ -32,25 +32,26 @@ export function rugWall(locale: Locale, rugType?: string) {
         kind: "ready" as const,
         collection: "",
         name,
-        detail: null,
+        detail: woven.colour?.[locale] ?? null,
         price: (piece && formatPrice(piece, locale)) || rl.onRequest,
       };
     }),
     ...series.flatMap((sr) => {
       const title = seriesTitle(sr, locale);
-      return sr.colours.map((c, i) => {
+      // One photograph of a beige rug: one tile, "several colours", never a
+      // colour the picture does not show.
+      const colours = sr.housePhoto ? sr.colours.slice(0, 1) : sr.colours;
+      return colours.map((c, i) => {
         const img = c.image
           ? { src: c.image, w: sr.images[0]?.w ?? 1600, h: sr.images[0]?.h ?? 2000 }
-          : sr.photoOf
-            ? undefined
-            : sr.images[i % Math.max(1, sr.images.length)];
+          : sr.images[i % Math.max(1, sr.images.length)];
         const from = isIllustrativeSeries(sr)
           ? []
-          : sr.variants.filter((v) => v.colour === c.name && v.price > 0).map((v) => v.price);
-        const colour = colourName(c.name, locale);
+          : sr.variants.filter((v) => (sr.housePhoto || v.colour === c.name) && v.price > 0).map((v) => v.price);
+        const colour = sr.housePhoto ? rl.severalColours : colourName(c.name, locale);
         return {
           key: `${sr.handle}-${c.name}`,
-          href: `/${locale}/tapis/${sr.handle}?couleur=${encodeURIComponent(c.name)}`,
+          href: `/${locale}/tapis/${sr.handle}${sr.housePhoto ? "" : `?couleur=${encodeURIComponent(c.name)}`}`,
           src: img?.src ?? "",
           w: img?.w ?? 1600,
           h: img?.h ?? 2000,

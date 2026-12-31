@@ -109,18 +109,25 @@ export default function RugBrowser({
     } catch {}
   };
 
+  // Under "Tous", a photograph appears once: the rug itself, available, stands
+  // for the collection that borrows its picture.
+  const everything = useMemo(() => {
+    const ready = new Set(tiles.filter((t) => t.kind === "ready").map((t) => t.src));
+    return tiles.filter((t) => t.kind === "ready" || !ready.has(t.src));
+  }, [tiles]);
+
   const shown = useMemo(
     () =>
-      tiles.filter(
+      (kind === "all" && !collection ? everything : tiles).filter(
         (t) =>
           (kind === "all" || t.kind === kind) &&
           (!collection || t.collection === collection),
       ),
-    [tiles, kind, collection],
+    [tiles, everything, kind, collection],
   );
 
   const kinds: { value: "all" | "ready" | "order"; label: string; n: number }[] = [
-    { value: "all", label: labels.all, n: tiles.length },
+    { value: "all", label: labels.all, n: everything.length },
     { value: "ready", label: labels.ready, n: tiles.filter((t) => t.kind === "ready").length },
     { value: "order", label: labels.order, n: tiles.filter((t) => t.kind === "order").length },
   ];

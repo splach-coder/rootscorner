@@ -6,7 +6,7 @@ import MoreRugs from "./MoreRugs";
 import EmailText from "./EmailText";
 import RugDetails from "./RugDetails";
 import RugTabs from "./RugTabs";
-import { MADE_TO_ORDER, PRODUCT } from "@/lib/copy-v2";
+import { MADE_TO_ORDER, PRODUCT, STANDARD_DELIVERY } from "@/lib/copy-v2";
 import RugGallery from "./RugGallery";
 import { RUG_SHOTS } from "@/lib/catalog";
 import { getDictionary, type Locale } from "@/lib/dictionaries";
@@ -145,6 +145,9 @@ export default function RugProduct({
                     label: l.deliveryTab,
                     content: (
                       <>
+                        {STANDARD_DELIVERY.body.map((p) => (
+                          <p key={p.fr}>{p[locale]}</p>
+                        ))}
                         {l.deliveryText.map((p, i) => (
                           <p key={i}>
                             <EmailText text={p} />

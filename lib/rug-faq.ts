@@ -29,7 +29,7 @@ const FR: RugQuestion[] = [
   {
     key: "lead",
     q: "Quels sont les délais pour un tapis sur mesure ?",
-    a: "Chaque tapis est fabriqué sur commande. Délai de fabrication avant l’expédition : tailles standards, 12 semaines ; grandes dimensions (à partir de 275 × 370 cm / 9' × 12'), 16 à 24 semaines. Le délai de transport s’y ajoute.",
+    a: "Chaque tapis est fabriqué sur commande. Délai de fabrication avant l’expédition : tailles standards, 12 semaines ; grandes dimensions (à partir de 275 × 370 cm / 9' × 12'), 16 à 24 semaines. Le délai de livraison standard, estimé à 15 jours ouvrés, s’y ajoute.",
   },
   {
     key: "variations",
@@ -67,7 +67,7 @@ const EN: RugQuestion[] = [
   {
     key: "lead",
     q: "How long does a made-to-measure rug take?",
-    a: "Each rug is made to order. Making time before shipping: standard sizes, 12 weeks; larger sizes (from 275 × 370 cm / 9' × 12'), 16 to 24 weeks. The transport time comes on top.",
+    a: "Each rug is made to order. Making time before shipping: standard sizes, 12 weeks; larger sizes (from 275 × 370 cm / 9' × 12'), 16 to 24 weeks. Standard delivery, estimated at 15 working days, comes on top.",
   },
   {
     key: "variations",

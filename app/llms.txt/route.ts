@@ -32,7 +32,7 @@ export function GET() {
     "- Most pieces exist once; a sold piece stays on the site, marked as sold. Some listings are sold in sizes (e.g. Tamegroute candles, S and M).",
     "- Payment: PayPal (including by card, without a PayPal account) or SEPA bank transfer; returns within 14 days of receipt under the withdrawal policy, except made-to-measure rugs.",
     "- Prices are in euros (EUR), tax included. Pieces ship from Marrakech; outside Morocco, customs duties and import VAT may be charged on delivery.",
-    "- Delivery: about 1 to 2 weeks in Morocco and 2 to 8 weeks internationally for available pieces; shipping costs vary with the destination, the dimensions and the nature of the piece.",
+    "- Delivery: standard delivery is estimated at 15 working days for available pieces; shipping costs vary with the destination, the dimensions and the nature of the piece.",
     "- Mrirt rugs are handwoven to order by a women's weaving cooperative in Mrirt (Middle Atlas); made-to-measure rugs are ordered by enquiry, not added to a cart.",
     "- The site is bilingual: French at /fr, English at /en.",
     "",

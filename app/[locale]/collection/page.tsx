@@ -7,6 +7,7 @@ import JsonLd from "@/components/JsonLd";
 import { breadcrumbLd, pageMeta, og } from "@/lib/seo";
 import { fill, getDictionary, isLocale, type Locale } from "@/lib/dictionaries";
 import { groups, imagePath } from "@/lib/catalog";
+import { RUGS_COVER } from "@/lib/rug-wall";
 import { COLLECTION } from "@/lib/copy-v2";
 
 export async function generateMetadata({
@@ -36,7 +37,8 @@ export async function generateMetadata({
  * selection of clearly defined categories", "no introductory paragraph", "the
  * page should immediately present the five categories through large editorial
  * photographs, their numbers and their titles". The N° numbering is kept (§20).
- * Mrirt rugs are not here: they have their own page.
+ * The rugs keep their own page; since 31 Dec a sixth tile here leads to it, titled
+ * like the others.
  */
 export default async function CollectionPage({
   params,
@@ -67,7 +69,7 @@ export default async function CollectionPage({
           {list.map((g, i) => {
             const src = imagePath(g.cover?.images[0]);
             return (
-              <li key={g.slug} className={`collection-group collection-group-${i + 1}`}>
+              <li key={g.slug} className="collection-group">
                 <Link href={`/${locale}/collection/${g.slug}`} className="collection-group-link">
                   <Reveal variant="frame" delay={(i % 3) * 90} className="frame collection-group-frame">
                     {src && (
@@ -76,7 +78,7 @@ export default async function CollectionPage({
                         alt={g.name[locale]}
                         width={1400}
                         height={1750}
-                        sizes={i < 2 ? "(max-width: 699px) 100vw, 50vw" : "(max-width: 699px) 100vw, 33vw"}
+                        sizes="(max-width: 699px) 100vw, 33vw"
                       />
                     )}
                   </Reveal>
@@ -91,6 +93,23 @@ export default async function CollectionPage({
               </li>
             );
           })}
+          <li className="collection-group">
+            <Link href={`/${locale}/mrirt`} className="collection-group-link">
+              <Reveal variant="frame" delay={180} className="frame collection-group-frame">
+                <Image
+                  src={RUGS_COVER.src}
+                  alt={COLLECTION.rugs[locale]}
+                  width={RUGS_COVER.w}
+                  height={RUGS_COVER.h}
+                  sizes="(max-width: 699px) 100vw, 33vw"
+                />
+              </Reveal>
+              <span className="collection-group-said">
+                <span className="label collection-group-no">N° {String(list.length + 1).padStart(2, "0")}</span>
+                <span className="display collection-group-name">{COLLECTION.rugs[locale]}</span>
+              </span>
+            </Link>
+          </li>
         </ul>
       </section>
     </>

@@ -699,7 +699,37 @@ export type WovenRug = {
   slug?: string;
   /** Its kind (lib/rug-types.ts), when known. */
   rugType?: string;
+  /** The colour of this very rug, said on its tile. */
+  colour?: { fr: string; en: string };
 };
+
+/**
+ * The two rugs the client photographed and says are available (31 Dec). No
+ * size or price given yet, so each opens an enquiry. `id` is the handle of its
+ * draft product in Shopify (scripts/shopify-available-rugs.mjs): once the
+ * house fills in size and price and activates it, the real product replaces it.
+ */
+const BEIGE = { fr: "Beige naturel, laine", en: "Natural beige, wool" };
+export const AVAILABLE_RUGS: WovenRug[] = [
+  {
+    id: "tapis-berbere-uni-beige",
+    src: "/rugs/series/solids-natural.jpg",
+    width: 864,
+    height: 1152,
+    name: { fr: "Tapis berbère uni", en: "Plain Berber rug" },
+    colour: BEIGE,
+    rugType: "mrirt",
+  },
+  {
+    id: "tapis-berbere-relief-beige",
+    src: "/rugs/series/organic-natural-beige.jpg",
+    width: 864,
+    height: 1152,
+    name: { fr: "Tapis berbère à motifs en relief", en: "Berber rug with a raised pattern" },
+    colour: BEIGE,
+    rugType: "mrirt",
+  },
+];
 
 const HOUSE_WOVEN: WovenRug[] = [
   /* Cropped from interior-fire.jpg to the bottom of the frame: a centred card
@@ -727,11 +757,10 @@ export const RUG_DEMO =
  */
 export const WOVEN_RUGS: WovenRug[] = (() => {
   const stocked = pieces.filter((p) => p.category === "rugs" && p.images.length > 0);
-  // V9 (26 Nov): no stand-ins. Her two photographed rugs were shown as
-  // "déjà tissés, disponibles immédiatement" whenever nothing was in stock,
-  // which the client questioned: only a rug really for sale is shown here.
-  if (stocked.length === 0) return [];
-  return stocked.map((p) => ({
+  // V9 (26 Nov): no stand-ins, only a rug really for sale is shown here. The
+  // client confirmed the AVAILABLE_RUGS are (31 Dec).
+  const sold = new Set(stocked.map((p) => p.slug));
+  return [...AVAILABLE_RUGS.filter((r) => !sold.has(r.id)), ...stocked.map((p) => ({
     id: p.slug,
     src: p.images[0].src ?? `/pieces/${p.images[0].file}`,
     width: p.images[0].w,
@@ -739,7 +768,7 @@ export const WOVEN_RUGS: WovenRug[] = (() => {
     name: { fr: displayName(p, "fr"), en: displayName(p, "en") },
     slug: p.slug,
     rugType: p.rugType,
-  }));
+  }))];
 })();
 
 /* Two, not three. mrirt-room.jpg was the obvious third, but its rug sits in the

@@ -46,23 +46,14 @@ html[data-intro="run"] .intro {
   padding-top: clamp(2rem, 5vw, 3.5rem);
 }
 
-/* Two large, then three: an editorial spread, every frame the same shape so
-   the row lines up, each one a doorway. */
+/* Two rows of three (six since the rugs joined, 31 Dec), every frame the same
+   shape so the rows line up, each one a doorway. */
 .collection-groups {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(1.2rem, 2.4vw, 2.2rem) clamp(0.8rem, 1.6vw, 1.4rem);
   margin: 0 auto;
   list-style: none;
-}
-
-.collection-group {
-  grid-column: span 2;
-}
-
-.collection-group-1,
-.collection-group-2 {
-  grid-column: span 3;
 }
 
 .collection-group-link {
@@ -73,11 +64,6 @@ html[data-intro="run"] .intro {
 
 .collection-group-frame {
   aspect-ratio: 4 / 5;
-}
-
-.collection-group-1 .collection-group-frame,
-.collection-group-2 .collection-group-frame {
-  aspect-ratio: 5 / 4;
 }
 
 .collection-group-frame img {
@@ -108,18 +94,6 @@ html[data-intro="run"] .intro {
 @media (max-width: 699px) {
   .collection-groups {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .collection-group,
-  .collection-group-1,
-  .collection-group-2 {
-    grid-column: auto;
-  }
-
-  .collection-group-1 .collection-group-frame,
-  .collection-group-2 .collection-group-frame,
-  .collection-group-frame {
-    aspect-ratio: 4 / 5;
   }
 }
 

@@ -8,7 +8,7 @@ import { cartLines, cartTotal } from "@/lib/cart";
 import { formatPrice, imagePath } from "@/lib/catalog";
 import { displayName } from "@/lib/specs";
 import EmailText from "./EmailText";
-import { MADE_TO_ORDER } from "@/lib/copy-v2";
+import { MADE_TO_ORDER, STANDARD_DELIVERY } from "@/lib/copy-v2";
 import { RUG_PREFIX } from "@/lib/rugs";
 import { paymentReady, startCheckout } from "@/lib/checkout";
 import { rememberCheckout } from "@/lib/cart-sync";
@@ -153,6 +153,14 @@ export default function CheckoutOrder({
         <p className="prose checkout-shipping">
           <EmailText text={t.shippingNote} />
         </p>
+
+        {/* 31 Dec: read before paying, so nobody misjudges the delay. */}
+        <div className="prose checkout-shipping">
+          <p className="label">{STANDARD_DELIVERY.title[locale]}</p>
+          {STANDARD_DELIVERY.body.map((p) => (
+            <p key={p.fr}>{p[locale]}</p>
+          ))}
+        </div>
 
         {hasRug && (
           <>

@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 import Reveal from "@/components/Reveal";
 import InquiryForm, { type InquiryField } from "@/components/InquiryForm";
 import { getDictionary, isLocale, type Locale } from "@/lib/dictionaries";
-import { pieceBySlug } from "@/lib/catalog";
+import { AVAILABLE_RUGS, pieceBySlug } from "@/lib/catalog";
 import { displayName } from "@/lib/specs";
 import { CONTACT, PRODUCT } from "@/lib/copy-v2";
 import { INSTAGRAM, whatsappDigits } from "@/lib/site";
@@ -55,7 +55,10 @@ export default async function ContactPage({
 
   const query = await searchParams;
   const asked = typeof query.piece === "string" ? pieceBySlug(query.piece) : undefined;
-  const opener = asked
+  const rug = AVAILABLE_RUGS.find((r) => r.id === query.rug);
+  const opener = rug
+    ? `${rug.name?.[lang]} (${rug.colour?.[lang]})`
+    : asked
     ? `${fill(PRODUCT.pieceNo[lang], { n: String(asked.index).padStart(3, "0") })} · ${displayName(asked, lang)}`
     : undefined;
 

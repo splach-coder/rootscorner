@@ -70,6 +70,7 @@ export function rugLabels(locale: Locale) {
     // restates a fact from lib/rug-faq.ts — nothing new is claimed.
     askBar: fr ? "Demander ce tapis" : "Ask about this rug",
     craftLink: fr ? "Le tissage" : "The weaving",
+    severalColours: fr ? "Sur commande, plusieurs couleurs" : "Made to order, several colours",
     leadKey: fr ? "Délai" : "Lead time",
     leadBody: fr
       ? "Chaque tapis Mrirt est tissé entièrement à la main, sur commande, par une coopérative de femmes du Moyen Atlas. Délais de fabrication avant l’expédition :"
@@ -78,7 +79,7 @@ export function rugLabels(locale: Locale) {
     leadLarge: fr
       ? "Grandes dimensions (à partir de 275 × 370 cm / 9' × 12') : 16 à 24 semaines"
       : "Larger sizes (from 275 × 370 cm / 9' × 12'): 16 to 24 weeks",
-    leadTransport: fr ? "Le délai de transport s’y ajoute." : "The transport time comes on top.",
+    leadTransport: fr ? "Le délai de livraison standard, estimé à 15 jours ouvrés, s’y ajoute." : "Standard delivery, estimated at 15 working days, comes on top.",
     tabsLabel: fr ? "Informations sur le tapis" : "Rug information",
     careKey: fr ? "Entretien" : "Care",
     careLink: fr ? "Voir le guide d’entretien" : "See the care guide",
