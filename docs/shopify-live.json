@@ -1,6 +1,6 @@
 {
- "pulledAt": "2026-12-31T23:24:56.855Z",
- "hash": "d0ad6c30d72e12d8",
+ "pulledAt": "2026-12-31T23:28:18.516Z",
+ "hash": "c7c501c2c4ee6e5b",
  "pieces": {
   "handcrafted-wood-stool---cote-d-ivoire": {
    "price": 480,
@@ -773,7 +773,7 @@
    "title": "Vase berbère ancien émaillé",
    "text": [
     "Vase ancien en céramique émaillée, associé à l’artisanat berbère.",
-    "Ce vase présente une surface recouverte d’émail. La finition peut comporter des variations de couleur et de texture. Son attribution culturelle, son ancienneté et sa provenance précise sont à confirmer."
+    "Ce vase présente une surface recouverte d’émail. La finition peut comporter des variations de couleur et de texture."
    ],
    "images": [
     {
@@ -804,7 +804,7 @@
    "enTitle": "Antique glazed Berber vase",
    "enText": [
     "Antique glazed ceramic vase, associated with Berber craft.",
-    "This vase has a glazed surface. The finish may show variations of colour and texture. Its cultural attribution, age and precise provenance are to be confirmed."
+    "This vase has a glazed surface. The finish may show variations of colour and texture."
    ],
    "facts": {
     "fr": {
@@ -1009,7 +1009,7 @@
    "title": "Mortier ancien en bois, Afrique",
    "text": [
     "Ancien mortier en bois, initialement conçu pour le broyage ou la préparation de matières.",
-    "Ce mortier présente une cavité creusée dans le bois, destinée à recevoir les matières à travailler. Sa forme est liée à sa fonction utilitaire. L’origine géographique précise et la période de fabrication restent à documenter."
+    "Ce mortier présente une cavité creusée dans le bois, destinée à recevoir les matières à travailler. Sa forme est liée à sa fonction utilitaire."
    ],
    "images": [
     {
@@ -1058,7 +1058,7 @@
    "enTitle": "Antique wooden mortar, Africa",
    "enText": [
     "Antique wooden mortar, originally made for grinding or preparing materials.",
-    "This mortar has a cavity hollowed out of the wood to hold the materials being worked. Its form follows its practical function. The precise geographical origin and the period of making remain to be documented."
+    "This mortar has a cavity hollowed out of the wood to hold the materials being worked. Its form follows its practical function."
    ],
    "facts": {
     "fr": {
@@ -1079,7 +1079,7 @@
    "title": "Pot ancien, Maroc",
    "text": [
     "Pot ancien marocain présentant une forme traditionnelle.",
-    "Ce pot appartient à une catégorie d’objets domestiques utilisés pour contenir ou conserver différentes matières. Son état de surface doit être examiné pour distinguer les traces d’usage des caractéristiques de fabrication."
+    "Ce pot appartient à une catégorie d’objets domestiques utilisés pour contenir ou conserver différentes matières."
    ],
    "images": [
     {
@@ -1110,7 +1110,7 @@
    "enTitle": "Antique pot, Morocco",
    "enText": [
     "Antique Moroccan pot with a traditional form.",
-    "This pot belongs to a category of household objects used to hold or keep different materials. Its surface must be examined to tell the traces of use from the features of its making."
+    "This pot belongs to a category of household objects used to hold or keep different materials."
    ],
    "facts": {
     "fr": {
@@ -1304,7 +1304,7 @@
    "title": "Lampe wabi-sabi, vase marocain ancien",
    "text": [
     "Lampe réalisée à partir d’un ancien vase marocain, associée à un abat-jour en lin naturel.",
-    "Cette lampe réutilise un vase ancien en céramique comme pied de luminaire. Un abat-jour en lin naturel complète l’ensemble. Le vase a été adapté pour recevoir un système d’éclairage électrique, dont les caractéristiques techniques doivent figurer dans la fiche produit."
+    "Cette lampe réutilise un vase ancien en céramique comme pied de luminaire. Un abat-jour en lin naturel complète l’ensemble. Le vase a été adapté pour recevoir un système d’éclairage électrique."
    ],
    "images": [
     {
@@ -1317,7 +1317,7 @@
    "enTitle": "Wabi-sabi lamp, antique Moroccan vase",
    "enText": [
     "Lamp made from an antique Moroccan vase, with a natural linen shade.",
-    "This lamp reuses an antique ceramic vase as its base. A natural linen shade completes it. The vase has been adapted to take an electric fitting, whose technical characteristics must appear in the product sheet."
+    "This lamp reuses an antique ceramic vase as its base. A natural linen shade completes it. The vase has been adapted to take an electric fitting."
    ],
    "facts": {
     "fr": {
@@ -1480,7 +1480,7 @@
    "title": "Piquet de tente en bois",
    "text": [
     "Piquet de tente en bois, de forme allongée.",
-    "Cet objet appartient à la catégorie des éléments utilitaires servant à fixer ou à maintenir une structure de tente. Sa forme et ses proportions correspondent à cette fonction. Son origine précise reste à confirmer."
+    "Cet objet appartient à la catégorie des éléments utilitaires servant à fixer ou à maintenir une structure de tente. Sa forme et ses proportions correspondent à cette fonction."
    ],
    "images": [
     {
@@ -1523,7 +1523,7 @@
    "enTitle": "Wooden tent peg",
    "enText": [
     "Wooden tent peg with an elongated form.",
-    "This object belongs to the practical elements used to fix or hold a tent structure. Its form and proportions follow that function. Its precise origin remains to be confirmed."
+    "This object belongs to the practical elements used to fix or hold a tent structure. Its form and proportions follow that function."
    ],
    "facts": {
     "fr": {
@@ -1806,7 +1806,7 @@
    "title": "Étagère berbère vintage, Maroc",
    "text": [
     "Étagère marocaine vintage en bois, associée à l’artisanat berbère.",
-    "Cette étagère présente une structure conçue pour ranger ou exposer de petits objets. Ses éléments en bois forment un support de rangement. Son origine exacte, son ancienneté et sa capacité de charge doivent être confirmées."
+    "Cette étagère présente une structure conçue pour ranger ou exposer de petits objets. Ses éléments en bois forment un support de rangement."
    ],
    "images": [
     {
@@ -1849,7 +1849,7 @@
    "enTitle": "Vintage Berber shelf, Morocco",
    "enText": [
     "Vintage Moroccan wooden shelf, associated with Berber craft.",
-    "This shelf has a structure made to store or display small objects. Its wooden elements form a storage support. Its exact origin, its age and its load capacity must be confirmed."
+    "This shelf has a structure made to store or display small objects. Its wooden elements form a storage support."
    ],
    "facts": {
     "fr": {
@@ -1992,7 +1992,7 @@
    "title": "Toupie ancienne, Lombok",
    "text": [
     "Ancienne toupie originaire de Lombok, en Indonésie.",
-    "Cet objet appartient à la famille des toupies traditionnelles utilisées dans les jeux d’adresse. Sa forme est conçue autour d’un axe de rotation. Les éventuelles marques d’usage et les variations de surface doivent être décrites selon l’état réel de la pièce."
+    "Cet objet appartient à la famille des toupies traditionnelles utilisées dans les jeux d’adresse. Sa forme est conçue autour d’un axe de rotation."
    ],
    "images": [
     {
@@ -2023,7 +2023,7 @@
    "enTitle": "Antique spinning top, Lombok",
    "enText": [
     "Antique spinning top from Lombok, Indonesia.",
-    "This object belongs to the family of traditional spinning tops used in games of skill. Its form is built around an axis of rotation. Any marks of use and surface variations must be described according to the actual condition of the piece."
+    "This object belongs to the family of traditional spinning tops used in games of skill. Its form is built around an axis of rotation."
    ],
    "facts": {
     "fr": {
