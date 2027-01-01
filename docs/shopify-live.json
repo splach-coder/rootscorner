@@ -1,6 +1,6 @@
 {
- "pulledAt": "2026-12-31T23:28:18.516Z",
- "hash": "c7c501c2c4ee6e5b",
+ "pulledAt": "2027-01-01T19:59:41.862Z",
+ "hash": "a41b68be783fc0d9",
  "pieces": {
   "handcrafted-wood-stool---cote-d-ivoire": {
    "price": 480,
@@ -1125,7 +1125,7 @@
   },
   "handmade-pottery-vase-made-in-morocco": {
    "price": 165,
-   "available": false,
+   "available": true,
    "title": "Bougeoir sculptural en céramique, Tamegroute",
    "text": [
     "Vase marocain en céramique composé de plusieurs formes tubulaires.",
